@@ -2,6 +2,20 @@ const CARDS_URL = "./data/cards.json";
 const SPREADS_URL = "./data/spreads.json";
 const DEFAULT_SPREAD_ID = "situation_action_outcome";
 const REVERSAL_CHANCE = 0.35;
+const DECK_STORAGE_KEY = "tarot_selected_pack";
+
+const DECK_PACKS = {
+  standard: {
+    id: "standard",
+    label: "Classic Arcana",
+    folder: "./images/tarot",
+  },
+  cats: {
+    id: "cats",
+    label: "Feline Arcana",
+    folder: "./images/cats",
+  },
+};
 
 const ROMAN_NUMERALS = {
   0: "0",
@@ -34,6 +48,7 @@ const state = {
   remainingDeck: [],
   slots: [],
   justRevealedIndices: new Set(),
+  selectedPack: "standard",
 };
 
 const els = {
@@ -42,10 +57,37 @@ const els = {
   questionInput: document.getElementById("question-input"),
   drawAllBtn: document.getElementById("draw-all-btn"),
   resetBtn: document.getElementById("reset-btn"),
+  deckPackSelect: document.getElementById("deck-pack-select"),
   reversalsToggle: document.getElementById("reversals-toggle"),
   statusMessage: document.getElementById("status-message"),
   spreadGrid: document.getElementById("spread-grid"),
 };
+
+function getSavedPackId() {
+  try {
+    const saved = localStorage.getItem(DECK_STORAGE_KEY);
+    if (saved && DECK_PACKS[saved]) return saved;
+  } catch {
+    // Ignore storage access errors in restricted contexts
+  }
+  return "standard";
+}
+
+function setSelectedPack(packId) {
+  const pack = DECK_PACKS[packId] || DECK_PACKS.standard;
+  state.selectedPack = pack.id;
+  document.body.dataset.deck = pack.id;
+
+  if (els.deckPackSelect) {
+    els.deckPackSelect.value = pack.id;
+  }
+
+  try {
+    localStorage.setItem(DECK_STORAGE_KEY, pack.id);
+  } catch {
+    // Ignore storage access errors
+  }
+}
 
 function shuffleFisherYates(items) {
   const copy = [...items];
@@ -83,7 +125,8 @@ function resetSpread() {
   }));
   state.justRevealedIndices.clear();
   renderSpread();
-  els.statusMessage.textContent = `Deck shuffled (${state.remainingDeck.length} cards ready). Draw cards individually or all at once.`;
+  const packLabel = DECK_PACKS[state.selectedPack]?.label || "Classic Arcana";
+  els.statusMessage.textContent = `${packLabel} ready (${state.remainingDeck.length} cards). Draw cards individually or all at once.`;
 }
 
 function drawSlotAt(index) {
@@ -136,6 +179,17 @@ function handleDrawAll() {
   els.statusMessage.textContent = `Drew ${state.slots.length} unique cards from ${state.cards.length} cards.`;
 }
 
+function handleDeckPackChange(event) {
+  const nextPackId = event.target.value;
+  setSelectedPack(nextPackId);
+
+  state.justRevealedIndices.clear();
+  renderSpread();
+
+  const packLabel = DECK_PACKS[state.selectedPack]?.label || "Selected Arcana";
+  els.statusMessage.textContent = `Switched to ${packLabel}.`;
+}
+
 function getCardTopIndex(card) {
   if (card.arcana === "major") {
     return ROMAN_NUMERALS[card.number] ?? String(card.number);
@@ -147,22 +201,64 @@ function getCardTopIndex(card) {
 }
 
 function getCandidateImagePaths(card) {
+  const pack = DECK_PACKS[state.selectedPack] || DECK_PACKS.standard;
+  const folder = pack.folder;
+  const candidates = [];
+
   if (card.image?.url) {
-    return [card.image.url];
+    const fileName = card.image.url.split("/").pop();
+    if (fileName) {
+      candidates.push(`${folder}/${fileName}`);
+    }
   }
 
   const num = Number(card.number ?? 0);
   const paddedNum = String(num).padStart(2, "0");
-  const compactName = String(card.name || "")
+  const rawName = String(card.name || "");
+  const shortName = rawName.replace(/^The\s+/i, "");
+
+  const compactName = rawName
     .replaceAll("'", "")
     .split(/\s+/)
     .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
     .join("");
 
-  const candidates = [
-    `./images/${paddedNum}-${compactName}.jpg`,
-    `./images/${paddedNum}-${compactName}.png`,
-  ];
+  const compactShortName = shortName
+    .replaceAll("'", "")
+    .split(/\s+/)
+    .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+    .join("");
+
+  const snakeName = rawName
+    .toLowerCase()
+    .replaceAll("'", "")
+    .replace(/\s+/g, "_");
+
+  if (card.arcana === "major") {
+    const altCatNum = num === 16 ? 17 : num === 17 ? 16 : num;
+    const namesToTry = [...new Set([rawName, shortName])].filter(Boolean);
+    const numsToTry = [...new Set([num, altCatNum])];
+
+    for (const n of numsToTry) {
+      for (const nm of namesToTry) {
+        candidates.push(
+          `${folder}/${n}. ${nm}.png`,
+          `${folder}/${n}. ${nm}.jpg`
+        );
+      }
+    }
+  }
+
+  candidates.push(
+    `${folder}/${paddedNum}-${compactName}.jpg`,
+    `${folder}/${paddedNum}-${compactName}.png`,
+    `${folder}/${paddedNum}-${compactShortName}.jpg`,
+    `${folder}/${paddedNum}-${compactShortName}.png`,
+    `${folder}/${card.id}.jpg`,
+    `${folder}/${card.id}.png`,
+    `${folder}/${paddedNum}_${snakeName}.jpg`,
+    `${folder}/${paddedNum}_${snakeName}.png`
+  );
 
   if (card.suit) {
     const suitCap =
@@ -174,25 +270,24 @@ function getCandidateImagePaths(card) {
       14: ["King", "14"],
     };
 
-    if (num >= 1 && num <= 10) {
-      candidates.unshift(
-        `./images/${suitCap}${paddedNum}.jpg`,
-        `./images/${suitCap}${num}.jpg`,
-        `./images/${suitCap}${paddedNum}.png`,
-        `./images/${suitCap}${num}.png`
+    if (num >= 1 && num <= 14) {
+      candidates.push(
+        `${folder}/${suitCap}${paddedNum}.jpg`,
+        `${folder}/${suitCap}${num}.jpg`,
+        `${folder}/${suitCap}${paddedNum}.png`,
+        `${folder}/${suitCap}${num}.png`
       );
-    } else if (courtNames[num]) {
-      const [courtTitle, courtNum] = courtNames[num];
-      candidates.unshift(
-        `./images/${suitCap}${courtTitle}.jpg`,
-        `./images/${suitCap}${courtNum}.jpg`,
-        `./images/${suitCap}${courtTitle}.png`,
-        `./images/${suitCap}${courtNum}.png`
+    }
+    if (courtNames[num]) {
+      const [courtTitle] = courtNames[num];
+      candidates.push(
+        `${folder}/${suitCap}${courtTitle}.jpg`,
+        `${folder}/${suitCap}${courtTitle}.png`
       );
     }
   }
 
-  return candidates;
+  return [...new Set(candidates)];
 }
 
 function buildDarkOccultArtworkSvg(card) {
@@ -415,6 +510,7 @@ function handleGridClick(event) {
 }
 
 async function init() {
+  setSelectedPack(getSavedPackId());
   els.statusMessage.textContent = "Loading deck and spread data...";
   try {
     const [cardsRes, spreadsRes] = await Promise.all([
@@ -442,6 +538,7 @@ async function init() {
 
     els.drawAllBtn.addEventListener("click", handleDrawAll);
     els.resetBtn.addEventListener("click", resetSpread);
+    els.deckPackSelect?.addEventListener("change", handleDeckPackChange);
     els.spreadGrid.addEventListener("click", handleGridClick);
 
     resetSpread();

@@ -7,20 +7,27 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- Ambient dark-occult smoke & fog layers -->
+  <div class="occult-atmosphere" aria-hidden="true">
+    <div class="fog-layer fog-primary"></div>
+    <div class="fog-layer fog-crimson"></div>
+    <div class="fog-layer fog-wisp"></div>
+    <div class="vignette-overlay"></div>
+  </div>
+
   <main class="container">
     <header class="header">
-      <div class="occult-crest" aria-hidden="true">
-        <span class="crest-line"></span>
-        <span class="crest-glyph">⚸ ❖ ⚸</span>
-        <span class="crest-line"></span>
+      <div class="title-row">
+        <span class="crest-glyph" aria-hidden="true">⚸</span>
+        <h1 id="spread-title">Situation / Action / Outcome</h1>
+        <span class="crest-glyph" aria-hidden="true">⚸</span>
       </div>
-      <h1 id="spread-title">Situation / Action / Outcome</h1>
       <p id="spread-description" class="subtitle">
         Draw three cards for clarity on where things stand, what to do next, and where the path leads.
       </p>
     </header>
 
-    <section class="intention-box" aria-label="Reading focus">
+    <section class="top-bar" aria-label="Reading focus and draw controls">
       <label for="question-input" class="sr-only">Focus or question (optional)</label>
       <input
         id="question-input"
@@ -28,15 +35,24 @@
         placeholder="Cast a question into the abyss..."
         autocomplete="off"
       />
-    </section>
 
-    <section class="controls" aria-label="Draw controls">
-      <button id="draw-all-btn" type="button" class="btn-primary">Draw All 3 Cards</button>
-      <button id="reset-btn" type="button" class="btn-secondary">Reset Spread</button>
-      <label class="toggle">
-        <input id="reversals-toggle" type="checkbox" checked />
-        <span>Allow reversed cards</span>
-      </label>
+      <div class="controls">
+        <button id="draw-all-btn" type="button" class="btn-primary">Draw All 3</button>
+        <button id="reset-btn" type="button" class="btn-secondary">Reset</button>
+
+        <label class="deck-select-group" for="deck-pack-select">
+          <span class="deck-select-label">Arcana</span>
+          <select id="deck-pack-select" aria-label="Select arcana artwork style">
+            <option value="standard">Classic Arcana</option>
+            <option value="cats">Feline Arcana</option>
+          </select>
+        </label>
+
+        <label class="toggle">
+          <input id="reversals-toggle" type="checkbox" checked />
+          <span>Reversals</span>
+        </label>
+      </div>
     </section>
 
     <section id="status-message" class="status" role="status" aria-live="polite"></section>
