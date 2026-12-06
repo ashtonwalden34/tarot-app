@@ -1,0 +1,30 @@
+{
+  "spreads": [
+    {
+      "id": "situation_action_outcome",
+      "name": "Situation / Action / Outcome",
+      "description": "A grounded 3-card spread for clarity on where things stand, what to do next, and where the path leads.",
+      "cardCount": 3,
+      "positions": [
+        {
+          "index": 0,
+          "key": "situation",
+          "label": "Situation",
+          "prompt": "What is the core dynamic or reality of the current situation?"
+        },
+        {
+          "index": 1,
+          "key": "action",
+          "label": "Action",
+          "prompt": "What mindset, step, or approach is most helpful right now?"
+        },
+        {
+          "index": 2,
+          "key": "outcome",
+          "label": "Outcome",
+          "prompt": "What is the likely trajectory if you follow this path?"
+        }
+      ]
+    }
+  ]
+}
