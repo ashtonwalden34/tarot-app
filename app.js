@@ -6,12 +6,16 @@ const REVERSAL_CHANCE = 0.35;
 const state = {
   cards: [],
   spread: null,
+  remainingDeck: [],
+  slots: [],
 };
 
 const els = {
   spreadTitle: document.getElementById("spread-title"),
   spreadDescription: document.getElementById("spread-description"),
-  drawBtn: document.getElementById("draw-btn"),
+  questionInput: document.getElementById("question-input"),
+  drawAllBtn: document.getElementById("draw-all-btn"),
+  resetBtn: document.getElementById("reset-btn"),
   reversalsToggle: document.getElementById("reversals-toggle"),
   statusMessage: document.getElementById("status-message"),
   spreadGrid: document.getElementById("spread-grid"),
@@ -26,54 +30,125 @@ function shuffleFisherYates(items) {
   return copy;
 }
 
-function drawSpread(cards, spread, allowReversals) {
-  const shuffled = shuffleFisherYates(cards);
-  return spread.positions.map((pos, idx) => {
-    const card = shuffled[idx];
-    const isReversed = allowReversals && Math.random() < REVERSAL_CHANCE;
-    const orientationKey = isReversed ? "reversed" : "upright";
-    const meaning =
-      card.spreadMeanings?.[spread.id]?.[pos.key]?.[orientationKey] ??
-      "Meaning unavailable for this position.";
-    const keywords = card.keywords?.[orientationKey] ?? [];
+function createSlotEntry(position, card, allowReversals) {
+  const isReversed = allowReversals && Math.random() < REVERSAL_CHANCE;
+  const orientationKey = isReversed ? "reversed" : "upright";
+  const meaning =
+    card.spreadMeanings?.[state.spread.id]?.[position.key]?.[orientationKey] ??
+    "Meaning unavailable for this position.";
+  const keywords = card.keywords?.[orientationKey] ?? [];
 
-    return {
-      position: pos,
-      card,
-      isReversed,
-      orientationKey,
-      meaning,
-      keywords,
-    };
-  });
+  return {
+    position,
+    card,
+    isReversed,
+    orientationKey,
+    meaning,
+    keywords,
+  };
 }
 
-function renderReading(results) {
+function resetSpread() {
+  if (!state.spread) return;
+  state.remainingDeck = shuffleFisherYates(state.cards);
+  state.slots = state.spread.positions.map((pos) => ({
+    position: pos,
+    drawn: null,
+  }));
+  renderSpread();
+  els.statusMessage.textContent = `Deck shuffled (${state.remainingDeck.length} cards ready). Draw cards individually or all at once.`;
+}
+
+function drawSlotAt(index) {
+  const slot = state.slots[index];
+  if (!slot || slot.drawn) return;
+
+  if (!state.remainingDeck.length) {
+    state.remainingDeck = shuffleFisherYates(state.cards);
+  }
+
+  const card = state.remainingDeck.pop();
+  slot.drawn = createSlotEntry(
+    slot.position,
+    card,
+    els.reversalsToggle.checked
+  );
+
+  renderSpread();
+  const revealedCount = state.slots.filter((s) => Boolean(s.drawn)).length;
+  els.statusMessage.textContent = `Revealed ${slot.position.label}: ${slot.drawn.card.name} (${revealedCount}/${state.slots.length} drawn).`;
+}
+
+function handleDrawAll() {
+  if (!state.cards.length || !state.spread) return;
+
+  const allDrawn = state.slots.every((s) => Boolean(s.drawn));
+  if (allDrawn) {
+    resetSpread();
+  }
+
+  state.slots.forEach((slot, idx) => {
+    if (!slot.drawn) {
+      if (!state.remainingDeck.length) {
+        state.remainingDeck = shuffleFisherYates(state.cards);
+      }
+      const card = state.remainingDeck.pop();
+      slot.drawn = createSlotEntry(
+        slot.position,
+        card,
+        els.reversalsToggle.checked
+      );
+    }
+    return idx;
+  });
+
+  renderSpread();
+  els.statusMessage.textContent = `Drew ${state.slots.length} unique cards from ${state.cards.length} cards.`;
+}
+
+function renderSpread() {
   els.spreadGrid.innerHTML = "";
 
-  for (const item of results) {
+  state.slots.forEach((slot, index) => {
     const article = document.createElement("article");
-    article.className = "card-slot";
+    article.className = `card-slot ${slot.drawn ? "is-revealed" : "is-empty"}`;
 
-    const keywordsHtml = item.keywords
-      .map((kw) => `<span class="keyword-tag">${escapeHtml(kw)}</span>`)
-      .join("");
+    if (!slot.drawn) {
+      article.innerHTML = `
+        <div class="position-label">${escapeHtml(slot.position.label)}</div>
+        <p class="position-prompt">${escapeHtml(slot.position.prompt)}</p>
+        <div class="slot-placeholder">
+          <button
+            type="button"
+            class="btn-secondary draw-slot-btn"
+            data-index="${index}"
+          >
+            Draw ${escapeHtml(slot.position.label)}
+          </button>
+        </div>
+      `;
+    } else {
+      const { card, isReversed, meaning, keywords } = slot.drawn;
+      const keywordsHtml = keywords
+        .map((kw) => `<span class="keyword-tag">${escapeHtml(kw)}</span>`)
+        .join("");
 
-    article.innerHTML = `
-      <div class="position-label">${escapeHtml(item.position.label)}</div>
-      <p class="position-prompt">${escapeHtml(item.position.prompt)}</p>
-      <div class="card-title-row">
-        <h2 class="card-name">${escapeHtml(item.card.name)}</h2>
-        <span class="orientation-badge ${item.isReversed ? "is-reversed" : ""}">
-          ${item.isReversed ? "Reversed" : "Upright"}
-        </span>
-      </div>
-      <div class="keywords">${keywordsHtml}</div>
-      <p class="meaning">${escapeHtml(item.meaning)}</p>
-    `;
+      article.innerHTML = `
+        <div class="position-label">${escapeHtml(slot.position.label)}</div>
+        <p class="position-prompt">${escapeHtml(slot.position.prompt)}</p>
+        <div class="card-title-row">
+          <h2 class="card-name">${escapeHtml(card.name)}</h2>
+          <span class="orientation-badge ${isReversed ? "is-reversed" : ""}">
+            ${isReversed ? "Reversed" : "Upright"}
+          </span>
+        </div>
+        <div class="keywords">${keywordsHtml}</div>
+        <p class="meaning">${escapeHtml(meaning)}</p>
+      `;
+    }
 
     els.spreadGrid.appendChild(article);
-  }
+  });
 }
 
 function escapeHtml(str) {
@@ -85,15 +160,12 @@ function escapeHtml(str) {
     .replaceAll("'", "&#39;");
 }
 
-function handleDraw() {
-  if (!state.cards.length || !state.spread) return;
-  const results = drawSpread(
-    state.cards,
-    state.spread,
-    els.reversalsToggle.checked
-  );
-  renderReading(results);
-  els.statusMessage.textContent = `Drew ${results.length} unique cards from ${state.cards.length} cards.`;
+function handleGridClick(event) {
+  const btn = event.target.closest(".draw-slot-btn");
+  if (!btn) return;
+  const index = Number(btn.dataset.index);
+  if (!Number.isInteger(index)) return;
+  drawSlotAt(index);
 }
 
 async function init() {
@@ -121,9 +193,12 @@ async function init() {
 
     els.spreadTitle.textContent = state.spread.name;
     els.spreadDescription.textContent = state.spread.description;
-    els.drawBtn.addEventListener("click", handleDraw);
 
-    handleDraw();
+    els.drawAllBtn.addEventListener("click", handleDrawAll);
+    els.resetBtn.addEventListener("click", resetSpread);
+    els.spreadGrid.addEventListener("click", handleGridClick);
+
+    resetSpread();
   } catch (err) {
     els.statusMessage.textContent = `Could not initialize app: ${err.message}`;
   }
