@@ -49,20 +49,87 @@ const state = {
   slots: [],
   justRevealedIndices: new Set(),
   selectedPack: "standard",
+  castQuestion: "",
 };
 
 const els = {
   smokeCanvas: document.getElementById("smoke-canvas"),
   spreadTitle: document.getElementById("spread-title"),
   spreadDescription: document.getElementById("spread-description"),
+  questionForm: document.getElementById("void-question-form"),
   questionInput: document.getElementById("question-input"),
-  drawAllBtn: document.getElementById("draw-all-btn"),
   resetBtn: document.getElementById("reset-btn"),
   deckPackSelect: document.getElementById("deck-pack-select"),
-  reversalsToggle: document.getElementById("reversals-toggle"),
-  statusMessage: document.getElementById("status-message"),
   spreadGrid: document.getElementById("spread-grid"),
 };
+
+let smokeSurgeTimeout = null;
+let questionHideTimeout = null;
+
+function formatOccultTitle(rawTitle) {
+  return String(rawTitle || "Situation / Action / Outcome")
+    .split(/\s*\/\s*/)
+    .filter(Boolean);
+}
+
+function setSpreadHeading(rawTitle) {
+  if (!els.spreadTitle) return;
+  const parts = formatOccultTitle(rawTitle);
+  const glyphs = ["✦", "☽", "◈", "☾"];
+  els.spreadTitle.innerHTML = parts
+    .map((part, idx) => {
+      if (idx === 0) return escapeHtml(part);
+      const glyph = glyphs[(idx - 1) % glyphs.length];
+      return ` <span class="title-glyph" aria-hidden="true">${glyph}</span> ${escapeHtml(part)}`;
+    })
+    .join("");
+}
+
+function triggerSmokeSurge() {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    return;
+  }
+  document.body.classList.remove("smoke-surging");
+  void document.body.offsetWidth;
+  document.body.classList.add("smoke-surging");
+
+  if (smokeSurgeTimeout) {
+    clearTimeout(smokeSurgeTimeout);
+  }
+  smokeSurgeTimeout = setTimeout(() => {
+    document.body.classList.remove("smoke-surging");
+  }, 1180);
+}
+
+function handleQuestionSubmit(event) {
+  event.preventDefault();
+  if (!els.questionForm || !els.questionInput) return;
+
+  state.castQuestion = els.questionInput.value.trim();
+  triggerSmokeSurge();
+
+  els.questionForm.classList.remove("is-hidden");
+  els.questionForm.classList.add("is-vanishing");
+
+  if (questionHideTimeout) {
+    clearTimeout(questionHideTimeout);
+  }
+  questionHideTimeout = setTimeout(() => {
+    els.questionForm.classList.remove("is-vanishing");
+    els.questionForm.classList.add("is-hidden");
+  }, 720);
+}
+
+function restoreQuestionInput() {
+  if (questionHideTimeout) {
+    clearTimeout(questionHideTimeout);
+  }
+  state.castQuestion = "";
+  if (els.questionForm && els.questionInput) {
+    els.questionInput.value = "";
+    els.questionForm.classList.remove("is-vanishing", "is-hidden");
+  }
+}
 
 function startSmokeCanvas() {
   const canvas = els.smokeCanvas;
@@ -79,17 +146,17 @@ function startSmokeCanvas() {
   let puffs = [];
 
   function createPuff(initialRandomY = false) {
-    const isCrimson = Math.random() < 0.34;
+    const isEmber = Math.random() < 0.16;
     return {
       x: Math.random() * width,
-      y: initialRandomY ? Math.random() * height : height + Math.random() * 140,
-      radius: 90 + Math.random() * 165,
-      vx: (Math.random() - 0.5) * 0.45,
-      vy: -(0.28 + Math.random() * 0.48),
-      alpha: 0.05 + Math.random() * 0.08,
+      y: initialRandomY ? Math.random() * height : height + Math.random() * 170,
+      radius: 135 + Math.random() * 230,
+      vx: (Math.random() - 0.5) * 0.72,
+      vy: -(0.38 + Math.random() * 0.62),
+      alpha: 0.16 + Math.random() * 0.18,
       driftPhase: Math.random() * Math.PI * 2,
-      driftSpeed: 0.004 + Math.random() * 0.006,
-      isCrimson,
+      driftSpeed: 0.007 + Math.random() * 0.009,
+      isEmber,
     };
   }
 
@@ -101,7 +168,7 @@ function startSmokeCanvas() {
     canvas.height = Math.floor(height * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-    const targetCount = Math.min(28, Math.max(14, Math.floor(width / 55)));
+    const targetCount = Math.min(38, Math.max(20, Math.floor(width / 42)));
     puffs = Array.from({ length: targetCount }, () => createPuff(true));
   }
 
@@ -114,34 +181,34 @@ function startSmokeCanvas() {
     for (let i = 0; i < puffs.length; i += 1) {
       const p = puffs[i];
       p.driftPhase += p.driftSpeed;
-      p.x += p.vx + Math.sin(p.driftPhase) * 0.35;
+      p.x += p.vx + Math.sin(p.driftPhase) * 0.62;
       p.y += p.vy;
-      p.radius += 0.12;
+      p.radius += 0.2;
 
-      const lifeProgress = Math.max(0, Math.min(1, 1 - p.y / (height + 140)));
+      const lifeProgress = Math.max(0, Math.min(1, 1 - p.y / (height + 170)));
       const fadeEnvelope =
-        lifeProgress < 0.2
-          ? lifeProgress / 0.2
-          : Math.max(0, 1 - (lifeProgress - 0.55) / 0.45);
+        lifeProgress < 0.16
+          ? lifeProgress / 0.16
+          : Math.max(0, 1 - (lifeProgress - 0.52) / 0.48);
       const currentAlpha = p.alpha * fadeEnvelope;
 
-      if (currentAlpha > 0.003) {
+      if (currentAlpha > 0.005) {
         const grad = ctx.createRadialGradient(
           p.x,
           p.y,
-          p.radius * 0.08,
+          p.radius * 0.06,
           p.x,
           p.y,
           p.radius
         );
-        if (p.isCrimson) {
-          grad.addColorStop(0, `rgba(175, 18, 34, ${currentAlpha * 1.25})`);
-          grad.addColorStop(0.55, `rgba(92, 7, 15, ${currentAlpha * 0.65})`);
-          grad.addColorStop(1, "rgba(10, 2, 5, 0)");
+        if (p.isEmber) {
+          grad.addColorStop(0, `rgba(196, 37, 56, ${currentAlpha * 0.85})`);
+          grad.addColorStop(0.55, `rgba(74, 14, 22, ${currentAlpha * 0.42})`);
+          grad.addColorStop(1, "rgba(0, 0, 0, 0)");
         } else {
-          grad.addColorStop(0, `rgba(212, 194, 202, ${currentAlpha})`);
-          grad.addColorStop(0.55, `rgba(128, 108, 118, ${currentAlpha * 0.52})`);
-          grad.addColorStop(1, "rgba(12, 8, 11, 0)");
+          grad.addColorStop(0, `rgba(218, 204, 212, ${currentAlpha})`);
+          grad.addColorStop(0.55, `rgba(116, 102, 112, ${currentAlpha * 0.52})`);
+          grad.addColorStop(1, "rgba(0, 0, 0, 0)");
         }
 
         ctx.fillStyle = grad;
@@ -196,8 +263,8 @@ function shuffleFisherYates(items) {
   return copy;
 }
 
-function createSlotEntry(position, card, allowReversals) {
-  const isReversed = allowReversals && Math.random() < REVERSAL_CHANCE;
+function createSlotEntry(position, card) {
+  const isReversed = Math.random() < REVERSAL_CHANCE;
   const orientationKey = isReversed ? "reversed" : "upright";
   const meaning =
     card.spreadMeanings?.[state.spread.id]?.[position.key]?.[orientationKey] ??
@@ -216,6 +283,7 @@ function createSlotEntry(position, card, allowReversals) {
 
 function resetSpread() {
   if (!state.spread) return;
+  restoreQuestionInput();
   state.remainingDeck = shuffleFisherYates(state.cards);
   state.slots = state.spread.positions.map((pos) => ({
     position: pos,
@@ -223,8 +291,6 @@ function resetSpread() {
   }));
   state.justRevealedIndices.clear();
   renderSpread();
-  const packLabel = DECK_PACKS[state.selectedPack]?.label || "Classic Arcana";
-  els.statusMessage.textContent = `${packLabel} awaits (${state.remainingDeck.length} cards in the dark). Draw cards one by one or invoke all three.`;
 }
 
 function drawSlotAt(index) {
@@ -236,45 +302,11 @@ function drawSlotAt(index) {
   }
 
   const card = state.remainingDeck.pop();
-  slot.drawn = createSlotEntry(
-    slot.position,
-    card,
-    els.reversalsToggle.checked
-  );
+  slot.drawn = createSlotEntry(slot.position, card);
   state.justRevealedIndices = new Set([index]);
 
+  triggerSmokeSurge();
   renderSlotAt(index);
-  const revealedCount = state.slots.filter((s) => Boolean(s.drawn)).length;
-  els.statusMessage.textContent = `Revealed ${slot.position.label}: ${slot.drawn.card.name} (${revealedCount}/${state.slots.length} drawn).`;
-}
-
-function handleDrawAll() {
-  if (!state.cards.length || !state.spread) return;
-
-  const allDrawn = state.slots.every((s) => Boolean(s.drawn));
-  if (allDrawn) {
-    resetSpread();
-  }
-
-  const revealedNow = [];
-  state.slots.forEach((slot, idx) => {
-    if (!slot.drawn) {
-      if (!state.remainingDeck.length) {
-        state.remainingDeck = shuffleFisherYates(state.cards);
-      }
-      const card = state.remainingDeck.pop();
-      slot.drawn = createSlotEntry(
-        slot.position,
-        card,
-        els.reversalsToggle.checked
-      );
-      revealedNow.push(idx);
-    }
-  });
-
-  state.justRevealedIndices = new Set(revealedNow);
-  revealedNow.forEach((idx) => renderSlotAt(idx));
-  els.statusMessage.textContent = `Invoked ${state.slots.length} cards from the ${state.cards.length}-card deck.`;
 }
 
 function handleDeckPackChange(event) {
@@ -283,17 +315,15 @@ function handleDeckPackChange(event) {
 
   state.justRevealedIndices.clear();
   state.slots.forEach((_, idx) => renderSlotAt(idx));
-
-  const packLabel = DECK_PACKS[state.selectedPack]?.label || "Selected Arcana";
-  els.statusMessage.textContent = `Switched to ${packLabel}.`;
 }
 
 function getCardTopIndex(card) {
   if (card.arcana === "major") {
     return ROMAN_NUMERALS[card.number] ?? String(card.number);
   }
-  if (card.number === 1) return "A";
-  if (card.number >= 2 && card.number <= 10) return String(card.number);
+  if (card.number >= 1 && card.number <= 10) {
+    return ROMAN_NUMERALS[card.number] ?? String(card.number);
+  }
   const courtCodes = { 11: "P", 12: "Kn", 13: "Q", 14: "K" };
   return courtCodes[card.number] ?? "";
 }
@@ -394,34 +424,34 @@ function buildDarkOccultArtworkSvg(card) {
 
   const motifBySuit = {
     major: `
-      <circle cx="100" cy="118" r="56" fill="none" stroke="#940b19" stroke-width="1.2" stroke-dasharray="3 4"/>
-      <polygon points="100,48 156,148 44,148" fill="none" stroke="#e01e32" stroke-width="1.4"/>
-      <polygon points="100,188 156,88 44,88" fill="none" stroke="#54050e" stroke-width="1.1"/>
-      <circle cx="100" cy="118" r="26" fill="#0b0306" stroke="#e01e32" stroke-width="1.2"/>
+      <circle cx="100" cy="118" r="56" fill="none" stroke="#7a1320" stroke-width="1.2" stroke-dasharray="3 4"/>
+      <polygon points="100,48 156,148 44,148" fill="none" stroke="#c42538" stroke-width="1.4"/>
+      <polygon points="100,188 156,88 44,88" fill="none" stroke="#420912" stroke-width="1.1"/>
+      <circle cx="100" cy="118" r="26" fill="#070507" stroke="#c42538" stroke-width="1.2"/>
     `,
     wands: `
-      <line x1="100" y1="36" x2="100" y2="200" stroke="#940b19" stroke-width="2"/>
-      <polygon points="100,52 142,118 100,184 58,118" fill="none" stroke="#e01e32" stroke-width="1.3"/>
-      <circle cx="100" cy="118" r="30" fill="#0b0306" stroke="#940b19" stroke-width="1.2"/>
-      <path d="M74 68 L126 168 M126 68 L74 168" stroke="#42040a" stroke-width="1"/>
+      <line x1="100" y1="36" x2="100" y2="200" stroke="#7a1320" stroke-width="2"/>
+      <polygon points="100,52 142,118 100,184 58,118" fill="none" stroke="#c42538" stroke-width="1.3"/>
+      <circle cx="100" cy="118" r="30" fill="#070507" stroke="#7a1320" stroke-width="1.2"/>
+      <path d="M74 68 L126 168 M126 68 L74 168" stroke="#36060d" stroke-width="1"/>
     `,
     cups: `
-      <path d="M52 72 Q100 140 148 72" fill="none" stroke="#e01e32" stroke-width="1.4"/>
-      <path d="M52 164 Q100 96 148 164" fill="none" stroke="#940b19" stroke-width="1.2"/>
-      <circle cx="100" cy="118" r="46" fill="none" stroke="#54050e" stroke-width="1.2" stroke-dasharray="4 3"/>
-      <circle cx="100" cy="118" r="27" fill="#0b0306" stroke="#e01e32" stroke-width="1.2"/>
+      <path d="M52 72 Q100 140 148 72" fill="none" stroke="#c42538" stroke-width="1.4"/>
+      <path d="M52 164 Q100 96 148 164" fill="none" stroke="#7a1320" stroke-width="1.2"/>
+      <circle cx="100" cy="118" r="46" fill="none" stroke="#420912" stroke-width="1.2" stroke-dasharray="4 3"/>
+      <circle cx="100" cy="118" r="27" fill="#070507" stroke="#c42538" stroke-width="1.2"/>
     `,
     swords: `
-      <line x1="100" y1="30" x2="100" y2="206" stroke="#e01e32" stroke-width="1.8"/>
-      <line x1="66" y1="84" x2="134" y2="84" stroke="#e01e32" stroke-width="1.8"/>
-      <polygon points="100,44 150,118 100,192 50,118" fill="none" stroke="#54050e" stroke-width="1.2"/>
-      <circle cx="100" cy="118" r="27" fill="#0b0306" stroke="#940b19" stroke-width="1.2"/>
+      <line x1="100" y1="30" x2="100" y2="206" stroke="#c42538" stroke-width="1.8"/>
+      <line x1="66" y1="84" x2="134" y2="84" stroke="#c42538" stroke-width="1.8"/>
+      <polygon points="100,44 150,118 100,192 50,118" fill="none" stroke="#420912" stroke-width="1.2"/>
+      <circle cx="100" cy="118" r="27" fill="#070507" stroke="#7a1320" stroke-width="1.2"/>
     `,
     pentacles: `
-      <circle cx="100" cy="118" r="58" fill="none" stroke="#e01e32" stroke-width="1.4"/>
-      <circle cx="100" cy="118" r="48" fill="none" stroke="#54050e" stroke-width="1"/>
-      <polygon points="100,62 114,102 156,102 122,126 135,166 100,141 65,166 78,126 44,102 86,102" fill="none" stroke="#940b19" stroke-width="1.2"/>
-      <circle cx="100" cy="118" r="26" fill="#0b0306" stroke="#e01e32" stroke-width="1.2"/>
+      <circle cx="100" cy="118" r="58" fill="none" stroke="#c42538" stroke-width="1.4"/>
+      <circle cx="100" cy="118" r="48" fill="none" stroke="#420912" stroke-width="1"/>
+      <polygon points="100,62 114,102 156,102 122,126 135,166 100,141 65,166 78,126 44,102 86,102" fill="none" stroke="#7a1320" stroke-width="1.2"/>
+      <circle cx="100" cy="118" r="26" fill="#070507" stroke="#c42538" stroke-width="1.2"/>
     `,
   };
 
@@ -429,14 +459,14 @@ function buildDarkOccultArtworkSvg(card) {
     <svg class="card-fallback-svg" viewBox="0 0 200 236" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${escapeHtml(card.name)} illustration">
       <defs>
         <radialGradient id="abyss-${escapeHtml(card.id)}" cx="50%" cy="45%" r="60%">
-          <stop offset="0%" stop-color="#29040a"/>
-          <stop offset="65%" stop-color="#090306"/>
-          <stop offset="100%" stop-color="#020102"/>
+          <stop offset="0%" stop-color="#21060b"/>
+          <stop offset="65%" stop-color="#060406"/>
+          <stop offset="100%" stop-color="#000000"/>
         </radialGradient>
       </defs>
       <rect width="200" height="236" fill="url(#abyss-${escapeHtml(card.id)})"/>
-      <rect x="8" y="8" width="184" height="220" rx="6" fill="none" stroke="#42040a" stroke-width="1"/>
-      <path d="M16 24 L24 16 M184 24 L176 16 M16 212 L24 220 M184 212 L176 220" stroke="#940b19" stroke-width="1.2"/>
+      <rect x="8" y="8" width="184" height="220" rx="6" fill="none" stroke="#36060d" stroke-width="1"/>
+      <path d="M16 24 L24 16 M184 24 L176 16 M16 212 L24 220 M184 212 L176 220" stroke="#7a1320" stroke-width="1.2"/>
       ${motifBySuit[suit] || motifBySuit.major}
       <text x="100" y="128" text-anchor="middle" font-size="28">${icon}</text>
     </svg>
@@ -498,12 +528,13 @@ function renderInfoIconsHtml(card) {
   }
 
   if (card.number >= 2 && card.number <= 10) {
+    const numeral = ROMAN_NUMERALS[card.number] ?? card.number;
     const repeatedPips = Array.from({ length: card.number }, () => {
       return `<span class="pip-item">${escapeHtml(icon)}</span>`;
     }).join("");
 
     return `
-      <div class="info-icons-row count-${card.number}" aria-label="${card.number} ${escapeHtml(card.suit)} icons">
+      <div class="info-icons-row count-${card.number}" aria-label="${escapeHtml(numeral)} ${escapeHtml(card.suit)} icons">
         ${repeatedPips}
       </div>
     `;
@@ -520,6 +551,9 @@ function renderInfoIconsHtml(card) {
 }
 
 function buildSlotInnerHtml(slot, index) {
+  const sigilCycle = ["☽", "✦", "◈"];
+  const cardSigil = sigilCycle[index % sigilCycle.length];
+
   if (!slot.drawn) {
     return `
       <div class="position-header">
@@ -530,7 +564,7 @@ function buildSlotInnerHtml(slot, index) {
       <div class="tarot-visual-frame">
         <div class="tarot-back" role="region" aria-label="${escapeHtml(slot.position.label)} card slot">
           <div class="tarot-back-inner">
-            <span class="tarot-back-star" aria-hidden="true">⚸</span>
+            <span class="tarot-back-star" aria-hidden="true">${cardSigil}</span>
             <button
               type="button"
               class="btn-secondary draw-slot-btn"
@@ -623,7 +657,6 @@ function handleGridClick(event) {
 async function init() {
   startSmokeCanvas();
   setSelectedPack(getSavedPackId());
-  els.statusMessage.textContent = "Summoning deck and spread data...";
   try {
     const [cardsRes, spreadsRes] = await Promise.all([
       fetch(CARDS_URL),
@@ -645,17 +678,17 @@ async function init() {
       throw new Error("Deck or spread data is empty.");
     }
 
-    els.spreadTitle.textContent = state.spread.name;
+    setSpreadHeading(state.spread.name);
     els.spreadDescription.textContent = state.spread.description;
 
-    els.drawAllBtn.addEventListener("click", handleDrawAll);
+    els.questionForm?.addEventListener("submit", handleQuestionSubmit);
     els.resetBtn.addEventListener("click", resetSpread);
     els.deckPackSelect?.addEventListener("change", handleDeckPackChange);
     els.spreadGrid.addEventListener("click", handleGridClick);
 
     resetSpread();
   } catch (err) {
-    els.statusMessage.textContent = `Could not initialize app: ${err.message}`;
+    els.spreadGrid.innerHTML = `<p class="position-prompt">Could not initialize app: ${escapeHtml(err.message)}</p>`;
   }
 }
 

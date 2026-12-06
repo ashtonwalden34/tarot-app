@@ -3,42 +3,48 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Daily Tarot — Situation / Action / Outcome</title>
+  <title>Daily Tarot — Situation ☽ Action ✦ Outcome</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <div class="occult-atmosphere" aria-hidden="true">
-    <canvas id="smoke-canvas" class="smoke-canvas"></canvas>
+    <div class="smoke-bank smoke-bank-void"></div>
     <div class="smoke-bank smoke-bank-left"></div>
     <div class="smoke-bank smoke-bank-right"></div>
-    <div class="smoke-bank smoke-bank-crimson"></div>
+    <div class="smoke-bank smoke-bank-under"></div>
     <div class="ritual-sigil-ring"></div>
+    <canvas id="smoke-canvas" class="smoke-canvas"></canvas>
+    <div class="smoke-surge-veil"></div>
     <div class="vignette-overlay"></div>
   </div>
 
   <main class="container">
     <header class="header">
       <div class="title-row">
-        <span class="crest-glyph" aria-hidden="true">⚸</span>
-        <h1 id="spread-title">Situation / Action / Outcome</h1>
-        <span class="crest-glyph" aria-hidden="true">⚸</span>
+        <span class="crest-glyph" aria-hidden="true">☽ ✦</span>
+        <h1 id="spread-title">
+          Situation <span class="title-glyph" aria-hidden="true">✦</span> Action <span class="title-glyph" aria-hidden="true">☽</span> Outcome
+        </h1>
+        <span class="crest-glyph" aria-hidden="true">✦ ☾</span>
       </div>
       <p id="spread-description" class="subtitle">
-        Draw three cards for clarity on where things stand, what to do next, and where the path leads.
+        Peer through the veil at what lingers beneath, what compels your hand, and what waits in the dark.
       </p>
     </header>
 
     <section class="top-bar" aria-label="Reading focus and draw controls">
-      <label for="question-input" class="sr-only">Focus or question (optional)</label>
-      <input
-        id="question-input"
-        type="text"
-        placeholder="Whisper an inquiry into the smoke..."
-        autocomplete="off"
-      />
+      <form id="void-question-form" class="void-question-form">
+        <label for="question-input" class="sr-only">Focus or question (optional)</label>
+        <input
+          id="question-input"
+          type="text"
+          placeholder="Offer a question to the hollow void..."
+          autocomplete="off"
+        />
+        <button id="submit-question-btn" type="submit" class="btn-void">Cast</button>
+      </form>
 
       <div class="controls">
-        <button id="draw-all-btn" type="button" class="btn-primary">Invoke All 3</button>
         <button id="reset-btn" type="button" class="btn-secondary">Cleanse</button>
 
         <label class="deck-select-group" for="deck-pack-select">
@@ -48,15 +54,8 @@
             <option value="cats">Feline Arcana</option>
           </select>
         </label>
-
-        <label class="toggle">
-          <input id="reversals-toggle" type="checkbox" checked />
-          <span>Reversals</span>
-        </label>
       </div>
     </section>
-
-    <section id="status-message" class="status" role="status" aria-live="polite"></section>
 
     <!-- All 3 cards sit side-by-side on iPad & desktop, stacking on mobile -->
     <section id="spread-grid" class="spread-grid" aria-label="Three-card spread"></section>

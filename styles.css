@@ -1,22 +1,22 @@
 :root {
-  --bg: #020102;
-  --bg-abyss: rgba(145, 8, 22, 0.42);
-  --surface: #070305;
-  --surface-elevated: #12070d;
-  --surface-hover: #1e0b14;
-  --card-face: #050204;
-  --text: #f3e7e9;
-  --muted: #9e828b;
-  --crimson: #940b19;
-  --crimson-bright: #e01e32;
-  --crimson-glow: rgba(224, 30, 50, 0.55);
-  --crimson-soft: rgba(148, 11, 25, 0.25);
-  --crimson-border: rgba(212, 24, 44, 0.58);
-  --crimson-frame: rgba(148, 11, 25, 0.36);
-  --reversed: #ea663c;
-  --reversed-soft: rgba(234, 102, 60, 0.2);
-  --border: rgba(243, 231, 233, 0.1);
-  --shadow: 0 26px 60px rgba(0, 0, 0, 0.96);
+  --bg: #000000;
+  --bg-abyss: rgba(58, 12, 18, 0.14);
+  --surface: rgba(2, 1, 2, 0.88);
+  --surface-elevated: rgba(8, 5, 8, 0.9);
+  --surface-hover: rgba(16, 10, 15, 0.95);
+  --card-face: #020102;
+  --text: #ece4e7;
+  --muted: #8c7b83;
+  --crimson: #7a1320;
+  --crimson-bright: #c42538;
+  --crimson-glow: rgba(196, 37, 56, 0.34);
+  --crimson-soft: rgba(122, 19, 32, 0.16);
+  --crimson-border: rgba(168, 28, 46, 0.42);
+  --crimson-frame: rgba(122, 19, 32, 0.25);
+  --reversed: #d66a48;
+  --reversed-soft: rgba(214, 106, 72, 0.15);
+  --border: rgba(236, 228, 231, 0.08);
+  --shadow: 0 28px 64px #000000;
   --radius-card: 13px;
   --radius-inner: 9px;
   --radius-md: 8px;
@@ -37,9 +37,8 @@ body {
   min-height: 100dvh;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   background:
-    radial-gradient(ellipse 90% 48% at 50% -2%, var(--bg-abyss) 0%, transparent 72%),
-    radial-gradient(circle at 15% 88%, rgba(110, 8, 18, 0.28) 0%, transparent 55%),
-    radial-gradient(circle at 85% 85%, rgba(110, 8, 18, 0.28) 0%, transparent 55%),
+    radial-gradient(ellipse 90% 42% at 50% -6%, var(--bg-abyss) 0%, transparent 72%),
+    radial-gradient(circle at 50% 65%, rgba(22, 18, 22, 0.22) 0%, transparent 65%),
     var(--bg);
   color: var(--text);
   line-height: 1.45;
@@ -47,13 +46,14 @@ body {
   padding-bottom: env(safe-area-inset-bottom, 0.75rem);
 }
 
-/* Smoke & Occult Atmosphere */
+/* Void Smoke & Momentary Surge */
 .occult-atmosphere {
   position: fixed;
   inset: 0;
   z-index: 0;
   pointer-events: none;
   overflow: hidden;
+  background: var(--bg);
 }
 
 .smoke-canvas {
@@ -67,38 +67,72 @@ body {
 .smoke-bank {
   position: absolute;
   border-radius: 50%;
-  filter: blur(42px);
+  filter: blur(38px);
   will-change: transform, opacity;
 }
 
 .smoke-bank-left {
   left: -18%;
-  bottom: -18%;
-  width: 66vw;
-  height: 58vh;
+  bottom: -14%;
+  width: 76vw;
+  height: 64vh;
   background:
-    radial-gradient(circle at 45% 55%, rgba(196, 176, 184, 0.2) 0%, rgba(120, 98, 108, 0.09) 48%, transparent 75%);
-  animation: bankDriftLeft 18s ease-in-out infinite alternate;
+    radial-gradient(circle at 45% 55%, rgba(196, 184, 192, 0.28) 0%, rgba(92, 84, 92, 0.12) 50%, transparent 75%);
+  animation: bankDriftLeft 14s ease-in-out infinite alternate;
 }
 
 .smoke-bank-right {
   right: -18%;
-  bottom: -20%;
-  width: 68vw;
-  height: 60vh;
+  bottom: -14%;
+  width: 78vw;
+  height: 66vh;
   background:
-    radial-gradient(circle at 55% 55%, rgba(188, 168, 176, 0.18) 0%, rgba(112, 92, 102, 0.08) 50%, transparent 75%);
-  animation: bankDriftRight 22s ease-in-out infinite alternate-reverse;
+    radial-gradient(circle at 55% 55%, rgba(188, 176, 184, 0.26) 0%, rgba(86, 78, 86, 0.11) 52%, transparent 75%);
+  animation: bankDriftRight 17s ease-in-out infinite alternate-reverse;
 }
 
-.smoke-bank-crimson {
-  left: 10%;
-  top: -18%;
-  width: 80vw;
+/* Heavy billowing mist rolling below the cards */
+.smoke-bank-under {
+  left: -12%;
+  right: -12%;
+  bottom: -18%;
+  height: 44vh;
+  border-radius: 45%;
+  filter: blur(30px);
+  background:
+    radial-gradient(ellipse 46% 85% at 24% 72%, rgba(206, 194, 202, 0.3) 0%, transparent 72%),
+    radial-gradient(ellipse 52% 90% at 52% 82%, rgba(125, 112, 120, 0.24) 0%, transparent 74%),
+    radial-gradient(ellipse 46% 85% at 78% 72%, rgba(206, 194, 202, 0.28) 0%, transparent 72%);
+  animation: underCardsPlume 12s ease-in-out infinite alternate;
+}
+
+.smoke-bank-void {
+  left: 8%;
+  top: -20%;
+  width: 84vw;
   height: 46vh;
   background:
-    radial-gradient(ellipse at 50% 40%, rgba(168, 14, 30, 0.26) 0%, rgba(88, 6, 15, 0.13) 52%, transparent 75%);
+    radial-gradient(ellipse at 50% 40%, rgba(138, 124, 134, 0.16) 0%, rgba(42, 34, 40, 0.08) 54%, transparent 75%);
   animation: bankDriftTop 15s ease-in-out infinite alternate;
+}
+
+/* Momentary full-screen smoke surge on draw/cast */
+.smoke-surge-veil {
+  position: fixed;
+  inset: -12%;
+  z-index: 3;
+  opacity: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 25% 35%, rgba(216, 202, 210, 0.32) 0%, transparent 52%),
+    radial-gradient(circle at 75% 40%, rgba(204, 190, 198, 0.3) 0%, transparent 54%),
+    radial-gradient(circle at 50% 65%, rgba(140, 124, 134, 0.32) 0%, transparent 58%),
+    radial-gradient(circle at 50% 30%, rgba(186, 172, 180, 0.24) 0%, transparent 62%);
+  filter: blur(26px);
+}
+
+body.smoke-surging .smoke-surge-veil {
+  animation: fullScreenSmokeSurge 1.15s cubic-bezier(0.18, 0.85, 0.32, 1) forwards;
 }
 
 .ritual-sigil-ring {
@@ -109,11 +143,11 @@ body {
   aspect-ratio: 1 / 1;
   transform: translate(-50%, -50%);
   border-radius: 50%;
-  border: 1px dashed rgba(224, 30, 50, 0.26);
+  border: 1px dashed rgba(204, 188, 196, 0.14);
   box-shadow:
-    inset 0 0 70px rgba(148, 11, 25, 0.18),
-    0 0 0 28px rgba(243, 231, 233, 0.025);
-  opacity: 0.75;
+    inset 0 0 70px rgba(255, 255, 255, 0.03),
+    0 0 0 28px rgba(236, 228, 231, 0.02);
+  opacity: 0.72;
   animation: slowRitualTurn 90s linear infinite;
 }
 
@@ -122,14 +156,14 @@ body {
   position: absolute;
   inset: 9%;
   border-radius: 50%;
-  border: 1px solid rgba(224, 30, 50, 0.18);
+  border: 1px solid rgba(196, 37, 56, 0.14);
 }
 
 .ritual-sigil-ring::after {
   content: "";
   position: absolute;
   inset: 18%;
-  border: 1px solid rgba(224, 30, 50, 0.14);
+  border: 1px solid rgba(204, 188, 196, 0.1);
   transform: rotate(45deg);
 }
 
@@ -137,39 +171,65 @@ body {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 50% 45%, transparent 34%, rgba(0, 0, 0, 0.78) 100%),
-    linear-gradient(180deg, rgba(0, 0, 0, 0.18) 0%, transparent 18%, transparent 82%, rgba(0, 0, 0, 0.85) 100%);
+    radial-gradient(circle at 50% 45%, transparent 34%, #000000 100%),
+    linear-gradient(180deg, #000000 0%, transparent 14%, transparent 84%, #000000 100%);
+}
+
+@keyframes fullScreenSmokeSurge {
+  0% {
+    opacity: 0;
+    transform: scale(0.92) translateY(18px);
+  }
+  32% {
+    opacity: 0.92;
+    transform: scale(1.04) translateY(-6px);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.14) translateY(-28px);
+  }
+}
+
+@keyframes underCardsPlume {
+  0% {
+    transform: translate3d(-4%, 6px, 0) scale(0.97);
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate3d(4%, -8px, 0) scale(1.06);
+    opacity: 1;
+  }
 }
 
 @keyframes bankDriftLeft {
   0% {
-    transform: translate3d(-4%, 3%, 0) scale(0.95);
-    opacity: 0.7;
+    transform: translate3d(-5%, 4%, 0) scale(0.95);
+    opacity: 0.75;
   }
   100% {
-    transform: translate3d(6%, -4%, 0) scale(1.1);
+    transform: translate3d(7%, -5%, 0) scale(1.12);
     opacity: 1;
   }
 }
 
 @keyframes bankDriftRight {
   0% {
-    transform: translate3d(4%, 3%, 0) scale(1.05);
-    opacity: 0.68;
+    transform: translate3d(5%, 4%, 0) scale(1.06);
+    opacity: 0.72;
   }
   100% {
-    transform: translate3d(-6%, -4%, 0) scale(0.95);
-    opacity: 0.98;
+    transform: translate3d(-7%, -5%, 0) scale(0.95);
+    opacity: 1;
   }
 }
 
 @keyframes bankDriftTop {
   0% {
-    transform: translate3d(-4%, -2%, 0) scaleX(0.96);
-    opacity: 0.72;
+    transform: translate3d(-5%, -2%, 0) scaleX(0.96);
+    opacity: 0.76;
   }
   100% {
-    transform: translate3d(4%, 3%, 0) scaleX(1.06);
+    transform: translate3d(5%, 3%, 0) scaleX(1.08);
     opacity: 1;
   }
 }
@@ -185,20 +245,54 @@ body {
 
 @keyframes horrorFlicker {
   0%, 100% {
-    text-shadow: 0 0 20px rgba(224, 30, 50, 0.45), 0 0 2px rgba(243, 231, 233, 0.2);
+    text-shadow: 0 0 18px rgba(236, 228, 231, 0.14), 0 0 28px rgba(196, 37, 56, 0.24);
   }
   42% {
-    text-shadow: 0 0 28px rgba(224, 30, 50, 0.62);
+    text-shadow: 0 0 24px rgba(236, 228, 231, 0.22), 0 0 34px rgba(196, 37, 56, 0.34);
   }
   44% {
-    text-shadow: 0 0 8px rgba(224, 30, 50, 0.16);
+    text-shadow: 0 0 8px rgba(196, 37, 56, 0.12);
   }
   46% {
-    text-shadow: 0 0 24px rgba(224, 30, 50, 0.52);
+    text-shadow: 0 0 20px rgba(236, 228, 231, 0.18), 0 0 30px rgba(196, 37, 56, 0.28);
   }
 }
 
-/* Brisk, clean smoky fade-out on ONLY the slot that was just drawn (0.75s) */
+/* Void suction & crimson rift effect when casting question into the void */
+@keyframes castIntoVoidRift {
+  0% {
+    opacity: 1;
+    filter: blur(0px);
+    transform: scale(1) translateY(0);
+    letter-spacing: 0;
+    box-shadow: 0 0 0 rgba(196, 37, 56, 0);
+  }
+  38% {
+    opacity: 0.92;
+    filter: blur(2px);
+    transform: scale(1.03, 0.92) translateY(-2px);
+    letter-spacing: 0.08em;
+    border-color: var(--crimson-bright);
+    box-shadow:
+      0 0 24px rgba(196, 37, 56, 0.52),
+      inset 0 0 18px rgba(196, 37, 56, 0.32);
+  }
+  75% {
+    opacity: 0.35;
+    filter: blur(8px);
+    transform: scale(0.76, 0.22) translateY(-10px);
+    letter-spacing: 0.22em;
+    box-shadow: 0 0 36px rgba(196, 37, 56, 0.65);
+  }
+  100% {
+    opacity: 0;
+    filter: blur(16px);
+    transform: scale(0.2, 0.04) translateY(-16px);
+    letter-spacing: 0.3em;
+  }
+}
+
+/* Fast (0.5s) smoky fade-out on ONLY the slot that was just drawn */
 @keyframes promptSmokeFadeOut {
   0% {
     opacity: 1;
@@ -206,18 +300,18 @@ body {
     transform: translateY(0) scale(1);
     max-height: 4.5rem;
   }
-  55% {
+  50% {
     opacity: 0.45;
     filter: blur(5px);
     transform: translateY(-6px) scale(1.03);
-    color: #e6ccd4;
-    text-shadow: 0 0 12px rgba(224, 30, 50, 0.45);
+    color: #ebe2e6;
+    text-shadow: 0 0 14px rgba(196, 37, 56, 0.4);
     max-height: 4.5rem;
   }
   100% {
     opacity: 0;
-    filter: blur(10px);
-    transform: translateY(-10px) scale(1.05);
+    filter: blur(11px);
+    transform: translateY(-12px) scale(1.06);
     max-height: 0;
     margin-top: 0;
     margin-bottom: 0;
@@ -247,10 +341,10 @@ body {
   padding: clamp(0.6rem, 1.8vw, 1.05rem) clamp(0.75rem, 2vw, 1.5rem) 2.25rem;
 }
 
-/* Minimal Horror Header */
+/* Minimal Gothic Header */
 .header {
   text-align: center;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.55rem;
 }
 
 .title-row {
@@ -260,10 +354,21 @@ body {
   gap: 0.65rem;
 }
 
-.crest-glyph {
-  font-size: 0.9rem;
+.crest-glyph,
+.title-glyph {
   color: var(--crimson-bright);
   text-shadow: 0 0 16px var(--crimson-glow);
+}
+
+.crest-glyph {
+  font-size: 0.92rem;
+  letter-spacing: 0.2em;
+}
+
+.title-glyph {
+  font-size: 0.72em;
+  margin: 0 0.24em;
+  vertical-align: middle;
 }
 
 .header h1 {
@@ -291,33 +396,62 @@ body {
   justify-content: center;
   gap: 0.45rem 0.7rem;
   max-width: 1020px;
-  margin: 0 auto 0.4rem;
+  margin: 0 auto 0.75rem;
 }
 
-.top-bar input {
-  flex: 1 1 220px;
-  max-width: 300px;
+.void-question-form {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex: 1 1 250px;
+  max-width: 360px;
+}
+
+.void-question-form.is-vanishing {
+  animation: castIntoVoidRift 0.72s cubic-bezier(0.22, 0.85, 0.36, 1) forwards;
+  pointer-events: none;
+}
+
+.void-question-form.is-hidden {
+  display: none;
+}
+
+.void-question-form input {
+  flex: 1;
+  min-width: 0;
   min-height: 36px;
   padding: 0.4rem 0.78rem;
   font-size: 0.86rem;
   color: var(--text);
-  background: rgba(5, 2, 5, 0.9);
-  border: 1px solid rgba(148, 11, 25, 0.38);
+  background: #000000;
+  border: 1px solid var(--border);
   border-radius: var(--radius-md);
   outline: none;
-  box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.9);
+  box-shadow: inset 0 2px 10px #000000;
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.top-bar input::placeholder {
-  color: rgba(158, 130, 139, 0.58);
+.void-question-form input::placeholder {
+  color: rgba(140, 123, 131, 0.58);
 }
 
-.top-bar input:focus {
-  border-color: var(--crimson-bright);
+.void-question-form input:focus {
+  border-color: var(--crimson-border);
   box-shadow:
-    inset 0 2px 10px rgba(0, 0, 0, 0.9),
+    inset 0 2px 10px #000000,
     0 0 0 3px var(--crimson-soft);
+}
+
+.btn-void {
+  background: linear-gradient(180deg, #5e0d18 0%, #0d0002 100%);
+  color: var(--text);
+  border: 1px solid var(--crimson-border);
+  box-shadow: 0 0 14px rgba(0, 0, 0, 0.85);
+}
+
+.btn-void:hover {
+  background: linear-gradient(180deg, #7a1320 0%, #1c0104 100%);
+  border-color: var(--crimson-bright);
 }
 
 .controls {
@@ -348,23 +482,8 @@ button:active {
   transform: scale(0.98);
 }
 
-.btn-primary {
-  background: linear-gradient(180deg, #730914 0%, #1c0104 100%);
-  color: var(--text);
-  border: 1px solid var(--crimson-bright);
-  box-shadow:
-    0 4px 18px rgba(0, 0, 0, 0.92),
-    0 0 18px rgba(148, 11, 25, 0.36);
-}
-
-.btn-primary:hover {
-  background: linear-gradient(180deg, #8f0c1a 0%, #2c0207 100%);
-  border-color: #eb3144;
-  transform: translateY(-1px);
-}
-
 .btn-secondary {
-  background: rgba(8, 5, 8, 0.92);
+  background: #000000;
   color: var(--muted);
   border: 1px solid var(--border);
 }
@@ -382,7 +501,7 @@ button:active {
   gap: 0.4rem;
   min-height: 36px;
   padding: 0 0.58rem;
-  background: rgba(8, 5, 8, 0.92);
+  background: #000000;
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   transition: border-color 0.2s ease;
@@ -414,36 +533,8 @@ button:active {
 }
 
 .deck-select-group select option {
-  background: #0d080b;
+  background: #060406;
   color: var(--text);
-}
-
-.toggle {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  min-height: 36px;
-  padding: 0.15rem 0.25rem;
-  color: var(--muted);
-  font-size: 0.83rem;
-  cursor: pointer;
-  user-select: none;
-}
-
-.toggle input[type="checkbox"] {
-  width: 0.95rem;
-  height: 0.95rem;
-  accent-color: var(--crimson-bright);
-  cursor: pointer;
-}
-
-.status {
-  text-align: center;
-  color: var(--muted);
-  min-height: 1.1rem;
-  margin: 0 auto 0.65rem;
-  font-size: 0.78rem;
-  max-width: 66ch;
 }
 
 /* All 3 Cards on One Row for iPad & Desktop; Vertical Scroll on Mobile */
@@ -452,7 +543,7 @@ button:active {
   display: grid;
   grid-template-columns: 1fr;
   gap: 0.95rem;
-  align-items: start;
+  align-items: stretch;
   perspective: 1400px;
 }
 
@@ -466,9 +557,10 @@ button:active {
 /* Position Column Wrapper */
 .card-slot {
   position: relative;
+  height: 100%;
   background:
-    radial-gradient(ellipse 90% 35% at 50% 0%, rgba(148, 11, 25, 0.22) 0%, transparent 70%),
-    linear-gradient(180deg, rgba(19, 9, 14, 0.95) 0%, rgba(6, 3, 5, 0.98) 100%);
+    radial-gradient(ellipse 90% 35% at 50% 0%, rgba(122, 19, 32, 0.12) 0%, transparent 70%),
+    linear-gradient(180deg, var(--surface-elevated) 0%, var(--surface) 100%);
   border: 1px solid var(--border);
   border-radius: var(--radius-card);
   padding: 0.78rem;
@@ -476,6 +568,7 @@ button:active {
   flex-direction: column;
   gap: 0.55rem;
   box-shadow: var(--shadow);
+  backdrop-filter: blur(2px);
   transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -483,7 +576,7 @@ button:active {
   border-color: var(--crimson-border);
   box-shadow:
     var(--shadow),
-    0 0 32px rgba(148, 11, 25, 0.24);
+    0 0 28px rgba(0, 0, 0, 0.9);
 }
 
 .position-header {
@@ -504,7 +597,7 @@ button:active {
 .position-step {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 0.76rem;
-  color: rgba(224, 30, 50, 0.65);
+  color: rgba(196, 37, 56, 0.58);
 }
 
 .position-prompt {
@@ -516,7 +609,6 @@ button:active {
   color: var(--muted);
 }
 
-/* Already-dissolved prompts stay hidden without replaying when other slots are drawn */
 .card-slot.is-revealed .position-prompt {
   opacity: 0;
   max-height: 0;
@@ -527,9 +619,8 @@ button:active {
   pointer-events: none;
 }
 
-/* Plays ONLY on the specific slot that was just drawn */
 .card-slot.dissolving-prompt .position-prompt {
-  animation: promptSmokeFadeOut 0.75s cubic-bezier(0.22, 0.85, 0.36, 1) forwards;
+  animation: promptSmokeFadeOut 0.5s cubic-bezier(0.22, 0.85, 0.36, 1) forwards;
 }
 
 /* Compact Tarot Card Aspect Container */
@@ -537,12 +628,13 @@ button:active {
   width: 100%;
   max-width: 175px;
   aspect-ratio: 2 / 3.05;
+  flex-shrink: 0;
   margin: 0.05rem auto;
   border-radius: var(--radius-card);
   position: relative;
 }
 
-/* Unrevealed Occult Card Back */
+/* Unrevealed Void Card Back */
 .tarot-back {
   width: 100%;
   height: 100%;
@@ -551,32 +643,32 @@ button:active {
   background:
     repeating-linear-gradient(
       45deg,
-      rgba(180, 20, 38, 0.09) 0px,
-      rgba(180, 20, 38, 0.09) 1px,
+      rgba(236, 228, 231, 0.03) 0px,
+      rgba(236, 228, 231, 0.03) 1px,
       transparent 1px,
       transparent 10px
     ),
     repeating-linear-gradient(
       -45deg,
-      rgba(180, 20, 38, 0.09) 0px,
-      rgba(180, 20, 38, 0.09) 1px,
+      rgba(122, 19, 32, 0.06) 0px,
+      rgba(122, 19, 32, 0.06) 1px,
       transparent 1px,
       transparent 10px
     ),
-    radial-gradient(circle at 50% 45%, rgba(140, 10, 24, 0.38) 0%, #030103 78%);
-  border: 1px solid rgba(180, 20, 38, 0.46);
+    radial-gradient(circle at 50% 45%, rgba(88, 12, 22, 0.22) 0%, #000000 78%);
+  border: 1px solid rgba(140, 124, 134, 0.24);
   display: flex;
   transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .card-slot.is-empty:hover .tarot-back {
-  border-color: var(--crimson-bright);
-  box-shadow: inset 0 0 28px rgba(180, 20, 38, 0.32);
+  border-color: var(--crimson-border);
+  box-shadow: inset 0 0 24px rgba(122, 19, 32, 0.18);
 }
 
 .tarot-back-inner {
   flex: 1;
-  border: 1px solid rgba(180, 20, 38, 0.3);
+  border: 1px solid rgba(140, 124, 134, 0.16);
   border-radius: var(--radius-inner);
   display: flex;
   flex-direction: column;
@@ -587,10 +679,10 @@ button:active {
 }
 
 .tarot-back-star {
-  font-size: 1.5rem;
+  font-size: 1.45rem;
   color: var(--crimson-bright);
-  opacity: 0.95;
-  text-shadow: 0 0 22px rgba(224, 30, 50, 0.72);
+  opacity: 0.9;
+  text-shadow: 0 0 18px var(--crimson-glow);
 }
 
 .draw-slot-btn {
@@ -599,13 +691,13 @@ button:active {
   min-height: 34px;
   padding: 0.38rem 0.65rem;
   font-size: 0.78rem;
-  border-color: rgba(180, 20, 38, 0.52);
+  border-color: rgba(168, 28, 46, 0.42);
   color: var(--text);
-  background: rgba(6, 3, 6, 0.94);
+  background: #000000;
 }
 
 .draw-slot-btn:hover {
-  background: #54050e;
+  background: #42070f;
   border-color: var(--crimson-bright);
   color: #fff;
 }
@@ -617,11 +709,11 @@ button:active {
   border-radius: var(--radius-card);
   padding: 0.4rem;
   background:
-    radial-gradient(circle at 50% 25%, rgba(155, 12, 28, 0.32) 0%, #040204 78%);
+    radial-gradient(circle at 50% 25%, rgba(92, 12, 22, 0.2) 0%, #000000 78%);
   border: 1px solid var(--crimson-border);
   box-shadow:
-    0 12px 28px rgba(0, 0, 0, 0.92),
-    inset 0 0 22px rgba(0, 0, 0, 0.92);
+    0 12px 28px #000000,
+    inset 0 0 22px #000000;
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -673,7 +765,7 @@ button:active {
   padding: 0.38rem;
   position: relative;
   overflow: hidden;
-  background: #050305;
+  background: #000000;
 }
 
 .tarot-art-header {
@@ -725,20 +817,22 @@ body[data-deck="cats"] .tarot-art-canvas img {
   color: var(--text);
   padding: 0.2rem 0.28rem;
   border-top: 1px solid var(--crimson-frame);
-  background: rgba(11, 5, 8, 0.92);
+  background: rgba(4, 2, 4, 0.95);
   z-index: 2;
 }
 
-/* Compact Info Box Underneath the Card */
+/* Uniform Info Box Underneath Each Card */
 .card-info-box {
-  background: rgba(6, 3, 6, 0.96);
-  border: 1px solid rgba(148, 11, 25, 0.3);
+  flex: 1;
+  background: rgba(2, 1, 2, 0.96);
+  border: 1px solid rgba(122, 19, 32, 0.24);
   border-radius: var(--radius-inner);
   padding: 0.7rem 0.78rem;
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
   gap: 0.45rem;
-  box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.9);
+  box-shadow: inset 0 0 18px #000000;
   animation: infoBoxRise 0.55s ease-out 0.18s both;
 }
 
@@ -759,7 +853,7 @@ body[data-deck="cats"] .tarot-art-canvas img {
   justify-content: space-between;
   gap: 0.4rem;
   padding-bottom: 0.36rem;
-  border-bottom: 1px solid rgba(243, 231, 233, 0.08);
+  border-bottom: 1px solid rgba(236, 228, 231, 0.08);
 }
 
 .card-name {
@@ -787,7 +881,7 @@ body[data-deck="cats"] .tarot-art-canvas img {
 .orientation-badge.is-reversed {
   background: var(--reversed-soft);
   color: var(--reversed);
-  border-color: rgba(234, 102, 60, 0.5);
+  border-color: rgba(214, 106, 72, 0.45);
 }
 
 /* Icons Row Inside Info Box */
@@ -799,8 +893,8 @@ body[data-deck="cats"] .tarot-art-canvas img {
   gap: 0.24rem 0.32rem;
   padding: 0.34rem 0.45rem;
   border-radius: var(--radius-md);
-  background: #030203;
-  border: 1px solid rgba(243, 231, 233, 0.06);
+  background: #000000;
+  border: 1px solid rgba(236, 228, 231, 0.06);
 }
 
 .pip-item {
@@ -841,15 +935,15 @@ body[data-deck="cats"] .tarot-art-canvas img {
   font-size: 0.68rem;
   padding: 0.12rem 0.44rem;
   border-radius: 999px;
-  background: rgba(148, 11, 25, 0.14);
-  border: 1px solid rgba(148, 11, 25, 0.28);
+  background: rgba(122, 19, 32, 0.12);
+  border: 1px solid rgba(122, 19, 32, 0.24);
   color: var(--muted);
 }
 
 .meaning {
   margin: 0;
   padding-top: 0.34rem;
-  border-top: 1px solid rgba(243, 231, 233, 0.06);
+  border-top: 1px solid rgba(236, 228, 231, 0.06);
   color: var(--text);
   font-size: 0.85rem;
   line-height: 1.48;
@@ -857,7 +951,7 @@ body[data-deck="cats"] .tarot-art-canvas img {
 
 /* Mobile Refinements (< 700px stacks vertically) */
 @media (max-width: 699px) {
-  .top-bar input {
+  .void-question-form {
     max-width: 100%;
     flex-basis: 100%;
   }
