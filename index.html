@@ -9,6 +9,11 @@
 <body>
   <main class="container">
     <header class="header">
+      <div class="occult-crest" aria-hidden="true">
+        <span class="crest-line"></span>
+        <span class="crest-glyph">⚸ ❖ ⚸</span>
+        <span class="crest-line"></span>
+      </div>
       <h1 id="spread-title">Situation / Action / Outcome</h1>
       <p id="spread-description" class="subtitle">
         Draw three cards for clarity on where things stand, what to do next, and where the path leads.
@@ -20,7 +25,7 @@
       <input
         id="question-input"
         type="text"
-        placeholder="Optional: Enter a question or focus before drawing..."
+        placeholder="Cast a question into the abyss..."
         autocomplete="off"
       />
     </section>
@@ -36,7 +41,7 @@
 
     <section id="status-message" class="status" role="status" aria-live="polite"></section>
 
-    <!-- Each position slot (Situation, Action, Outcome) renders here with its own "Draw Card" button -->
+    <!-- Each position slot (Situation, Action, Outcome) renders here -->
     <section id="spread-grid" class="spread-grid" aria-label="Three-card spread"></section>
   </main>
 

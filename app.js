@@ -3,11 +3,37 @@ const SPREADS_URL = "./data/spreads.json";
 const DEFAULT_SPREAD_ID = "situation_action_outcome";
 const REVERSAL_CHANCE = 0.35;
 
+const ROMAN_NUMERALS = {
+  0: "0",
+  1: "I",
+  2: "II",
+  3: "III",
+  4: "IV",
+  5: "V",
+  6: "VI",
+  7: "VII",
+  8: "VIII",
+  9: "IX",
+  10: "X",
+  11: "XI",
+  12: "XII",
+  13: "XIII",
+  14: "XIV",
+  15: "XV",
+  16: "XVI",
+  17: "XVII",
+  18: "XVIII",
+  19: "XIX",
+  20: "XX",
+  21: "XXI",
+};
+
 const state = {
   cards: [],
   spread: null,
   remainingDeck: [],
   slots: [],
+  justRevealedIndices: new Set(),
 };
 
 const els = {
@@ -55,6 +81,7 @@ function resetSpread() {
     position: pos,
     drawn: null,
   }));
+  state.justRevealedIndices.clear();
   renderSpread();
   els.statusMessage.textContent = `Deck shuffled (${state.remainingDeck.length} cards ready). Draw cards individually or all at once.`;
 }
@@ -73,6 +100,7 @@ function drawSlotAt(index) {
     card,
     els.reversalsToggle.checked
   );
+  state.justRevealedIndices = new Set([index]);
 
   renderSpread();
   const revealedCount = state.slots.filter((s) => Boolean(s.drawn)).length;
@@ -87,7 +115,8 @@ function handleDrawAll() {
     resetSpread();
   }
 
-  state.slots.forEach((slot) => {
+  const revealedNow = [];
+  state.slots.forEach((slot, idx) => {
     if (!slot.drawn) {
       if (!state.remainingDeck.length) {
         state.remainingDeck = shuffleFisherYates(state.cards);
@@ -98,20 +127,203 @@ function handleDrawAll() {
         card,
         els.reversalsToggle.checked
       );
+      revealedNow.push(idx);
     }
   });
 
+  state.justRevealedIndices = new Set(revealedNow);
   renderSpread();
   els.statusMessage.textContent = `Drew ${state.slots.length} unique cards from ${state.cards.length} cards.`;
 }
 
-function getCardBadgeText(card) {
+function getCardTopIndex(card) {
+  if (card.arcana === "major") {
+    return ROMAN_NUMERALS[card.number] ?? String(card.number);
+  }
+  if (card.number === 1) return "A";
+  if (card.number >= 2 && card.number <= 10) return String(card.number);
+  const courtCodes = { 11: "P", 12: "Kn", 13: "Q", 14: "K" };
+  return courtCodes[card.number] ?? "";
+}
+
+function getCandidateImagePaths(card) {
+  if (card.image?.url) {
+    return [card.image.url];
+  }
+
+  const num = Number(card.number ?? 0);
+  const paddedNum = String(num).padStart(2, "0");
+  const compactName = String(card.name || "")
+    .replaceAll("'", "")
+    .split(/\s+/)
+    .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+    .join("");
+
+  const candidates = [
+    `./images/${paddedNum}-${compactName}.jpg`,
+    `./images/${paddedNum}-${compactName}.png`,
+  ];
+
+  if (card.suit) {
+    const suitCap =
+      card.suit.charAt(0).toUpperCase() + card.suit.slice(1).toLowerCase();
+    const courtNames = {
+      11: ["Page", "11"],
+      12: ["Knight", "12"],
+      13: ["Queen", "13"],
+      14: ["King", "14"],
+    };
+
+    if (num >= 1 && num <= 10) {
+      candidates.unshift(
+        `./images/${suitCap}${paddedNum}.jpg`,
+        `./images/${suitCap}${num}.jpg`,
+        `./images/${suitCap}${paddedNum}.png`,
+        `./images/${suitCap}${num}.png`
+      );
+    } else if (courtNames[num]) {
+      const [courtTitle, courtNum] = courtNames[num];
+      candidates.unshift(
+        `./images/${suitCap}${courtTitle}.jpg`,
+        `./images/${suitCap}${courtNum}.jpg`,
+        `./images/${suitCap}${courtTitle}.png`,
+        `./images/${suitCap}${courtNum}.png`
+      );
+    }
+  }
+
+  return candidates;
+}
+
+function buildDarkOccultArtworkSvg(card) {
+  const icon = escapeHtml(card.icon || "✦");
+  const suit = card.suit || "major";
+
+  const motifBySuit = {
+    major: `
+      <circle cx="100" cy="118" r="56" fill="none" stroke="#8f1420" stroke-width="1.2" stroke-dasharray="3 4"/>
+      <polygon points="100,48 156,148 44,148" fill="none" stroke="#b81d2c" stroke-width="1.4"/>
+      <polygon points="100,188 156,88 44,88" fill="none" stroke="#5c0b13" stroke-width="1.1"/>
+      <circle cx="100" cy="118" r="26" fill="#0d0508" stroke="#b81d2c" stroke-width="1.2"/>
+    `,
+    wands: `
+      <line x1="100" y1="36" x2="100" y2="200" stroke="#8f1420" stroke-width="2"/>
+      <polygon points="100,52 142,118 100,184 58,118" fill="none" stroke="#b81d2c" stroke-width="1.3"/>
+      <circle cx="100" cy="118" r="30" fill="#0d0508" stroke="#8f1420" stroke-width="1.2"/>
+      <path d="M74 68 L126 168 M126 68 L74 168" stroke="#4a070e" stroke-width="1"/>
+    `,
+    cups: `
+      <path d="M52 72 Q100 140 148 72" fill="none" stroke="#b81d2c" stroke-width="1.4"/>
+      <path d="M52 164 Q100 96 148 164" fill="none" stroke="#8f1420" stroke-width="1.2"/>
+      <circle cx="100" cy="118" r="46" fill="none" stroke="#5c0b13" stroke-width="1.2" stroke-dasharray="4 3"/>
+      <circle cx="100" cy="118" r="27" fill="#0d0508" stroke="#b81d2c" stroke-width="1.2"/>
+    `,
+    swords: `
+      <line x1="100" y1="30" x2="100" y2="206" stroke="#b81d2c" stroke-width="1.8"/>
+      <line x1="66" y1="84" x2="134" y2="84" stroke="#b81d2c" stroke-width="1.8"/>
+      <polygon points="100,44 150,118 100,192 50,118" fill="none" stroke="#5c0b13" stroke-width="1.2"/>
+      <circle cx="100" cy="118" r="27" fill="#0d0508" stroke="#8f1420" stroke-width="1.2"/>
+    `,
+    pentacles: `
+      <circle cx="100" cy="118" r="58" fill="none" stroke="#b81d2c" stroke-width="1.4"/>
+      <circle cx="100" cy="118" r="48" fill="none" stroke="#5c0b13" stroke-width="1"/>
+      <polygon points="100,62 114,102 156,102 122,126 135,166 100,141 65,166 78,126 44,102 86,102" fill="none" stroke="#8f1420" stroke-width="1.2"/>
+      <circle cx="100" cy="118" r="26" fill="#0d0508" stroke="#b81d2c" stroke-width="1.2"/>
+    `,
+  };
+
+  return `
+    <svg class="card-fallback-svg" viewBox="0 0 200 236" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${escapeHtml(card.name)} illustration">
+      <defs>
+        <radialGradient id="abyss-${escapeHtml(card.id)}" cx="50%" cy="45%" r="60%">
+          <stop offset="0%" stop-color="#2a050b"/>
+          <stop offset="65%" stop-color="#0b0508"/>
+          <stop offset="100%" stop-color="#030203"/>
+        </radialGradient>
+      </defs>
+      <rect width="200" height="236" fill="url(#abyss-${escapeHtml(card.id)})"/>
+      <rect x="8" y="8" width="184" height="220" rx="6" fill="none" stroke="#4a070e" stroke-width="1"/>
+      <path d="M16 24 L24 16 M184 24 L176 16 M16 212 L24 220 M184 212 L176 220" stroke="#8f1420" stroke-width="1.2"/>
+      ${motifBySuit[suit] || motifBySuit.major}
+      <text x="100" y="128" text-anchor="middle" font-size="28">${icon}</text>
+    </svg>
+  `;
+}
+
+function renderCardArtworkHtml(card, isReversed) {
+  const topIndex = getCardTopIndex(card);
+  const suitLabel =
+    card.arcana === "major" ? "ARCANA" : (card.suit || "").toUpperCase();
+  const candidates = getCandidateImagePaths(card);
+  const firstSrc = candidates[0] || "";
+  const remainingSrcs = candidates.slice(1).join("|");
+
+  return `
+    <div class="tarot-visual-frame">
+      <div class="tarot-card-artwork ${isReversed ? "is-reversed-card" : ""}">
+        <div class="tarot-art-border">
+          <div class="tarot-art-header">
+            <span>${escapeHtml(topIndex)}</span>
+            <span>${escapeHtml(suitLabel)}</span>
+          </div>
+          <div class="tarot-art-canvas">
+            <img
+              src="${escapeHtml(firstSrc)}"
+              data-more-srcs="${escapeHtml(remainingSrcs)}"
+              alt="${escapeHtml(card.image?.alt || card.name)}"
+              loading="lazy"
+              onload="this.nextElementSibling.style.display='none'"
+              onerror="const list = this.dataset.moreSrcs ? this.dataset.moreSrcs.split('|') : []; if (list.length) { this.src = list.shift(); this.dataset.moreSrcs = list.join('|'); } else { this.style.display='none'; }"
+            />
+            ${buildDarkOccultArtworkSvg(card)}
+          </div>
+          <div class="tarot-art-banner">${escapeHtml(card.name)}</div>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function renderInfoIconsHtml(card) {
   const icon = card.icon || "✦";
-  if (card.arcana === "major") return `${icon} #${card.number}`;
-  if (card.number === 1) return `${icon} Ace`;
-  if (card.number >= 2 && card.number <= 10) return `${icon} ×${card.number}`;
-  const courts = { 11: "Page", 12: "Knight", 13: "Queen", 14: "King" };
-  return `${icon} ${courts[card.number] || ""}`.trim();
+
+  if (card.arcana === "major") {
+    const numeral = ROMAN_NUMERALS[card.number] ?? card.number;
+    return `
+      <div class="info-icons-row">
+        <span class="info-icons-emblem">${escapeHtml(icon)} Major Arcana ${escapeHtml(numeral)}</span>
+      </div>
+    `;
+  }
+
+  if (card.number === 1) {
+    return `
+      <div class="info-icons-row">
+        <span class="ace-pip" aria-label="Ace of ${escapeHtml(card.suit)}">${escapeHtml(icon)}</span>
+      </div>
+    `;
+  }
+
+  if (card.number >= 2 && card.number <= 10) {
+    const repeatedPips = Array.from({ length: card.number }, () => {
+      return `<span class="pip-item">${escapeHtml(icon)}</span>`;
+    }).join("");
+
+    return `
+      <div class="info-icons-row count-${card.number}" aria-label="${card.number} ${escapeHtml(card.suit)} icons">
+        ${repeatedPips}
+      </div>
+    `;
+  }
+
+  const courtLabels = { 11: "Page", 12: "Knight", 13: "Queen", 14: "King" };
+  const rankLabel = courtLabels[card.number] || "";
+
+  return `
+    <div class="info-icons-row">
+      <span class="info-icons-emblem">${escapeHtml(icon)} ${escapeHtml(rankLabel)} of ${escapeHtml(card.suit)}</span>
+    </div>
+  `;
 }
 
 function renderSpread() {
@@ -119,43 +331,65 @@ function renderSpread() {
 
   state.slots.forEach((slot, index) => {
     const article = document.createElement("article");
-    article.className = `card-slot ${slot.drawn ? "is-revealed" : "is-empty"}`;
+    const shouldAnimateFlip =
+      Boolean(slot.drawn) && state.justRevealedIndices.has(index);
+
+    article.className = `card-slot ${slot.drawn ? "is-revealed" : "is-empty"} ${
+      shouldAnimateFlip ? "is-flipping" : ""
+    }`;
 
     if (!slot.drawn) {
       article.innerHTML = `
-        <div class="position-label">${escapeHtml(slot.position.label)}</div>
+        <div class="position-header">
+          <span class="position-label">${escapeHtml(slot.position.label)}</span>
+          <span class="position-step">0${index + 1}</span>
+        </div>
         <p class="position-prompt">${escapeHtml(slot.position.prompt)}</p>
-        <div class="slot-placeholder">
-          <button
-            type="button"
-            class="btn-secondary draw-slot-btn"
-            data-index="${index}"
-          >
-            Draw ${escapeHtml(slot.position.label)}
-          </button>
+        <div class="tarot-visual-frame">
+          <div class="tarot-back" role="region" aria-label="${escapeHtml(slot.position.label)} card slot">
+            <div class="tarot-back-inner">
+              <span class="tarot-back-star" aria-hidden="true">⚸</span>
+              <button
+                type="button"
+                class="btn-secondary draw-slot-btn"
+                data-index="${index}"
+              >
+                Draw ${escapeHtml(slot.position.label)}
+              </button>
+            </div>
+          </div>
         </div>
       `;
     } else {
       const { card, isReversed, meaning, keywords } = slot.drawn;
+      const artworkHtml = renderCardArtworkHtml(card, isReversed);
+      const iconsHtml = renderInfoIconsHtml(card);
       const keywordsHtml = keywords
         .map((kw) => `<span class="keyword-tag">${escapeHtml(kw)}</span>`)
         .join("");
-      const badgeText = getCardBadgeText(card);
 
       article.innerHTML = `
-        <div class="position-label">${escapeHtml(slot.position.label)}</div>
-        <p class="position-prompt">${escapeHtml(slot.position.prompt)}</p>
-        <div class="card-title-row">
-          <div>
-            <h2 class="card-name">${escapeHtml(card.name)}</h2>
-            <span class="card-emblem">${escapeHtml(badgeText)}</span>
-          </div>
-          <span class="orientation-badge ${isReversed ? "is-reversed" : ""}">
-            ${isReversed ? "Reversed" : "Upright"}
-          </span>
+        <div class="position-header">
+          <span class="position-label">${escapeHtml(slot.position.label)}</span>
+          <span class="position-step">0${index + 1}</span>
         </div>
-        <div class="keywords">${keywordsHtml}</div>
-        <p class="meaning">${escapeHtml(meaning)}</p>
+        <p class="position-prompt">${escapeHtml(slot.position.prompt)}</p>
+
+        ${artworkHtml}
+
+        <div class="card-info-box">
+          <div class="info-box-header">
+            <h2 class="card-name">${escapeHtml(card.name)}</h2>
+            <span class="orientation-badge ${isReversed ? "is-reversed" : ""}">
+              ${isReversed ? "Reversed" : "Upright"}
+            </span>
+          </div>
+
+          ${iconsHtml}
+
+          <div class="keywords">${keywordsHtml}</div>
+          <p class="meaning">${escapeHtml(meaning)}</p>
+        </div>
       `;
     }
 

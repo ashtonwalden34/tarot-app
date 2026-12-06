@@ -1,20 +1,24 @@
 :root {
-  --bg: #0f0e15;
-  --bg-glow: #1b1729;
-  --surface: #181622;
-  --surface-elevated: #221f30;
-  --surface-hover: #29253a;
-  --text: #f4f0fb;
-  --muted: #b3abc4;
-  --accent: #d4af6a;
-  --accent-soft: rgba(212, 175, 106, 0.16);
-  --accent-border: rgba(212, 175, 106, 0.35);
-  --reversed: #e89b6c;
-  --reversed-soft: rgba(232, 155, 108, 0.14);
-  --border: rgba(244, 240, 251, 0.1);
-  --shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
-  --radius-lg: 16px;
-  --radius-md: 10px;
+  --bg: #030203;
+  --bg-abyss: rgba(62, 6, 12, 0.16);
+  --surface: #090709;
+  --surface-elevated: #0e0b0e;
+  --surface-hover: #171014;
+  --card-face: #080608;
+  --text: #e8e0e2;
+  --muted: #8a787e;
+  --crimson: #8f1420;
+  --crimson-bright: #b81d2c;
+  --crimson-soft: rgba(143, 20, 32, 0.14);
+  --crimson-border: rgba(143, 20, 32, 0.36);
+  --crimson-frame: rgba(143, 20, 32, 0.22);
+  --reversed: #c95b3c;
+  --reversed-soft: rgba(201, 91, 60, 0.14);
+  --border: rgba(232, 224, 226, 0.08);
+  --shadow: 0 18px 42px rgba(0, 0, 0, 0.85);
+  --radius-card: 14px;
+  --radius-inner: 10px;
+  --radius-md: 8px;
 }
 
 *,
@@ -32,14 +36,13 @@ body {
   min-height: 100dvh;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   background:
-    radial-gradient(circle at 50% 0%, var(--bg-glow) 0%, transparent 65%),
+    radial-gradient(ellipse 70% 35% at 50% -6%, var(--bg-abyss) 0%, transparent 68%),
     var(--bg);
   color: var(--text);
-  line-height: 1.6;
-  padding-bottom: env(safe-area-inset-bottom, 1rem);
+  line-height: 1.5;
+  padding-bottom: env(safe-area-inset-bottom, 0.75rem);
 }
 
-/* Screen-reader only label for the intention input */
 .sr-only {
   position: absolute;
   width: 1px;
@@ -52,48 +55,68 @@ body {
   border: 0;
 }
 
-/* Main container — comfortable reading width on laptop, clean padding on phone */
 .container {
   width: 100%;
-  max-width: 1120px;
+  max-width: 1180px;
   margin: 0 auto;
-  padding: clamp(1.5rem, 4vw, 3rem) clamp(1rem, 3vw, 2rem) 4rem;
+  padding: clamp(1rem, 3vw, 1.85rem) clamp(0.85rem, 2.5vw, 1.75rem) 3rem;
 }
 
-/* Header */
+/* Header & Grim Crest */
 .header {
   text-align: center;
-  margin-bottom: 1.75rem;
+  margin-bottom: 1rem;
+}
+
+.occult-crest {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  margin-bottom: 0.45rem;
+}
+
+.crest-line {
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(143, 20, 32, 0.48), transparent);
+}
+
+.crest-glyph {
+  font-size: 0.88rem;
+  letter-spacing: 0.3em;
+  color: var(--crimson-bright);
+  opacity: 0.88;
 }
 
 .header h1 {
-  margin: 0 0 0.5rem;
+  margin: 0 0 0.3rem;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(1.65rem, 4.5vw, 2.5rem);
+  font-size: clamp(1.5rem, 3.8vw, 2.2rem);
   font-weight: 600;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.03em;
   color: var(--text);
 }
 
 .subtitle {
   margin: 0 auto;
-  max-width: 56ch;
-  font-size: clamp(0.95rem, 2.2vw, 1.05rem);
+  max-width: 58ch;
+  font-size: clamp(0.88rem, 1.8vw, 0.98rem);
   color: var(--muted);
 }
 
-/* Intention / Focus Input */
+/* Intention Input */
 .intention-box {
-  max-width: 580px;
-  margin: 0 auto 1.25rem;
+  max-width: 540px;
+  margin: 0 auto 0.85rem;
 }
 
 .intention-box input {
   width: 100%;
-  padding: 0.85rem 1.1rem;
-  font-size: 1rem; /* 16px prevents automatic zoom on iOS Safari */
+  padding: 0.65rem 0.95rem;
+  font-size: 0.95rem;
   color: var(--text);
-  background: var(--surface);
+  background: #060406;
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   outline: none;
@@ -101,36 +124,37 @@ body {
 }
 
 .intention-box input::placeholder {
-  color: rgba(179, 171, 196, 0.65);
+  color: rgba(138, 120, 126, 0.52);
 }
 
 .intention-box input:focus {
-  border-color: var(--accent);
-  box-shadow: 0 0 0 3px var(--accent-soft);
+  border-color: var(--crimson);
+  box-shadow: 0 0 0 3px var(--crimson-soft);
 }
 
-/* Top Controls Bar */
+/* Controls */
 .controls {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 0.75rem 1.1rem;
-  margin-bottom: 1.25rem;
+  gap: 0.6rem 0.95rem;
+  margin-bottom: 0.7rem;
 }
 
 button {
   font-family: inherit;
-  font-size: 0.96rem;
+  font-size: 0.9rem;
   font-weight: 600;
-  min-height: 44px; /* Touch-friendly target size for mobile */
-  padding: 0.7rem 1.35rem;
+  min-height: 40px;
+  padding: 0.55rem 1.15rem;
   border-radius: var(--radius-md);
   cursor: pointer;
   transition:
-    transform 0.12s ease,
+    transform 0.16s ease,
     background-color 0.2s ease,
     border-color 0.2s ease,
+    box-shadow 0.2s ease,
     filter 0.2s ease;
 }
 
@@ -139,66 +163,65 @@ button:active {
 }
 
 .btn-primary {
-  background: var(--accent);
-  color: #14110b;
-  border: 1px solid var(--accent);
-  box-shadow: 0 4px 16px rgba(212, 175, 106, 0.2);
+  background: linear-gradient(180deg, #5c0b13 0%, #260307 100%);
+  color: var(--text);
+  border: 1px solid var(--crimson);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.75);
 }
 
 .btn-primary:hover {
-  filter: brightness(1.07);
+  background: linear-gradient(180deg, #750e18 0%, #36050a 100%);
+  border-color: var(--crimson-bright);
+  transform: translateY(-1px);
 }
 
 .btn-secondary {
-  background: var(--surface-elevated);
-  color: var(--text);
+  background: #0a080a;
+  color: var(--muted);
   border: 1px solid var(--border);
 }
 
 .btn-secondary:hover {
+  color: var(--text);
   background: var(--surface-hover);
-  border-color: var(--accent-border);
+  border-color: var(--crimson-border);
 }
 
-/* Reversal Checkbox Toggle */
 .toggle {
   display: inline-flex;
   align-items: center;
-  gap: 0.55rem;
-  min-height: 44px;
-  padding: 0.35rem 0.5rem;
+  gap: 0.45rem;
+  min-height: 40px;
+  padding: 0.25rem 0.45rem;
   color: var(--muted);
-  font-size: 0.95rem;
+  font-size: 0.88rem;
   cursor: pointer;
   user-select: none;
 }
 
 .toggle input[type="checkbox"] {
-  width: 1.15rem;
-  height: 1.15rem;
-  accent-color: var(--accent);
+  width: 1.05rem;
+  height: 1.05rem;
+  accent-color: var(--crimson-bright);
   cursor: pointer;
 }
 
-/* Status Banner */
 .status {
   text-align: center;
   color: var(--muted);
-  min-height: 1.5rem;
-  margin: 0 auto 1.75rem;
-  font-size: 0.9rem;
-  max-width: 60ch;
+  min-height: 1.25rem;
+  margin: 0 auto 1.1rem;
+  font-size: 0.84rem;
+  max-width: 62ch;
 }
 
-/* Responsive Spread Grid:
-   - Mobile (< 640px): 1 clean full-width column
-   - Tablet (640px - 920px): 2 balanced columns
-   - Laptop / Desktop (> 920px): 3 side-by-side cards */
+/* Responsive Spread Grid */
 .spread-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.25rem;
-  align-items: stretch;
+  gap: 1.1rem;
+  align-items: start;
+  perspective: 1400px;
 }
 
 @media (min-width: 640px) {
@@ -210,32 +233,265 @@ button:active {
 @media (min-width: 920px) {
   .spread-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1.5rem;
+    gap: 1.2rem;
   }
 }
 
-/* Individual Card Slot */
+/* Position Column Wrapper */
 .card-slot {
   background: linear-gradient(180deg, var(--surface-elevated) 0%, var(--surface) 100%);
   border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  padding: 1.4rem;
+  border-radius: var(--radius-card);
+  padding: 0.85rem;
   display: flex;
   flex-direction: column;
-  gap: 0.85rem;
+  gap: 0.6rem;
   box-shadow: var(--shadow);
-  transition: border-color 0.25s ease, transform 0.25s ease;
+  transition: border-color 0.3s ease;
 }
 
 .card-slot.is-revealed {
-  border-color: var(--accent-border);
-  animation: cardReveal 0.32s ease-out;
+  border-color: var(--crimson-border);
 }
 
-@keyframes cardReveal {
+.position-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.position-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--crimson-bright);
+  font-weight: 700;
+}
+
+.position-step {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 0.78rem;
+  color: rgba(184, 29, 44, 0.55);
+}
+
+.position-prompt {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+/* Compact Tarot Card Aspect Container */
+.tarot-visual-frame {
+  width: 100%;
+  max-width: 185px;
+  aspect-ratio: 2 / 3.1;
+  margin: 0.05rem auto;
+  border-radius: var(--radius-card);
+  position: relative;
+}
+
+/* Unrevealed Grim Tarot Card Back */
+.tarot-back {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius-card);
+  padding: 0.45rem;
+  background:
+    repeating-linear-gradient(
+      45deg,
+      rgba(143, 20, 32, 0.045) 0px,
+      rgba(143, 20, 32, 0.045) 1px,
+      transparent 1px,
+      transparent 11px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(143, 20, 32, 0.045) 0px,
+      rgba(143, 20, 32, 0.045) 1px,
+      transparent 1px,
+      transparent 11px
+    ),
+    radial-gradient(circle at 50% 45%, rgba(92, 11, 19, 0.2) 0%, #040304 78%);
+  border: 1px solid rgba(143, 20, 32, 0.3);
+  display: flex;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-slot.is-empty:hover .tarot-back {
+  border-color: var(--crimson-bright);
+  box-shadow: inset 0 0 22px rgba(143, 20, 32, 0.18);
+}
+
+.tarot-back-inner {
+  flex: 1;
+  border: 1px solid rgba(143, 20, 32, 0.2);
+  border-radius: var(--radius-inner);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  padding: 0.75rem;
+}
+
+.tarot-back-star {
+  font-size: 1.5rem;
+  color: var(--crimson-bright);
+  opacity: 0.85;
+  text-shadow: 0 0 16px rgba(184, 29, 44, 0.45);
+}
+
+.draw-slot-btn {
+  width: 100%;
+  max-width: 160px;
+  min-height: 36px;
+  padding: 0.42rem 0.75rem;
+  font-size: 0.82rem;
+  border-color: rgba(143, 20, 32, 0.4);
+  color: var(--text);
+  background: #070507;
+}
+
+.draw-slot-btn:hover {
+  background: #4a070e;
+  border-color: var(--crimson-bright);
+  color: #fff;
+}
+
+/* Illustrated Tarot Card Front (Rotates 180deg Upside-Down When Reversed) */
+.tarot-card-artwork {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius-card);
+  padding: 0.42rem;
+  background:
+    radial-gradient(circle at 50% 25%, rgba(120, 12, 24, 0.22) 0%, #050305 78%);
+  border: 1px solid var(--crimson-border);
+  box-shadow:
+    0 12px 28px rgba(0, 0, 0, 0.85),
+    inset 0 0 20px rgba(0, 0, 0, 0.85);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tarot-card-artwork.is-reversed-card {
+  transform: rotate(180deg);
+}
+
+.card-slot.is-flipping .tarot-card-artwork {
+  backface-visibility: hidden;
+  animation: cardRevealUpright 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.card-slot.is-flipping .tarot-card-artwork.is-reversed-card {
+  animation: cardRevealReversed 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes cardRevealUpright {
+  0% {
+    opacity: 0;
+    transform: rotateY(-65deg) rotate(0deg);
+  }
+  100% {
+    opacity: 1;
+    transform: rotateY(0deg) rotate(0deg);
+  }
+}
+
+@keyframes cardRevealReversed {
+  0% {
+    opacity: 0;
+    transform: rotateY(-65deg) rotate(180deg);
+  }
+  100% {
+    opacity: 1;
+    transform: rotateY(0deg) rotate(180deg);
+  }
+}
+
+.tarot-art-border {
+  flex: 1;
+  border: 1px solid var(--crimson-frame);
+  border-radius: var(--radius-inner);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 0.4rem;
+  position: relative;
+  overflow: hidden;
+  background: #060406;
+}
+
+.tarot-art-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--crimson-bright);
+  z-index: 2;
+}
+
+.tarot-art-canvas {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0.25rem 0;
+  border-radius: 6px;
+  overflow: hidden;
+  position: relative;
+}
+
+.tarot-art-canvas img,
+.tarot-art-canvas svg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.tarot-art-canvas img {
+  filter: brightness(0.84) contrast(1.14) saturate(0.92);
+}
+
+.tarot-art-banner {
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--text);
+  padding: 0.22rem 0.3rem;
+  border-top: 1px solid var(--crimson-frame);
+  background: rgba(12, 6, 10, 0.9);
+  z-index: 2;
+}
+
+/* Compact Info Box Underneath the Card */
+.card-info-box {
+  background: #070507;
+  border: 1px solid rgba(143, 20, 32, 0.24);
+  border-radius: var(--radius-inner);
+  padding: 0.75rem 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  box-shadow: inset 0 0 16px rgba(0, 0, 0, 0.75);
+  animation: infoBoxRise 0.55s ease-out 0.18s both;
+}
+
+@keyframes infoBoxRise {
   from {
     opacity: 0;
-    transform: translateY(8px);
+    transform: translateY(6px);
   }
   to {
     opacity: 1;
@@ -243,112 +499,109 @@ button:active {
   }
 }
 
-/* Position Header inside each slot */
-.position-label {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  font-size: 0.78rem;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: var(--accent);
-  font-weight: 700;
-}
-
-.position-prompt {
-  margin: 0;
-  font-size: 0.9rem;
-  color: var(--muted);
-}
-
-/* Unrevealed Card Back / Draw Button Area */
-.slot-placeholder {
-  margin-top: auto;
-  min-height: 175px;
-  border: 1px dashed var(--accent-border);
-  border-radius: var(--radius-md);
-  background:
-    radial-gradient(circle at center, var(--accent-soft) 0%, transparent 72%),
-    rgba(15, 14, 21, 0.45);
+.info-box-header {
   display: flex;
   align-items: center;
-  justify-content: center;
-  padding: 1.25rem;
-}
-
-.draw-slot-btn {
-  width: 100%;
-  max-width: 210px;
-  border-color: var(--accent-border);
-  color: var(--accent);
-  background: rgba(24, 22, 34, 0.9);
-}
-
-.draw-slot-btn:hover {
-  background: var(--accent);
-  color: #14110b;
-}
-
-/* Revealed Card Content */
-.card-title-row {
-  display: flex;
-  align-items: flex-start;
   justify-content: space-between;
-  gap: 0.65rem;
-  padding-top: 0.85rem;
-  border-top: 1px solid var(--border);
+  gap: 0.5rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid rgba(232, 224, 226, 0.08);
 }
 
 .card-name {
   margin: 0;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(1.25rem, 2.5vw, 1.4rem);
+  font-size: 1.08rem;
   font-weight: 600;
-  line-height: 1.25;
+  line-height: 1.2;
   color: var(--text);
 }
 
 .orientation-badge {
   flex-shrink: 0;
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  padding: 0.25rem 0.65rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.18rem 0.52rem;
   border-radius: 999px;
-  background: var(--accent-soft);
-  color: var(--accent);
-  border: 1px solid var(--accent-border);
+  background: var(--crimson-soft);
+  color: var(--text);
+  border: 1px solid var(--crimson-border);
 }
 
 .orientation-badge.is-reversed {
   background: var(--reversed-soft);
   color: var(--reversed);
-  border-color: rgba(232, 155, 108, 0.35);
+  border-color: rgba(201, 91, 60, 0.42);
+}
+
+/* Icons Row Inside Info Box */
+.info-icons-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.28rem 0.35rem;
+  padding: 0.36rem 0.5rem;
+  border-radius: var(--radius-md);
+  background: #040304;
+  border: 1px solid rgba(232, 224, 226, 0.06);
+}
+
+.pip-item {
+  font-size: 0.9rem;
+  line-height: 1;
+}
+
+.info-icons-row.count-9 .pip-item,
+.info-icons-row.count-10 .pip-item {
+  font-size: 0.82rem;
+}
+
+.ace-pip {
+  font-size: 1.35rem;
+  line-height: 1;
+}
+
+.info-icons-emblem {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 0.74rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--crimson-bright);
+  font-weight: 700;
 }
 
 .keywords {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.4rem;
+  justify-content: center;
+  gap: 0.3rem;
 }
 
 .keyword-tag {
-  font-size: 0.78rem;
-  padding: 0.22rem 0.6rem;
+  font-size: 0.7rem;
+  padding: 0.14rem 0.48rem;
   border-radius: 999px;
-  background: rgba(244, 240, 251, 0.06);
-  border: 1px solid rgba(244, 240, 251, 0.08);
+  background: rgba(143, 20, 32, 0.1);
+  border: 1px solid rgba(143, 20, 32, 0.22);
   color: var(--muted);
 }
 
 .meaning {
   margin: 0;
+  padding-top: 0.38rem;
+  border-top: 1px solid rgba(232, 224, 226, 0.06);
   color: var(--text);
-  font-size: 0.98rem;
-  line-height: 1.65;
+  font-size: 0.88rem;
+  line-height: 1.5;
 }
 
-/* Mobile-specific refinements for phones */
+/* Mobile Refinements */
 @media (max-width: 480px) {
   .controls {
     display: grid;
@@ -361,10 +614,20 @@ button:active {
   }
 
   .card-slot {
-    padding: 1.2rem;
+    padding: 0.8rem;
   }
 
-  .slot-placeholder {
-    min-height: 135px;
+  .tarot-visual-frame {
+    max-width: 170px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }
