@@ -87,7 +87,7 @@ function handleDrawAll() {
     resetSpread();
   }
 
-  state.slots.forEach((slot, idx) => {
+  state.slots.forEach((slot) => {
     if (!slot.drawn) {
       if (!state.remainingDeck.length) {
         state.remainingDeck = shuffleFisherYates(state.cards);
@@ -99,11 +99,19 @@ function handleDrawAll() {
         els.reversalsToggle.checked
       );
     }
-    return idx;
   });
 
   renderSpread();
   els.statusMessage.textContent = `Drew ${state.slots.length} unique cards from ${state.cards.length} cards.`;
+}
+
+function getCardBadgeText(card) {
+  const icon = card.icon || "✦";
+  if (card.arcana === "major") return `${icon} #${card.number}`;
+  if (card.number === 1) return `${icon} Ace`;
+  if (card.number >= 2 && card.number <= 10) return `${icon} ×${card.number}`;
+  const courts = { 11: "Page", 12: "Knight", 13: "Queen", 14: "King" };
+  return `${icon} ${courts[card.number] || ""}`.trim();
 }
 
 function renderSpread() {
@@ -132,12 +140,16 @@ function renderSpread() {
       const keywordsHtml = keywords
         .map((kw) => `<span class="keyword-tag">${escapeHtml(kw)}</span>`)
         .join("");
+      const badgeText = getCardBadgeText(card);
 
       article.innerHTML = `
         <div class="position-label">${escapeHtml(slot.position.label)}</div>
         <p class="position-prompt">${escapeHtml(slot.position.prompt)}</p>
         <div class="card-title-row">
-          <h2 class="card-name">${escapeHtml(card.name)}</h2>
+          <div>
+            <h2 class="card-name">${escapeHtml(card.name)}</h2>
+            <span class="card-emblem">${escapeHtml(badgeText)}</span>
+          </div>
           <span class="orientation-badge ${isReversed ? "is-reversed" : ""}">
             ${isReversed ? "Reversed" : "Upright"}
           </span>

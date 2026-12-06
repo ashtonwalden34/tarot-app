@@ -4,7 +4,7 @@
     "name": "Standard 78-Card Tarot",
     "tradition": "rider-waite-smith",
     "cardCount": 78,
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "cards": [
     {
@@ -13,6 +13,7 @@
       "arcana": "major",
       "suit": null,
       "name": "The Fool",
+      "icon": "🌬️",
       "keywords": {
         "upright": ["beginnings", "leap of faith", "openness"],
         "reversed": ["recklessness", "hesitation", "naivety"]
@@ -40,6 +41,7 @@
       "arcana": "major",
       "suit": null,
       "name": "The Magician",
+      "icon": "🪄",
       "keywords": {
         "upright": ["resourcefulness", "skill", "focused intent"],
         "reversed": ["manipulation", "scattered focus", "self-doubt"]
@@ -67,6 +69,7 @@
       "arcana": "major",
       "suit": null,
       "name": "The High Priestess",
+      "icon": "🌙",
       "keywords": {
         "upright": ["intuition", "inner knowing", "stillness"],
         "reversed": ["ignored intuition", "secrecy", "mental noise"]
@@ -94,6 +97,7 @@
       "arcana": "major",
       "suit": null,
       "name": "The Empress",
+      "icon": "🌿",
       "keywords": {
         "upright": ["nurture", "growth", "abundance"],
         "reversed": ["overgiving", "stagnation", "neglect"]
@@ -121,6 +125,7 @@
       "arcana": "major",
       "suit": null,
       "name": "The Emperor",
+      "icon": "🏛️",
       "keywords": {
         "upright": ["structure", "boundaries", "authority"],
         "reversed": ["rigidity", "control issues", "lack of structure"]
@@ -148,6 +153,7 @@
       "arcana": "major",
       "suit": null,
       "name": "The Hierophant",
+      "icon": "🗝️",
       "keywords": {
         "upright": ["tradition", "mentorship", "shared values"],
         "reversed": ["conformity", "dogma", "unconventional path"]
@@ -175,6 +181,7 @@
       "arcana": "major",
       "suit": null,
       "name": "The Lovers",
+      "icon": "💞",
       "keywords": {
         "upright": ["alignment", "choice", "connection"],
         "reversed": ["misalignment", "indecision", "disharmony"]
@@ -202,6 +209,7 @@
       "arcana": "major",
       "suit": null,
       "name": "The Chariot",
+      "icon": "🏹",
       "keywords": {
         "upright": ["momentum", "willpower", "direction"],
         "reversed": ["off-course", "forcing it", "loss of control"]
@@ -229,6 +237,7 @@
       "arcana": "major",
       "suit": null,
       "name": "Strength",
+      "icon": "🦁",
       "keywords": {
         "upright": ["patience", "quiet courage", "compassion"],
         "reversed": ["self-doubt", "raw impulse", "burnout"]
@@ -256,6 +265,7 @@
       "arcana": "major",
       "suit": null,
       "name": "The Hermit",
+      "icon": "🏮",
       "keywords": {
         "upright": ["solitude", "reflection", "inner compass"],
         "reversed": ["isolation", "avoidance", "loneliness"]
@@ -283,6 +293,7 @@
       "arcana": "major",
       "suit": null,
       "name": "Wheel of Fortune",
+      "icon": "🎡",
       "keywords": {
         "upright": ["turning point", "cycles", "timing"],
         "reversed": ["resistance to change", "setback", "bad timing"]
@@ -310,6 +321,7 @@
       "arcana": "major",
       "suit": null,
       "name": "Justice",
+      "icon": "⚖️",
       "keywords": {
         "upright": ["fairness", "accountability", "clarity"],
         "reversed": ["unfairness", "avoiding accountability", "bias"]
@@ -337,6 +349,7 @@
       "arcana": "major",
       "suit": null,
       "name": "The Hanged Man",
+      "icon": "🔄",
       "keywords": {
         "upright": ["pause", "new perspective", "surrender"],
         "reversed": ["stalling", "martyrdom", "resisting pause"]
@@ -364,6 +377,7 @@
       "arcana": "major",
       "suit": null,
       "name": "Death",
+      "icon": "🥀",
       "keywords": {
         "upright": ["ending", "transition", "renewal"],
         "reversed": ["clinging", "reluctant ending", "slow transition"]
@@ -391,6 +405,7 @@
       "arcana": "major",
       "suit": null,
       "name": "Temperance",
+      "icon": "⚗️",
       "keywords": {
         "upright": ["balance", "moderation", "integration"],
         "reversed": ["imbalance", "excess", "impatience"]
@@ -418,6 +433,7 @@
       "arcana": "major",
       "suit": null,
       "name": "The Devil",
+      "icon": "⛓️",
       "keywords": {
         "upright": ["attachment", "compulsion", "shadow trap"],
         "reversed": ["release", "awareness", "breaking free"]
@@ -445,6 +461,7 @@
       "arcana": "major",
       "suit": null,
       "name": "The Tower",
+      "icon": "⚡",
       "keywords": {
         "upright": ["disruption", "revelation", "sudden shift"],
         "reversed": ["averted shock", "resisting shake-up", "slow rumble"]
@@ -472,6 +489,7 @@
       "arcana": "major",
       "suit": null,
       "name": "The Star",
+      "icon": "⭐",
       "keywords": {
         "upright": ["hope", "renewal", "guidance"],
         "reversed": ["discouragement", "disconnection", "faded hope"]
@@ -499,6 +517,7 @@
       "arcana": "major",
       "suit": null,
       "name": "The Moon",
+      "icon": "🌕",
       "keywords": {
         "upright": ["uncertainty", "illusion", "subconscious"],
         "reversed": ["clarity emerging", "dispelling fear", "confusion lifting"]
@@ -526,6 +545,7 @@
       "arcana": "major",
       "suit": null,
       "name": "The Sun",
+      "icon": "☀️",
       "keywords": {
         "upright": ["clarity", "joy", "vitality"],
         "reversed": ["muted joy", "temporary cloud", "overexposure"]
@@ -553,6 +573,7 @@
       "arcana": "major",
       "suit": null,
       "name": "Judgement",
+      "icon": "📯",
       "keywords": {
         "upright": ["awakening", "reckoning", "calling"],
         "reversed": ["self-criticism", "ignoring call", "second-guessing"]
@@ -580,6 +601,7 @@
       "arcana": "major",
       "suit": null,
       "name": "The World",
+      "icon": "🌐",
       "keywords": {
         "upright": ["completion", "wholeness", "integration"],
         "reversed": ["loose ends", "incomplete cycle", "delayed closure"]
@@ -607,6 +629,7 @@
       "arcana": "minor",
       "suit": "wands",
       "name": "Ace of Wands",
+      "icon": "🔥",
       "keywords": {
         "upright": ["spark", "initiative", "drive"],
         "reversed": ["false start", "low spark", "hesitation"]
@@ -634,6 +657,7 @@
       "arcana": "minor",
       "suit": "wands",
       "name": "Two of Wands",
+      "icon": "🔥",
       "keywords": {
         "upright": ["planning", "horizon", "choice"],
         "reversed": ["playing safe", "indecision", "narrow view"]
@@ -661,6 +685,7 @@
       "arcana": "minor",
       "suit": "wands",
       "name": "Three of Wands",
+      "icon": "🔥",
       "keywords": {
         "upright": ["foresight", "expansion", "momentum"],
         "reversed": ["delays", "limited reach", "impatience"]
@@ -688,6 +713,7 @@
       "arcana": "minor",
       "suit": "wands",
       "name": "Four of Wands",
+      "icon": "🔥",
       "keywords": {
         "upright": ["milestone", "celebration", "belonging"],
         "reversed": ["unsettled home", "rushed celebration", "tension"]
@@ -715,6 +741,7 @@
       "arcana": "minor",
       "suit": "wands",
       "name": "Five of Wands",
+      "icon": "🔥",
       "keywords": {
         "upright": ["friction", "competition", "clashing views"],
         "reversed": ["avoiding conflict", "resolution", "exhaustion"]
@@ -742,6 +769,7 @@
       "arcana": "minor",
       "suit": "wands",
       "name": "Six of Wands",
+      "icon": "🔥",
       "keywords": {
         "upright": ["recognition", "progress", "confidence"],
         "reversed": ["unmet praise", "ego dip", "delayed win"]
@@ -769,6 +797,7 @@
       "arcana": "minor",
       "suit": "wands",
       "name": "Seven of Wands",
+      "icon": "🔥",
       "keywords": {
         "upright": ["standing ground", "defense", "resolve"],
         "reversed": ["overwhelmed", "giving in", "defensiveness"]
@@ -796,6 +825,7 @@
       "arcana": "minor",
       "suit": "wands",
       "name": "Eight of Wands",
+      "icon": "🔥",
       "keywords": {
         "upright": ["speed", "movement", "messages"],
         "reversed": ["delays", "scattered pace", "bottleneck"]
@@ -823,6 +853,7 @@
       "arcana": "minor",
       "suit": "wands",
       "name": "Nine of Wands",
+      "icon": "🔥",
       "keywords": {
         "upright": ["resilience", "vigilance", "last stretch"],
         "reversed": ["exhaustion", "guardedness", "giving up"]
@@ -850,6 +881,7 @@
       "arcana": "minor",
       "suit": "wands",
       "name": "Ten of Wands",
+      "icon": "🔥",
       "keywords": {
         "upright": ["burden", "overcommitment", "heavy load"],
         "reversed": ["delegating", "releasing load", "burnout"]
@@ -877,6 +909,7 @@
       "arcana": "minor",
       "suit": "wands",
       "name": "Page of Wands",
+      "icon": "🔥",
       "keywords": {
         "upright": ["curiosity", "enthusiasm", "exploration"],
         "reversed": ["restlessness", "haste", "scattered interest"]
@@ -904,6 +937,7 @@
       "arcana": "minor",
       "suit": "wands",
       "name": "Knight of Wands",
+      "icon": "🔥",
       "keywords": {
         "upright": ["boldness", "passion", "fast action"],
         "reversed": ["impulsiveness", "reckless rush", "flaking"]
@@ -931,6 +965,7 @@
       "arcana": "minor",
       "suit": "wands",
       "name": "Queen of Wands",
+      "icon": "🔥",
       "keywords": {
         "upright": ["warmth", "charisma", "self-belief"],
         "reversed": ["insecurity", "jealousy", "overwhelm"]
@@ -958,6 +993,7 @@
       "arcana": "minor",
       "suit": "wands",
       "name": "King of Wands",
+      "icon": "🔥",
       "keywords": {
         "upright": ["vision", "leadership", "decisive action"],
         "reversed": ["domineering", "impatience", "overreach"]
@@ -985,6 +1021,7 @@
       "arcana": "minor",
       "suit": "cups",
       "name": "Ace of Cups",
+      "icon": "💧",
       "keywords": {
         "upright": ["open heart", "emotional renewal", "affection"],
         "reversed": ["guarded heart", "emotional drain", "held feelings"]
@@ -1012,6 +1049,7 @@
       "arcana": "minor",
       "suit": "cups",
       "name": "Two of Cups",
+      "icon": "💧",
       "keywords": {
         "upright": ["partnership", "mutual respect", "harmony"],
         "reversed": ["disconnect", "imbalance", "misunderstanding"]
@@ -1039,6 +1077,7 @@
       "arcana": "minor",
       "suit": "cups",
       "name": "Three of Cups",
+      "icon": "💧",
       "keywords": {
         "upright": ["friendship", "community", "celebration"],
         "reversed": ["overindulgence", "cliquishness", "feeling left out"]
@@ -1066,6 +1105,7 @@
       "arcana": "minor",
       "suit": "cups",
       "name": "Four of Cups",
+      "icon": "💧",
       "keywords": {
         "upright": ["apathy", "contemplation", "overlooking"],
         "reversed": ["fresh interest", "awakening", "shifting mood"]
@@ -1093,6 +1133,7 @@
       "arcana": "minor",
       "suit": "cups",
       "name": "Five of Cups",
+      "icon": "💧",
       "keywords": {
         "upright": ["grief", "disappointment", "regret"],
         "reversed": ["acceptance", "moving on", "silver lining"]
@@ -1120,6 +1161,7 @@
       "arcana": "minor",
       "suit": "cups",
       "name": "Six of Cups",
+      "icon": "💧",
       "keywords": {
         "upright": ["nostalgia", "kindness", "familiarity"],
         "reversed": ["living in past", "idealizing", "outgrowing"]
@@ -1147,6 +1189,7 @@
       "arcana": "minor",
       "suit": "cups",
       "name": "Seven of Cups",
+      "icon": "💧",
       "keywords": {
         "upright": ["options", "fantasy", "wishful thinking"],
         "reversed": ["grounding", "clear choice", "reality check"]
@@ -1174,6 +1217,7 @@
       "arcana": "minor",
       "suit": "cups",
       "name": "Eight of Cups",
+      "icon": "💧",
       "keywords": {
         "upright": ["walking away", "seeking meaning", "letting go"],
         "reversed": ["staying put", "fear of leaving", "drifting"]
@@ -1201,6 +1245,7 @@
       "arcana": "minor",
       "suit": "cups",
       "name": "Nine of Cups",
+      "icon": "💧",
       "keywords": {
         "upright": ["contentment", "satisfaction", "gratitude"],
         "reversed": ["complacency", "unmet wish", "indulgence"]
@@ -1228,6 +1273,7 @@
       "arcana": "minor",
       "suit": "cups",
       "name": "Ten of Cups",
+      "icon": "💧",
       "keywords": {
         "upright": ["emotional harmony", "belonging", "lasting joy"],
         "reversed": ["strained harmony", "idealized peace", "family friction"]
@@ -1255,6 +1301,7 @@
       "arcana": "minor",
       "suit": "cups",
       "name": "Page of Cups",
+      "icon": "💧",
       "keywords": {
         "upright": ["openness", "gentle message", "imagination"],
         "reversed": ["sensitivity", "moodiness", "escapism"]
@@ -1282,6 +1329,7 @@
       "arcana": "minor",
       "suit": "cups",
       "name": "Knight of Cups",
+      "icon": "💧",
       "keywords": {
         "upright": ["idealism", "invitation", "heart-led move"],
         "reversed": ["unrealistic", "moody", "alluring promise"]
@@ -1309,6 +1357,7 @@
       "arcana": "minor",
       "suit": "cups",
       "name": "Queen of Cups",
+      "icon": "💧",
       "keywords": {
         "upright": ["empathy", "intuition", "emotional depth"],
         "reversed": ["overwhelm", "codependency", "porous boundaries"]
@@ -1336,6 +1385,7 @@
       "arcana": "minor",
       "suit": "cups",
       "name": "King of Cups",
+      "icon": "💧",
       "keywords": {
         "upright": ["emotional mastery", "calm support", "wisdom"],
         "reversed": ["repression", "moodiness", "manipulation"]
@@ -1363,6 +1413,7 @@
       "arcana": "minor",
       "suit": "swords",
       "name": "Ace of Swords",
+      "icon": "⚔️",
       "keywords": {
         "upright": ["clarity", "truth", "breakthrough"],
         "reversed": ["confusion", "harsh words", "clouded mind"]
@@ -1390,6 +1441,7 @@
       "arcana": "minor",
       "suit": "swords",
       "name": "Two of Swords",
+      "icon": "⚔️",
       "keywords": {
         "upright": ["stalemate", "avoidance", "crossroads"],
         "reversed": ["decision made", "truth surfacing", "overload"]
@@ -1417,6 +1469,7 @@
       "arcana": "minor",
       "suit": "swords",
       "name": "Three of Swords",
+      "icon": "⚔️",
       "keywords": {
         "upright": ["heartbreak", "painful truth", "sorrow"],
         "reversed": ["healing", "forgiveness", "releasing pain"]
@@ -1444,6 +1497,7 @@
       "arcana": "minor",
       "suit": "swords",
       "name": "Four of Swords",
+      "icon": "⚔️",
       "keywords": {
         "upright": ["rest", "recovery", "quiet pause"],
         "reversed": ["restlessness", "burnout", "forced return"]
@@ -1471,6 +1525,7 @@
       "arcana": "minor",
       "suit": "swords",
       "name": "Five of Swords",
+      "icon": "⚔️",
       "keywords": {
         "upright": ["win-lose conflict", "discord", "hollow win"],
         "reversed": ["repair", "stepping back", "letting go"]
@@ -1498,6 +1553,7 @@
       "arcana": "minor",
       "suit": "swords",
       "name": "Six of Swords",
+      "icon": "⚔️",
       "keywords": {
         "upright": ["transition", "moving on", "calmer waters"],
         "reversed": ["stuck baggage", "reluctant move", "rough transit"]
@@ -1525,6 +1581,7 @@
       "arcana": "minor",
       "suit": "swords",
       "name": "Seven of Swords",
+      "icon": "⚔️",
       "keywords": {
         "upright": ["stealth", "strategy", "holding back"],
         "reversed": ["coming clean", "exposed", "rethinking tactic"]
@@ -1552,6 +1609,7 @@
       "arcana": "minor",
       "suit": "swords",
       "name": "Eight of Swords",
+      "icon": "⚔️",
       "keywords": {
         "upright": ["feeling trapped", "self-limitation", "fear"],
         "reversed": ["freedom", "new options", "loosening fear"]
@@ -1579,6 +1637,7 @@
       "arcana": "minor",
       "suit": "swords",
       "name": "Nine of Swords",
+      "icon": "⚔️",
       "keywords": {
         "upright": ["worry", "rumination", "loss of sleep"],
         "reversed": ["easing worry", "reaching out", "perspective"]
@@ -1606,6 +1665,7 @@
       "arcana": "minor",
       "suit": "swords",
       "name": "Ten of Swords",
+      "icon": "⚔️",
       "keywords": {
         "upright": ["hard ending", "rock bottom", "finality"],
         "reversed": ["recovery", "worst past", "rising up"]
@@ -1633,6 +1693,7 @@
       "arcana": "minor",
       "suit": "swords",
       "name": "Page of Swords",
+      "icon": "⚔️",
       "keywords": {
         "upright": ["curiosity", "observation", "straight talk"],
         "reversed": ["gossip", "hasty words", "defensiveness"]
@@ -1660,6 +1721,7 @@
       "arcana": "minor",
       "suit": "swords",
       "name": "Knight of Swords",
+      "icon": "⚔️",
       "keywords": {
         "upright": ["decisive speed", "directness", "charge ahead"],
         "reversed": ["reckless rush", "abrasive", "tunnel vision"]
@@ -1687,6 +1749,7 @@
       "arcana": "minor",
       "suit": "swords",
       "name": "Queen of Swords",
+      "icon": "⚔️",
       "keywords": {
         "upright": ["clear boundaries", "candor", "discernment"],
         "reversed": ["coldness", "harsh judgment", "bitterness"]
@@ -1714,6 +1777,7 @@
       "arcana": "minor",
       "suit": "swords",
       "name": "King of Swords",
+      "icon": "⚔️",
       "keywords": {
         "upright": ["logic", "fair judgment", "principled order"],
         "reversed": ["tyranny", "detached coldness", "harsh rule"]
@@ -1741,6 +1805,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Ace of Pentacles",
+      "icon": "🪙",
       "keywords": {
         "upright": ["tangible start", "opportunity", "grounded gain"],
         "reversed": ["missed chance", "slow start", "scarcity mindset"]
@@ -1768,6 +1833,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Two of Pentacles",
+      "icon": "🪙",
       "keywords": {
         "upright": ["juggling", "adaptability", "balance"],
         "reversed": ["overloaded", "disorganized", "imbalance"]
@@ -1795,6 +1861,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Three of Pentacles",
+      "icon": "🪙",
       "keywords": {
         "upright": ["craftsmanship", "teamwork", "skill-building"],
         "reversed": ["misalignment", "sloppy work", "solo friction"]
@@ -1822,6 +1889,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Four of Pentacles",
+      "icon": "🪙",
       "keywords": {
         "upright": ["holding on", "security", "control"],
         "reversed": ["loosening grip", "generosity", "scarcity fear"]
@@ -1849,6 +1917,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Five of Pentacles",
+      "icon": "🪙",
       "keywords": {
         "upright": ["strain", "scarcity", "feeling left out"],
         "reversed": ["recovery", "help available", "turning corner"]
@@ -1876,6 +1945,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Six of Pentacles",
+      "icon": "🪙",
       "keywords": {
         "upright": ["generosity", "reciprocity", "fair exchange"],
         "reversed": ["strings attached", "lopsided giving", "debt"]
@@ -1903,6 +1973,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Seven of Pentacles",
+      "icon": "🪙",
       "keywords": {
         "upright": ["patience", "assessment", "long view"],
         "reversed": ["impatience", "poor return", "second-guessing"]
@@ -1930,6 +2001,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Eight of Pentacles",
+      "icon": "🪙",
       "keywords": {
         "upright": ["practice", "diligence", "mastery"],
         "reversed": ["rote work", "perfectionism", "cutting corners"]
@@ -1957,6 +2029,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Nine of Pentacles",
+      "icon": "🪙",
       "keywords": {
         "upright": ["self-reliance", "comfort", "earned reward"],
         "reversed": ["overdependence", "hustle strain", "unsettled comfort"]
@@ -1984,6 +2057,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Ten of Pentacles",
+      "icon": "🪙",
       "keywords": {
         "upright": ["legacy", "long-term stability", "foundation"],
         "reversed": ["family money strain", "short-term view", "fragile legacy"]
@@ -2011,6 +2085,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Page of Pentacles",
+      "icon": "🪙",
       "keywords": {
         "upright": ["study", "practical start", "steady promise"],
         "reversed": ["procrastination", "distraction", "unfocused start"]
@@ -2038,6 +2113,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Knight of Pentacles",
+      "icon": "🪙",
       "keywords": {
         "upright": ["reliability", "persistence", "methodical pace"],
         "reversed": ["stubbornness", "stagnation", "rut"]
@@ -2065,6 +2141,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Queen of Pentacles",
+      "icon": "🪙",
       "keywords": {
         "upright": ["practical care", "grounded warmth", "resourcefulness"],
         "reversed": ["self-neglect", "overwork", "smothering care"]
@@ -2092,6 +2169,7 @@
       "arcana": "minor",
       "suit": "pentacles",
       "name": "King of Pentacles",
+      "icon": "🪙",
       "keywords": {
         "upright": ["abundance", "stewardship", "reliability"],
         "reversed": ["materialism", "stubborn control", "risk aversion"]
