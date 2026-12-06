@@ -1,0 +1,370 @@
+:root {
+  --bg: #0f0e15;
+  --bg-glow: #1b1729;
+  --surface: #181622;
+  --surface-elevated: #221f30;
+  --surface-hover: #29253a;
+  --text: #f4f0fb;
+  --muted: #b3abc4;
+  --accent: #d4af6a;
+  --accent-soft: rgba(212, 175, 106, 0.16);
+  --accent-border: rgba(212, 175, 106, 0.35);
+  --reversed: #e89b6c;
+  --reversed-soft: rgba(232, 155, 108, 0.14);
+  --border: rgba(244, 240, 251, 0.1);
+  --shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  --radius-lg: 16px;
+  --radius-md: 10px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background:
+    radial-gradient(circle at 50% 0%, var(--bg-glow) 0%, transparent 65%),
+    var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  padding-bottom: env(safe-area-inset-bottom, 1rem);
+}
+
+/* Screen-reader only label for the intention input */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Main container — comfortable reading width on laptop, clean padding on phone */
+.container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: clamp(1.5rem, 4vw, 3rem) clamp(1rem, 3vw, 2rem) 4rem;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 1.75rem;
+}
+
+.header h1 {
+  margin: 0 0 0.5rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.65rem, 4.5vw, 2.5rem);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--text);
+}
+
+.subtitle {
+  margin: 0 auto;
+  max-width: 56ch;
+  font-size: clamp(0.95rem, 2.2vw, 1.05rem);
+  color: var(--muted);
+}
+
+/* Intention / Focus Input */
+.intention-box {
+  max-width: 580px;
+  margin: 0 auto 1.25rem;
+}
+
+.intention-box input {
+  width: 100%;
+  padding: 0.85rem 1.1rem;
+  font-size: 1rem; /* 16px prevents automatic zoom on iOS Safari */
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.intention-box input::placeholder {
+  color: rgba(179, 171, 196, 0.65);
+}
+
+.intention-box input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+/* Top Controls Bar */
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem 1.1rem;
+  margin-bottom: 1.25rem;
+}
+
+button {
+  font-family: inherit;
+  font-size: 0.96rem;
+  font-weight: 600;
+  min-height: 44px; /* Touch-friendly target size for mobile */
+  padding: 0.7rem 1.35rem;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition:
+    transform 0.12s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    filter 0.2s ease;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #14110b;
+  border: 1px solid var(--accent);
+  box-shadow: 0 4px 16px rgba(212, 175, 106, 0.2);
+}
+
+.btn-primary:hover {
+  filter: brightness(1.07);
+}
+
+.btn-secondary {
+  background: var(--surface-elevated);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.btn-secondary:hover {
+  background: var(--surface-hover);
+  border-color: var(--accent-border);
+}
+
+/* Reversal Checkbox Toggle */
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 44px;
+  padding: 0.35rem 0.5rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.toggle input[type="checkbox"] {
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+/* Status Banner */
+.status {
+  text-align: center;
+  color: var(--muted);
+  min-height: 1.5rem;
+  margin: 0 auto 1.75rem;
+  font-size: 0.9rem;
+  max-width: 60ch;
+}
+
+/* Responsive Spread Grid:
+   - Mobile (< 640px): 1 clean full-width column
+   - Tablet (640px - 920px): 2 balanced columns
+   - Laptop / Desktop (> 920px): 3 side-by-side cards */
+.spread-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  align-items: stretch;
+}
+
+@media (min-width: 640px) {
+  .spread-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 920px) {
+  .spread-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+/* Individual Card Slot */
+.card-slot {
+  background: linear-gradient(180deg, var(--surface-elevated) 0%, var(--surface) 100%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  box-shadow: var(--shadow);
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.card-slot.is-revealed {
+  border-color: var(--accent-border);
+  animation: cardReveal 0.32s ease-out;
+}
+
+@keyframes cardReveal {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Position Header inside each slot */
+.position-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.position-prompt {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* Unrevealed Card Back / Draw Button Area */
+.slot-placeholder {
+  margin-top: auto;
+  min-height: 175px;
+  border: 1px dashed var(--accent-border);
+  border-radius: var(--radius-md);
+  background:
+    radial-gradient(circle at center, var(--accent-soft) 0%, transparent 72%),
+    rgba(15, 14, 21, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+}
+
+.draw-slot-btn {
+  width: 100%;
+  max-width: 210px;
+  border-color: var(--accent-border);
+  color: var(--accent);
+  background: rgba(24, 22, 34, 0.9);
+}
+
+.draw-slot-btn:hover {
+  background: var(--accent);
+  color: #14110b;
+}
+
+/* Revealed Card Content */
+.card-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.65rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border);
+}
+
+.card-name {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.25rem, 2.5vw, 1.4rem);
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--text);
+}
+
+.orientation-badge {
+  flex-shrink: 0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
+}
+
+.orientation-badge.is-reversed {
+  background: var(--reversed-soft);
+  color: var(--reversed);
+  border-color: rgba(232, 155, 108, 0.35);
+}
+
+.keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.keyword-tag {
+  font-size: 0.78rem;
+  padding: 0.22rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(244, 240, 251, 0.06);
+  border: 1px solid rgba(244, 240, 251, 0.08);
+  color: var(--muted);
+}
+
+.meaning {
+  margin: 0;
+  color: var(--text);
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+
+/* Mobile-specific refinements for phones */
+@media (max-width: 480px) {
+  .controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .controls .toggle {
+    grid-column: 1 / -1;
+    justify-content: center;
+  }
+
+  .card-slot {
+    padding: 1.2rem;
+  }
+
+  .slot-placeholder {
+    min-height: 135px;
+  }
+}
