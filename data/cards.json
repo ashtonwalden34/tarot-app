@@ -1,11 +1,6 @@
 {
-  "deckMetadata": {
-    "deckId": "standard-rws-78",
-    "name": "Standard 78-Card Tarot",
-    "tradition": "rider-waite-smith",
-    "cardCount": 78,
-    "version": "1.0.0"
-  },
+  "deck": "expanded_tarot_78",
+  "version": "2.0",
   "cards": [
     {
       "id": "major-00-fool",
@@ -14,27 +9,31 @@
       "suit": null,
       "name": "The Fool",
       "icon": "✦",
-      "image": {
-        "url": "./images/00-TheFool.jpg",
-        "alt": "The Fool"
-      },
       "keywords": {
-        "upright": ["beginnings", "leap of faith", "openness"],
-        "reversed": ["recklessness", "hesitation", "naivety"]
+        "upright": [
+          "beginnings",
+          "leap of faith",
+          "openness"
+        ],
+        "reversed": [
+          "recklessness",
+          "hesitation",
+          "naivety"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "You are standing at the start of a fresh chapter with open space and few rigid rules yet.",
-            "reversed": "You may be holding back out of fear or jumping in before checking obvious risks."
+            "upright": "You are standing at the threshold of a fresh chapter with open space and few rigid rules yet. In work, relationships, or personal routines, novelty, curiosity, and unscripted possibility are setting the tone.",
+            "reversed": "You may be holding back out of fear of the unknown or jumping in before checking obvious risks. In decisions or commitments, things feel either overly hesitant or rushed without groundwork."
           },
           "action": {
-            "upright": "Take a curious, low-ego first step and stay open to learning as you go.",
-            "reversed": "Pause to look before leaping, or stop overthinking a harmless first step."
+            "upright": "Take a curious, low-ego first step and stay open to learning as you go. Treat uncertainty in a project, conversation, or routine as room to explore rather than a reason to stall.",
+            "reversed": "Pause to check practical details before leaping, or stop overthinking a harmless first step. Ground your curiosity with basic reality checks while still letting yourself move."
           },
           "outcome": {
-            "upright": "Things point toward a new beginning, discovery, or unexpected opportunity.",
-            "reversed": "Expect a rocky start, missed details, or a detour that forces a reset."
+            "upright": "Things point toward a new beginning, discovery, or unexpected opening. A lighter, more adaptable mindset in your situation helps doors open that couldn't be planned in advance.",
+            "reversed": "Expect a rocky start, overlooked details, or a detour that forces a reset. What starts off-balance in work or relationships can still teach you something useful if you adjust early."
           }
         }
       }
@@ -45,28 +44,32 @@
       "arcana": "major",
       "suit": null,
       "name": "The Magician",
-      "icon": "🕯️",
-      "image": {
-        "url": "./images/01-TheMagician.jpg",
-        "alt": "The Magician"
-      },
+      "icon": "✦",
       "keywords": {
-        "upright": ["resourcefulness", "skill", "focused intent"],
-        "reversed": ["manipulation", "scattered focus", "self-doubt"]
+        "upright": [
+          "resourcefulness",
+          "skill",
+          "focused intent"
+        ],
+        "reversed": [
+          "manipulation",
+          "scattered focus",
+          "self-doubt"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "You already have the core tools, skills, and agency needed to shape this situation.",
-            "reversed": "Your energy is scattered across too many threads, or someone is bending the truth."
+            "upright": "You already have the core tools, skills, and agency needed to shape this situation. Across creative work, conversations, or daily problem-solving, what happens next depends on how clearly you direct your attention.",
+            "reversed": "Your energy is scattered across too many threads, self-doubt is undermining your skill, or someone is bending the truth. Potential is present in the situation, but focus or honesty is off."
           },
           "action": {
-            "upright": "Choose one clear intention and put your practical skills to work deliberately.",
-            "reversed": "Drop gimmicks and distractions; align your actions with honest, concrete priorities."
+            "upright": "Choose one clear intention and put your practical skills to work deliberately. Speak plainly, use what is already in your hands, and back ideas with concrete steps.",
+            "reversed": "Drop gimmicks, distractions, and people-pleasing; align your choices with honest, concrete priorities. Re-center on what you can genuinely influence right now."
           },
           "outcome": {
-            "upright": "Focused execution turns potential into tangible results.",
-            "reversed": "Results stall due to mixed signals, hesitation, or misapplied effort."
+            "upright": "Focused execution turns raw potential into tangible results. Clear intent and steady follow-through give you real traction across your plans.",
+            "reversed": "Results stall due to mixed signals, hesitation, or misapplied effort. Progress waits until your focus and motives are squared away."
           }
         }
       }
@@ -77,28 +80,32 @@
       "arcana": "major",
       "suit": null,
       "name": "The High Priestess",
-      "icon": "☾",
-      "image": {
-        "url": "./images/02-TheHighPriestess.jpg",
-        "alt": "The High Priestess"
-      },
+      "icon": "☽",
       "keywords": {
-        "upright": ["intuition", "inner knowing", "stillness"],
-        "reversed": ["ignored intuition", "secrecy", "mental noise"]
+        "upright": [
+          "intuition",
+          "inner knowing",
+          "stillness"
+        ],
+        "reversed": [
+          "ignored intuition",
+          "secrecy",
+          "mental noise"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Key information is quiet, beneath the surface, or best understood through intuition.",
-            "reversed": "Noise, secrecy, or self-doubt is drowning out what you already sense inside."
+            "upright": "Key information is quiet, beneath the surface, or best understood through intuition. In relationships, decisions, or creative work, not everything needs to be analyzed aloud for you to sense what is true.",
+            "reversed": "Outside noise, secrecy, or self-doubt is drowning out what you already sense inside. You may be ignoring a quiet hunch or missing unspoken context in the situation."
           },
           "action": {
-            "upright": "Step back, listen to your gut, and wait for clarity rather than forcing answers.",
-            "reversed": "Quiet outside distractions and check whether you are hiding from an obvious truth."
+            "upright": "Step back, listen to your gut, and wait for clarity rather than forcing answers. Give yourself quiet space to observe patterns before making a move.",
+            "reversed": "Quiet outside distractions and check whether you are hiding from an obvious truth. Separate anxious guessing from calm inner knowing before acting."
           },
           "outcome": {
-            "upright": "Quiet discernment leads to clear insight and well-timed alignment.",
-            "reversed": "Hidden factors or rushed judgment keep the picture incomplete for now."
+            "upright": "Quiet discernment leads to clear insight and well-timed alignment. The right answer surfaces naturally when you stop forcing it.",
+            "reversed": "Hidden factors or rushed judgment keep the picture incomplete for now. Rushing ahead before clarity arrives risks misreading the room."
           }
         }
       }
@@ -109,28 +116,32 @@
       "arcana": "major",
       "suit": null,
       "name": "The Empress",
-      "icon": "🥀",
-      "image": {
-        "url": "./images/03-TheEmpress.jpg",
-        "alt": "The Empress"
-      },
+      "icon": "✦",
       "keywords": {
-        "upright": ["nurture", "growth", "abundance"],
-        "reversed": ["overgiving", "stagnation", "neglect"]
+        "upright": [
+          "nurture",
+          "growth",
+          "abundance"
+        ],
+        "reversed": [
+          "overgiving",
+          "stagnation",
+          "neglect"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "The environment supports growth, creativity, comfort, and steady care.",
-            "reversed": "Care feels depleted, lopsided, or stuck because needs are being ignored."
+            "upright": "The environment supports growth, creativity, comfort, and steady care. Whether in work, relationships, home life, or self-care, conditions favor organic development.",
+            "reversed": "Care feels depleted, lopsided, or stuck because basic needs are being ignored. You or someone else may be over-functioning or letting a good thing go untended."
           },
           "action": {
-            "upright": "Tend to what you want to grow with patience, warmth, and sensory care.",
-            "reversed": "Replenish your own energy and stop over-functioning for things that need space."
+            "upright": "Tend to what you want to grow with patience, warmth, and sensory care. Nourish your energy, your creative ideas, and the people or habits that matter.",
+            "reversed": "Replenish your own energy and stop over-functioning for things that need space. Return to basics—rest, boundaries, and simple care."
           },
           "outcome": {
-            "upright": "Things ripen into warmth, creative output, or lasting abundance.",
-            "reversed": "Growth slows down until balance and self-care are restored."
+            "upright": "Things ripen into warmth, creative output, or lasting abundance. Steady nurturing pays off in tangible comfort and growth across your life.",
+            "reversed": "Growth slows down until balance and self-care are restored. Neglect or burnout holds back the full return."
           }
         }
       }
@@ -141,28 +152,32 @@
       "arcana": "major",
       "suit": null,
       "name": "The Emperor",
-      "icon": "🏛️",
-      "image": {
-        "url": "./images/04-TheEmperor.jpg",
-        "alt": "The Emperor"
-      },
+      "icon": "✦",
       "keywords": {
-        "upright": ["structure", "boundaries", "authority"],
-        "reversed": ["rigidity", "control issues", "lack of structure"]
+        "upright": [
+          "structure",
+          "boundaries",
+          "authority"
+        ],
+        "reversed": [
+          "rigidity",
+          "control issues",
+          "lack of structure"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Rules, boundaries, leadership, or clear structure define how things operate here.",
-            "reversed": "Either there is too little structure or someone is enforcing rigid control."
+            "upright": "Rules, boundaries, leadership, or clear structure define how things operate here. In work, finances, or personal commitments, stability and accountability are front and center.",
+            "reversed": "Either there is too little structure causing drift or someone is enforcing rigid control. Power dynamics, unclear roles, or disorganized routines are creating friction."
           },
           "action": {
-            "upright": "Set clear boundaries, build a practical plan, and own your responsibilities.",
-            "reversed": "Loosen brittle control or stop winging it—build sustainable order without force."
+            "upright": "Set clear boundaries, build a practical plan, and own your responsibilities. Bring calm order to messy commitments and stand firm on non-negotiables.",
+            "reversed": "Loosen brittle control or stop winging it—build sustainable order without force. Aim for firm structure that still leaves room to adapt."
           },
           "outcome": {
-            "upright": "Stability, order, and reliable footing emerge from disciplined follow-through.",
-            "reversed": "Friction or disorder persists until rules become fair and workable."
+            "upright": "Stability, order, and reliable footing emerge from disciplined follow-through. A clear framework helps the situation hold steady.",
+            "reversed": "Friction or disorder persists until rules become fair and workable. Too much rigidity or too little structure keeps things strained."
           }
         }
       }
@@ -173,28 +188,32 @@
       "arcana": "major",
       "suit": null,
       "name": "The Hierophant",
-      "icon": "🗝️",
-      "image": {
-        "url": "./images/05-TheHierophant.jpg",
-        "alt": "The Hierophant"
-      },
+      "icon": "✦",
       "keywords": {
-        "upright": ["tradition", "mentorship", "shared values"],
-        "reversed": ["conformity", "dogma", "unconventional path"]
+        "upright": [
+          "tradition",
+          "mentorship",
+          "shared values"
+        ],
+        "reversed": [
+          "conformity",
+          "dogma",
+          "unconventional path"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Established norms, institutions, mentorship, or shared principles shape this space.",
-            "reversed": "Outdated rules or social expectations feel constraining or misaligned with reality."
+            "upright": "Established norms, institutions, mentorship, or shared principles shape this space. In learning, career, or community matters, proven methods and clear expectations play a central role.",
+            "reversed": "Outdated rules or social expectations feel constraining or misaligned with reality. In your situation, you may feel pressured to conform or ready to question standard advice."
           },
           "action": {
-            "upright": "Learn the fundamentals, seek seasoned guidance, or honor commitments that matter.",
-            "reversed": "Question inherited assumptions and find a method that fits your actual values."
+            "upright": "Learn the fundamentals, seek seasoned guidance, or honor commitments that matter. Rely on tested wisdom and clear agreements rather than reinventing everything.",
+            "reversed": "Question inherited assumptions and find a method that fits your actual values. Don't follow a rule blindly if it no longer serves the situation."
           },
           "outcome": {
-            "upright": "You gain grounding through proven methods, community, or sound advice.",
-            "reversed": "You break away from convention—for better or worse—to forge your own standard."
+            "upright": "You gain grounding through proven methods, community, or sound advice. Respecting core principles brings steady alignment over time.",
+            "reversed": "You break away from convention—for better or worse—to forge your own standard. Moving off-script brings freedom if grounded in real values."
           }
         }
       }
@@ -205,28 +224,32 @@
       "arcana": "major",
       "suit": null,
       "name": "The Lovers",
-      "icon": "❖",
-      "image": {
-        "url": "./images/06-TheLovers.jpg",
-        "alt": "The Lovers"
-      },
+      "icon": "✦",
       "keywords": {
-        "upright": ["alignment", "choice", "connection"],
-        "reversed": ["misalignment", "indecision", "disharmony"]
+        "upright": [
+          "alignment",
+          "choice",
+          "connection"
+        ],
+        "reversed": [
+          "misalignment",
+          "indecision",
+          "disharmony"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Mutual connection, harmony, or a meaningful values-based choice is at the center.",
-            "reversed": "There is a rift, mixed commitment, or inner conflict over what you truly want."
+            "upright": "Mutual connection, harmony, or a meaningful values-based choice is at the center. This can apply to a close relationship, a collaboration, or choosing what truly fits who you are.",
+            "reversed": "There is a rift, mixed commitment, or inner conflict over what you truly want. Actions, relationships, and core values may be pulling in different directions."
           },
           "action": {
-            "upright": "Choose what aligns with your deepest values and communicate openly.",
-            "reversed": "Address unspoken friction and stop straddling two conflicting choices."
+            "upright": "Choose what aligns with your deepest values and communicate openly. Make a wholehearted choice rather than a half-hearted compromise.",
+            "reversed": "Address unspoken friction and stop straddling two conflicting choices. Get honest with yourself about what you actually value before committing."
           },
           "outcome": {
-            "upright": "Stronger alignment, genuine partnership, or a wholehearted decision takes root.",
-            "reversed": "Continued hesitation or misalignment creates strain until a real choice is made."
+            "upright": "Stronger alignment, genuine partnership, or a wholehearted decision takes root. Choices made from authenticity create lasting harmony.",
+            "reversed": "Continued hesitation or misalignment creates strain until a real choice is made. Avoiding the decision keeps tension alive."
           }
         }
       }
@@ -237,28 +260,32 @@
       "arcana": "major",
       "suit": null,
       "name": "The Chariot",
-      "icon": "⚸",
-      "image": {
-        "url": "./images/07-TheChariot.jpg",
-        "alt": "The Chariot"
-      },
+      "icon": "✦",
       "keywords": {
-        "upright": ["momentum", "willpower", "direction"],
-        "reversed": ["off-course", "forcing it", "loss of control"]
+        "upright": [
+          "momentum",
+          "willpower",
+          "direction"
+        ],
+        "reversed": [
+          "off-course",
+          "forcing it",
+          "loss of control"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Strong forward drive is available once competing pulls are steered in one direction.",
-            "reversed": "Pulling forces or emotional reactivity are throwing momentum off course."
+            "upright": "Strong forward drive is available once competing pulls are steered in one direction. In goals, travel, or personal challenges, determination or a decisive push is moving things.",
+            "reversed": "Pulling forces or emotional reactivity are throwing momentum off course. You may feel pulled in opposite directions or trying to steer too aggressively in the situation."
           },
           "action": {
-            "upright": "Stay focused on your goal, steer steady through distractions, and keep moving.",
-            "reversed": "Ease up on white-knuckle control and realign your direction before pushing harder."
+            "upright": "Stay focused on your goal, steer steady through distractions, and keep moving. Channel mixed feelings into disciplined forward motion.",
+            "reversed": "Ease up on white-knuckle control and realign your direction before pushing harder. Check whether speed is replacing good judgment."
           },
           "outcome": {
-            "upright": "Decisive progress and victory come through disciplined forward motion.",
-            "reversed": "Stalls, course corrections, or burnout occur if speed outpaces direction."
+            "upright": "Decisive progress and victory come through disciplined forward motion. You gain ground across work or personal goals when focus stays steady.",
+            "reversed": "Stalls, course corrections, or burnout occur if speed outpaces direction. Pushing without alignment wastes valuable energy."
           }
         }
       }
@@ -269,28 +296,32 @@
       "arcana": "major",
       "suit": null,
       "name": "Strength",
-      "icon": "🐺",
-      "image": {
-        "url": "./images/08-Strength.jpg",
-        "alt": "Strength"
-      },
+      "icon": "✦",
       "keywords": {
-        "upright": ["patience", "quiet courage", "compassion"],
-        "reversed": ["self-doubt", "raw impulse", "burnout"]
+        "upright": [
+          "patience",
+          "quiet courage",
+          "compassion"
+        ],
+        "reversed": [
+          "self-doubt",
+          "raw impulse",
+          "burnout"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Calm resilience and steady patience hold more power here than force or drama.",
-            "reversed": "Frustration, insecurity, or emotional reactivity is running hot beneath the surface."
+            "upright": "Calm resilience and steady patience hold more power here than force or drama. In tense conversations, setbacks, or daily demands, gentle persistence is your strongest asset.",
+            "reversed": "Frustration, insecurity, or emotional reactivity is running hot beneath the surface. You may feel worn down or tempted to react impulsively in the situation."
           },
           "action": {
-            "upright": "Respond with steady composure, firm gentleness, and quiet confidence.",
-            "reversed": "Give yourself grace, regulate your pace, and avoid reacting out of fear or pride."
+            "upright": "Respond with steady composure, firm gentleness, and quiet confidence. Meet tension, conflict, or fear with patience rather than harshness.",
+            "reversed": "Give yourself grace, regulate your pace, and avoid reacting out of fear or pride. Step back to steady yourself before speaking or acting."
           },
           "outcome": {
-            "upright": "Durable confidence and peaceful resolution grow through patient strength.",
-            "reversed": "Inner tension or overreaction lingers until calm self-command returns."
+            "upright": "Durable confidence and peaceful resolution grow through patient strength. Softness backed by steady resolve wins out over time.",
+            "reversed": "Inner tension or overreaction lingers until calm self-command returns. Forcing or reacting defensively keeps things unsettled."
           }
         }
       }
@@ -301,28 +332,32 @@
       "arcana": "major",
       "suit": null,
       "name": "The Hermit",
-      "icon": "🕯️",
-      "image": {
-        "url": "./images/09-TheHermit.jpg",
-        "alt": "The Hermit"
-      },
+      "icon": "☽",
       "keywords": {
-        "upright": ["solitude", "reflection", "inner compass"],
-        "reversed": ["isolation", "avoidance", "loneliness"]
+        "upright": [
+          "solitude",
+          "reflection",
+          "inner compass"
+        ],
+        "reversed": [
+          "isolation",
+          "avoidance",
+          "loneliness"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "This is a reflective, inward phase where quiet space helps you see clearly.",
-            "reversed": "Solitude has tipped into withdrawal, avoidance, or feeling cut off from support."
+            "upright": "This is a reflective, inward phase where quiet space helps you see clearly. Stepping back from external noise, busyness, or pressure reveals what actually matters to you.",
+            "reversed": "Solitude has tipped into withdrawal, avoidance, or feeling cut off from support. Being alone in this situation may be masking avoidance or loneliness."
           },
           "action": {
-            "upright": "Carve out quiet time to reflect and follow your own pace rather than the crowd.",
-            "reversed": "Reconnect with trusted people or stop hiding behind busyness or isolation."
+            "upright": "Carve out quiet time to reflect and follow your own pace rather than the crowd. Let your inner compass guide your next decision.",
+            "reversed": "Reconnect with trusted people or stop hiding behind busyness or isolation. Notice where quiet space has become a hiding spot."
           },
           "outcome": {
-            "upright": "You gain self-knowledge and clear personal direction for the next step.",
-            "reversed": "A lingering sense of disconnection remains unless you re-engage thoughtfully."
+            "upright": "You gain self-knowledge and clear personal direction for the next step. Quiet reflection leaves you steadier and better informed.",
+            "reversed": "A lingering sense of disconnection remains unless you re-engage thoughtfully. Pulling back too far delays real resolution."
           }
         }
       }
@@ -333,28 +368,32 @@
       "arcana": "major",
       "suit": null,
       "name": "Wheel of Fortune",
-      "icon": "⚙",
-      "image": {
-        "url": "./images/10-WheelOfFortune.jpg",
-        "alt": "Wheel of Fortune"
-      },
+      "icon": "✦",
       "keywords": {
-        "upright": ["turning point", "cycles", "timing"],
-        "reversed": ["resistance to change", "setback", "bad timing"]
+        "upright": [
+          "turning point",
+          "cycles",
+          "timing"
+        ],
+        "reversed": [
+          "resistance to change",
+          "setback",
+          "bad timing"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A cycle is shifting, bringing changing timing, luck, or movement beyond your sole control.",
-            "reversed": "Things feel stuck in a frustrating loop or you are pushing against a turning tide."
+            "upright": "A cycle is shifting, bringing changing timing, luck, or movement beyond your sole control. In career, relationships, or life phases, what felt fixed is beginning to turn.",
+            "reversed": "Things feel stuck in a frustrating loop or you are pushing against a turning tide. Timing feels off or a recurring pattern is asking to be noticed."
           },
           "action": {
-            "upright": "Adapt to shifting timing, stay alert to openings, and ride the current wisely.",
-            "reversed": "Accept what you cannot force right now and focus on steady habits through the shift."
+            "upright": "Adapt to shifting timing, stay alert to openings, and ride the current wisely. Stay flexible as conditions change around you.",
+            "reversed": "Accept what you cannot force right now and focus on steady habits through the shift. Don't mistake a temporary turn for a permanent dead end."
           },
           "outcome": {
-            "upright": "A favorable turn or natural phase change reshapes the picture.",
-            "reversed": "Delays or repeating patterns continue until you adjust to the new cycle."
+            "upright": "A favorable turn or natural phase change reshapes the picture. Movement opens up in work or life as the cycle progresses.",
+            "reversed": "Delays or repeating patterns continue until you adjust to the new cycle. Fighting change makes the transition feel heavier."
           }
         }
       }
@@ -365,28 +404,32 @@
       "arcana": "major",
       "suit": null,
       "name": "Justice",
-      "icon": "⚖",
-      "image": {
-        "url": "./images/11-Justice.jpg",
-        "alt": "Justice"
-      },
+      "icon": "✦",
       "keywords": {
-        "upright": ["fairness", "accountability", "clarity"],
-        "reversed": ["unfairness", "avoiding accountability", "bias"]
+        "upright": [
+          "fairness",
+          "accountability",
+          "clarity"
+        ],
+        "reversed": [
+          "unfairness",
+          "avoiding accountability",
+          "bias"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Cause and effect, fairness, agreements, or honest reckoning are central here.",
-            "reversed": "Imbalance, bias, or reluctance to own a choice is clouding the situation."
+            "upright": "Cause and effect, fairness, agreements, or honest reckoning are central here. In contracts, relationships, or personal choices, every move carries clear consequences.",
+            "reversed": "Imbalance, bias, or reluctance to own a choice is clouding the situation. Terms may feel unfair or someone is dodging accountability."
           },
           "action": {
-            "upright": "Weigh the facts objectively, be transparent, and honor your commitments.",
-            "reversed": "Check your blind spots, own your part plainly, and seek equitable terms."
+            "upright": "Weigh the facts objectively, be transparent, and honor your commitments. Make the fair, principled call even if it takes candor.",
+            "reversed": "Check your blind spots, own your part plainly, and seek equitable terms. Don't let bias or avoidance tilt the scale."
           },
           "outcome": {
-            "upright": "A fair, proportionate resolution or clear truth settles the matter.",
-            "reversed": "Uneven terms or unresolved consequences linger until accountability is met."
+            "upright": "A fair, proportionate resolution or clear truth settles the matter. Honesty and accountability bring things into balance.",
+            "reversed": "Uneven terms or unresolved consequences linger until accountability is met. Unaddressed imbalance keeps friction alive."
           }
         }
       }
@@ -397,28 +440,32 @@
       "arcana": "major",
       "suit": null,
       "name": "The Hanged Man",
-      "icon": "⛓",
-      "image": {
-        "url": "./images/12-TheHangedMan.jpg",
-        "alt": "The Hanged Man"
-      },
+      "icon": "☽",
       "keywords": {
-        "upright": ["pause", "new perspective", "surrender"],
-        "reversed": ["stalling", "martyrdom", "resisting pause"]
+        "upright": [
+          "pause",
+          "new perspective",
+          "surrender"
+        ],
+        "reversed": [
+          "stalling",
+          "martyrdom",
+          "resisting pause"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Progress is on pause, inviting you to see the situation from a different angle.",
-            "reversed": "You are either spinning your wheels in limbo or sacrificing yourself for little gain."
+            "upright": "Progress is on pause, inviting you to see the situation from a different angle. A delay, bottleneck, or shift in plans is creating room for a new viewpoint.",
+            "reversed": "You are either spinning your wheels in limbo or sacrificing yourself for little gain. Resisting a needed pause or over-sacrificing is draining you."
           },
           "action": {
-            "upright": "Pause the push, let go of forcing a quick answer, and reframe the problem.",
-            "reversed": "Stop playing the martyr or delaying a necessary shift out of stubbornness."
+            "upright": "Pause the push, let go of forcing a quick answer, and reframe the problem. Look at how you're defining stuckness or progress right now.",
+            "reversed": "Stop playing the martyr or delaying a necessary shift out of stubbornness. Either move forward honestly or let go of a sacrifice that isn't helping."
           },
           "outcome": {
-            "upright": "A quiet shift in perspective unlocks clarity when the pause ends.",
-            "reversed": "More waiting and frustration follow if you fight a needed change of view."
+            "upright": "A quiet shift in perspective unlocks clarity when the pause ends. Seeing things differently changes what feels possible.",
+            "reversed": "More waiting and frustration follow if you fight a needed change of view. Stalling or self-sacrifice keeps the loop going."
           }
         }
       }
@@ -429,28 +476,32 @@
       "arcana": "major",
       "suit": null,
       "name": "Death",
-      "icon": "🌹",
-      "image": {
-        "url": "./images/13-Death.jpg",
-        "alt": "Death"
-      },
+      "icon": "☽",
       "keywords": {
-        "upright": ["ending", "transition", "renewal"],
-        "reversed": ["clinging", "reluctant ending", "slow transition"]
+        "upright": [
+          "ending",
+          "transition",
+          "renewal"
+        ],
+        "reversed": [
+          "clinging",
+          "reluctant ending",
+          "slow transition"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A distinct chapter, habit, or dynamic is coming to a natural close.",
-            "reversed": "Something has run its course, yet holding on is dragging out the ending."
+            "upright": "A distinct chapter, habit, role, or dynamic is coming to a natural close. Something in your life has reached its completion point so a new phase can begin.",
+            "reversed": "Something has run its course, yet holding on is dragging out the ending. Reluctance to close a door is keeping old weight in the room."
           },
           "action": {
-            "upright": "Let what is finished end cleanly so space opens for what comes next.",
-            "reversed": "Examine what you are clinging to out of habit or fear and begin releasing it."
+            "upright": "Let what is finished end cleanly so space opens for what comes next. Focus on release and transition rather than reviving what's done.",
+            "reversed": "Examine what you are clinging to out of habit or fear and begin releasing it. Even a small step toward closure helps unstick things."
           },
           "outcome": {
-            "upright": "A clean break clears the ground for genuine renewal and a new phase.",
-            "reversed": "The transition drags on longer and feels heavier when resisted."
+            "upright": "A clean break clears the ground for genuine renewal and a new phase. Letting go makes room for healthier growth across your path.",
+            "reversed": "The transition drags on longer and feels heavier when resisted. Delaying the ending prolongs the discomfort."
           }
         }
       }
@@ -461,28 +512,32 @@
       "arcana": "major",
       "suit": null,
       "name": "Temperance",
-      "icon": "🜄",
-      "image": {
-        "url": "./images/14-Temperance.jpg",
-        "alt": "Temperance"
-      },
+      "icon": "✦",
       "keywords": {
-        "upright": ["balance", "moderation", "integration"],
-        "reversed": ["imbalance", "excess", "impatience"]
+        "upright": [
+          "balance",
+          "moderation",
+          "integration"
+        ],
+        "reversed": [
+          "imbalance",
+          "excess",
+          "impatience"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Moderation, patience, and blending different elements are key to harmony here.",
-            "reversed": "Extremes, overindulgence, or impatience is throwing balance off."
+            "upright": "Moderation, patience, and blending different elements are key to harmony here. Across health, work, or relationships, a steady middle-ground rhythm works better than extremes.",
+            "reversed": "Extremes, overindulgence, or impatience is throwing balance off. Things feel swung too far in one direction or rushed before settling."
           },
           "action": {
-            "upright": "Find the middle ground, pace yourself, and blend practical and emotional needs.",
-            "reversed": "Dial back extremes and give a gradual process time to settle."
+            "upright": "Find the middle ground, pace yourself, and blend practical and emotional needs. Give gradual progress time to integrate naturally.",
+            "reversed": "Dial back extremes and give a gradual process time to settle. Trade all-or-nothing thinking for sustainable pacing."
           },
           "outcome": {
-            "upright": "Steady equilibrium, healing, and smooth integration take hold.",
-            "reversed": "Swings between extremes keep things unsettled until moderation returns."
+            "upright": "Steady equilibrium, healing, and smooth integration take hold. Patient balance produces a calm, durable result.",
+            "reversed": "Swings between extremes keep things unsettled until moderation returns. Rushing or overdoing it keeps friction high."
           }
         }
       }
@@ -493,28 +548,32 @@
       "arcana": "major",
       "suit": null,
       "name": "The Devil",
-      "icon": " horned",
-      "image": {
-        "url": "./images/15-TheDevil.jpg",
-        "alt": "The Devil"
-      },
+      "icon": "☽",
       "keywords": {
-        "upright": ["attachment", "compulsion", "shadow trap"],
-        "reversed": ["release", "awareness", "breaking free"]
+        "upright": [
+          "attachment",
+          "compulsion",
+          "shadow trap"
+        ],
+        "reversed": [
+          "release",
+          "awareness",
+          "breaking free"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A habit, craving, fear, or lopsided dynamic has tight grip on this situation.",
-            "reversed": "You are spotting an unhealthy attachment or loosening a constraint that held you back."
+            "upright": "A habit, craving, fear, or lopsided dynamic has a tight grip on this situation. In relationships, work, or routines, you may feel bound by compulsion or obligation.",
+            "reversed": "You are spotting an unhealthy attachment or loosening a constraint that held you back. Greater awareness is shifting a heavy dynamic in the situation."
           },
           "action": {
-            "upright": "Name the hook honestly and look at where you are giving away your freedom.",
-            "reversed": "Take the concrete step to break the loop, set a boundary, or step out of the trap."
+            "upright": "Name the hook honestly and look at where you are giving away your freedom. Notice what keeps you repeating a pattern even when it costs you.",
+            "reversed": "Take the concrete step to break the loop, set a boundary, or step out of the trap. Use your newfound clarity to make a clean change."
           },
           "outcome": {
-            "upright": "Entanglement or compulsion continues unless you confront the underlying pull.",
-            "reversed": "Greater freedom, clarity, and relief emerge as the grip loosens."
+            "upright": "Entanglement or compulsion continues unless you confront the underlying pull. Staying passive in the situation keeps the cycle running.",
+            "reversed": "Greater freedom, clarity, and relief emerge as the grip loosens. Breaking the pattern brings real breathing room."
           }
         }
       }
@@ -525,28 +584,32 @@
       "arcana": "major",
       "suit": null,
       "name": "The Tower",
-      "icon": "⚡",
-      "image": {
-        "url": "./images/16-TheTower.jpg",
-        "alt": "The Tower"
-      },
+      "icon": "✦",
       "keywords": {
-        "upright": ["disruption", "revelation", "sudden shift"],
-        "reversed": ["averted shock", "resisting shake-up", "slow rumble"]
+        "upright": [
+          "disruption",
+          "revelation",
+          "sudden shift"
+        ],
+        "reversed": [
+          "averted shock",
+          "resisting shake-up",
+          "slow rumble"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A sudden disruption or hard truth is shaking up shaky assumptions.",
-            "reversed": "A needed shake-up is either softening into a smaller shift or being resisted."
+            "upright": "A sudden disruption or hard truth is shaking up shaky assumptions. Plans, roles, or expectations built on unstable ground are being tested.",
+            "reversed": "A needed shake-up is either softening into a smaller shift or being resisted. You may sense cracks forming or feel braced for impact."
           },
           "action": {
-            "upright": "Focus on safety and reality first; do not rebuild on a cracked foundation.",
-            "reversed": "Stop patching a fragile setup—make honest adjustments before a bigger rupture."
+            "upright": "Focus on safety and reality first; do not rebuild on a cracked foundation. Let false assumptions fall so you can see what's actually solid.",
+            "reversed": "Stop patching a fragile setup—make honest adjustments before a bigger rupture. Address underlying cracks voluntarily while you have room to steer."
           },
           "outcome": {
-            "upright": "Old illusions fall away, leaving a stark but honest starting point.",
-            "reversed": "You avoid the sharpest blow, though underlying cracks still need attention."
+            "upright": "Old illusions fall away, leaving a stark but honest starting point. What survives the shake-up in work or life is real and workable.",
+            "reversed": "You avoid the sharpest blow, though underlying cracks still need attention. Resisting change only delays a necessary reset."
           }
         }
       }
@@ -557,24 +620,32 @@
       "arcana": "major",
       "suit": null,
       "name": "The Star",
-      "icon": "✦",
+      "icon": "☽",
       "keywords": {
-        "upright": ["hope", "renewal", "guidance"],
-        "reversed": ["discouragement", "disconnection", "faded hope"]
+        "upright": [
+          "hope",
+          "renewal",
+          "guidance"
+        ],
+        "reversed": [
+          "discouragement",
+          "disconnection",
+          "faded hope"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Quiet hope, inspiration, and a sense of healing guide this situation.",
-            "reversed": "Fatigue or cynicism is making it hard to feel optimistic or inspired right now."
+            "upright": "Quiet hope, inspiration, and a sense of healing guide this situation. Even after effort, setbacks, or difficulty, there is a clear, calming sense of direction.",
+            "reversed": "Fatigue or cynicism is making it hard to feel optimistic or inspired right now. You may feel disconnected from your bigger vision or worn down."
           },
           "action": {
-            "upright": "Hold onto a clear, hopeful vision and take simple, restorative steps forward.",
-            "reversed": "Lower the pressure on yourself and look for small, realistic signs of encouragement."
+            "upright": "Hold onto a clear, hopeful vision and take simple, restorative steps forward. Keep faith in steady progress without rushing the timeline.",
+            "reversed": "Lower the pressure on yourself and look for small, realistic signs of encouragement. Nurture hope gently instead of forcing cheer."
           },
           "outcome": {
-            "upright": "Renewed confidence, clarity, and steady healing lie ahead.",
-            "reversed": "Recovery takes a bit longer while you rebuild trust and energy."
+            "upright": "Renewed confidence, clarity, and steady healing lie ahead. The path trends toward recovery and fresh inspiration.",
+            "reversed": "Recovery takes a bit longer while you rebuild trust and energy. Optimism returns gradually as strain eases."
           }
         }
       }
@@ -587,22 +658,30 @@
       "name": "The Moon",
       "icon": "☽",
       "keywords": {
-        "upright": ["uncertainty", "illusion", "subconscious"],
-        "reversed": ["clarity emerging", "dispelling fear", "confusion lifting"]
+        "upright": [
+          "uncertainty",
+          "illusion",
+          "subconscious"
+        ],
+        "reversed": [
+          "clarity emerging",
+          "dispelling fear",
+          "confusion lifting"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Ambiguity, vivid emotions, or unclear facts make the path hard to read.",
-            "reversed": "Fog is starting to clear and imagined fears are separating from actual facts."
+            "upright": "Ambiguity, vivid emotions, or unclear facts make the path hard to read. In relationships, decisions, or creative work, shadows or unspoken feelings may distort how things look.",
+            "reversed": "Fog is starting to clear and imagined fears are separating from actual facts. Confusion is lifting, even if a few details still need sorting."
           },
           "action": {
-            "upright": "Verify details before acting on assumptions and move carefully in low visibility.",
-            "reversed": "Bring things into the open, check the facts, and let clarity settle."
+            "upright": "Verify details before acting on assumptions and move carefully in low visibility. Don't let anxiety or guesswork write the whole story.",
+            "reversed": "Bring things into the open, check the facts, and let clarity settle. Use what's now visible to take steadier ground."
           },
           "outcome": {
-            "upright": "Things remain uncertain or emotionally charged until more light is shed.",
-            "reversed": "Greater clarity and calmer footing replace confusion and guesswork."
+            "upright": "Things remain uncertain or emotionally charged until more light is shed. Decisions made in the dark may need revisiting later.",
+            "reversed": "Greater clarity and calmer footing replace confusion and guesswork. You gain a truer read on the situation as haze clears."
           }
         }
       }
@@ -615,22 +694,30 @@
       "name": "The Sun",
       "icon": "☀",
       "keywords": {
-        "upright": ["clarity", "joy", "vitality"],
-        "reversed": ["muted joy", "temporary cloud", "overexposure"]
+        "upright": [
+          "clarity",
+          "joy",
+          "vitality"
+        ],
+        "reversed": [
+          "muted joy",
+          "temporary cloud",
+          "overexposure"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Warmth, visibility, honesty, and straightforward good energy define this moment.",
-            "reversed": "Positivity feels dimmed or delayed, even if the core situation is workable."
+            "upright": "Warmth, visibility, honesty, and straightforward good energy define this moment. Across work, relationships, or daily life, things are relatively clear and well-supported.",
+            "reversed": "Positivity feels dimmed or delayed, even if the core situation is workable. You might be overly tired, overly self-critical, or waiting on a small cloud to pass."
           },
           "action": {
-            "upright": "Show up openly, enjoy what is working, and move forward with confidence.",
-            "reversed": "Keep expectations grounded and focus on simple wins rather than forced cheer."
+            "upright": "Show up openly, enjoy what is working, and move forward with confidence. Keep things simple, honest, and energized.",
+            "reversed": "Keep expectations grounded and focus on simple wins rather than forced cheer. Don't discount good things just because they look modest today."
           },
           "outcome": {
-            "upright": "A bright, clear, and rewarding result is strongly favored.",
-            "reversed": "A positive outcome arrives, though with milder warmth or slight delay."
+            "upright": "A bright, clear, and rewarding result is strongly favored. Clarity, warmth, and forward momentum point to a positive outcome.",
+            "reversed": "A positive outcome arrives, though with milder warmth or slight delay. Good things still come through once minor friction clears."
           }
         }
       }
@@ -641,24 +728,32 @@
       "arcana": "major",
       "suit": null,
       "name": "Judgement",
-      "icon": "☾",
+      "icon": "✦",
       "keywords": {
-        "upright": ["awakening", "reckoning", "calling"],
-        "reversed": ["self-criticism", "ignoring call", "second-guessing"]
+        "upright": [
+          "awakening",
+          "reckoning",
+          "calling"
+        ],
+        "reversed": [
+          "self-criticism",
+          "ignoring call",
+          "second-guessing"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A moment of wake-up clarity, evaluation, or answering an inner call is here.",
-            "reversed": "Harsh self-judgment or hesitation is keeping you from hearing what matters."
+            "upright": "A moment of wake-up clarity, evaluation, or answering an inner call is here. Past lessons in your life or choices are coming together to show what needs to change next.",
+            "reversed": "Harsh self-judgment or hesitation is keeping you from hearing what matters. You may be second-guessing yourself or putting off a clear wake-up call."
           },
           "action": {
-            "upright": "Take stock honestly, learn from past experience, and answer the call.",
-            "reversed": "Drop harsh self-criticism and stop putting off a clear-eyed decision."
+            "upright": "Take stock honestly, learn from past experience, and answer the call. Make a clear-eyed decision based on who you are right now.",
+            "reversed": "Drop harsh self-criticism and stop putting off a clear-eyed decision. Separate constructive reflection from guilt or avoidance."
           },
           "outcome": {
-            "upright": "An awakening or fresh sense of purpose reshapes your direction.",
-            "reversed": "The decision stays hanging until self-doubt or avoidance is set aside."
+            "upright": "An awakening or fresh sense of purpose reshapes your direction. Clarity and honest evaluation lead to a meaningful shift.",
+            "reversed": "The decision stays hanging until self-doubt or avoidance is set aside. Delaying your response keeps things in limbo."
           }
         }
       }
@@ -671,1590 +766,2046 @@
       "name": "The World",
       "icon": "✦",
       "keywords": {
-        "upright": ["completion", "wholeness", "integration"],
-        "reversed": ["loose ends", "incomplete cycle", "delayed closure"]
+        "upright": [
+          "completion",
+          "wholeness",
+          "integration"
+        ],
+        "reversed": [
+          "loose ends",
+          "incomplete cycle",
+          "delayed closure"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A major cycle is coming together with a strong sense of completion and wholeness.",
-            "reversed": "A cycle is nearly done, but a few loose ends are keeping closure out of reach."
+            "upright": "A major cycle is coming together with a strong sense of completion and wholeness. Pieces in your work, personal growth, or plans are clicking into place.",
+            "reversed": "A cycle is nearly done, but a few loose ends are keeping closure out of reach. You may feel almost finished yet held back by final details."
           },
           "action": {
-            "upright": "Bring things to a clean finish, integrate what you learned, and acknowledge progress.",
-            "reversed": "Tie up remaining loose ends instead of rushing straight into the next thing."
+            "upright": "Bring things to a clean finish, integrate what you learned, and acknowledge progress. Close the loop properly before starting something brand new.",
+            "reversed": "Tie up remaining loose ends instead of rushing straight into the next thing. Finish the last practical or emotional steps to complete the cycle."
           },
           "outcome": {
-            "upright": "Successful completion, fulfillment, and readiness for a new horizon.",
-            "reversed": "Closure comes after you finish the final details that were left undone."
+            "upright": "Successful completion, fulfillment, and readiness for a new horizon. You reach a satisfying sense of closure and wholeness.",
+            "reversed": "Closure comes after you finish the final details that were left undone. Once the last loose ends are handled, the next chapter opens."
           }
         }
       }
     },
     {
-      "id": "wands-01-ace",
+      "id": "wands-01-ace-wands",
       "number": 1,
       "arcana": "minor",
       "suit": "wands",
       "name": "Ace of Wands",
-      "icon": "🔥",
+      "icon": "🪄",
       "keywords": {
-        "upright": ["spark", "initiative", "drive"],
-        "reversed": ["false start", "low spark", "hesitation"]
+        "upright": [
+          "spark",
+          "initiative",
+          "ambition"
+        ],
+        "reversed": [
+          "false start",
+          "hesitation",
+          "blocked spark"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A fresh burst of creative energy, desire, or initiative is lighting up.",
-            "reversed": "The initial spark feels dim, blocked, or not quite ready to ignite."
+            "upright": "Fresh spark, creative drive, or a bold opportunity is entering the picture. Energy is high for starting something new in work, projects, or personal goals.",
+            "reversed": "An initial spark is fizzling, delayed, or held back by hesitation. Energy feels scattered or blocked before a plan really gets off the ground."
           },
           "action": {
-            "upright": "Strike while the interest is fresh and start building momentum.",
-            "reversed": "Wait for real energy to return or clear small roadblocks before launching."
+            "upright": "Light the match and take the first bold step while momentum is fresh. Act on genuine enthusiasm rather than waiting for every condition to be perfect.",
+            "reversed": "Clear whatever is blocking your drive or retest the idea before going all in. Don't force a spark that isn't catching yet."
           },
           "outcome": {
-            "upright": "An energetic start opens doors to exciting creative or active momentum.",
-            "reversed": "Progress starts slowly or needs a better spark to catch hold."
+            "upright": "An energizing opening or new venture gains real momentum. Taking initiative sets a lively, capable tone for what follows.",
+            "reversed": "The start is slower or bumpier than hoped, requiring a reset. A stalled beginning doesn't mean the idea is dead—just mis-timed."
           }
         }
       }
     },
     {
-      "id": "wands-02-two",
+      "id": "wands-02-two-wands",
       "number": 2,
       "arcana": "minor",
       "suit": "wands",
       "name": "Two of Wands",
-      "icon": "🔥",
+      "icon": "🪄",
       "keywords": {
-        "upright": ["planning", "horizon", "choice"],
-        "reversed": ["playing safe", "indecision", "narrow view"]
+        "upright": [
+          "planning",
+          "horizon",
+          "bold choice"
+        ],
+        "reversed": [
+          "fear of leaving",
+          "playing small",
+          "overplanning"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "You are surveying options and planning a move beyond your current comfort zone.",
-            "reversed": "You are staying inside familiar walls or hesitating over which path to take."
+            "upright": "You are surveying options and planning beyond your immediate comfort zone. Big-picture vision and strategic choices matter right now in career or life direction.",
+            "reversed": "You are stuck staring at the map instead of stepping out, or shrinking your vision out of fear. Planning has turned into hesitation."
           },
           "action": {
-            "upright": "Map out your next steps and commit to a broader horizon.",
-            "reversed": "Widen your perspective and pick a direction instead of waiting on certainty."
+            "upright": "Map out your next move with a wider horizon and commit to a clear choice. Balance careful planning with readiness to leave familiar ground.",
+            "reversed": "Step out of over-analysis or challenge a fear that's keeping you small. Pick one concrete move to test the path ahead."
           },
           "outcome": {
-            "upright": "Thoughtful planning sets up expansion and deliberate forward movement.",
-            "reversed": "Things stay small or stalled while options remain unchosen."
+            "upright": "Strategic planning pays off and expands your options. Looking ahead thoughtfully positions you for broader reach.",
+            "reversed": "Indecision or over-caution narrows your options over time. Waiting too long to move can let openings pass."
           }
         }
       }
     },
     {
-      "id": "wands-03-three",
+      "id": "wands-03-three-wands",
       "number": 3,
       "arcana": "minor",
       "suit": "wands",
       "name": "Three of Wands",
-      "icon": "🔥",
+      "icon": "🪄",
       "keywords": {
-        "upright": ["foresight", "expansion", "momentum"],
-        "reversed": ["delays", "limited reach", "impatience"]
+        "upright": [
+          "expansion",
+          "foresight",
+          "progress"
+        ],
+        "reversed": [
+          "delays",
+          "narrow view",
+          "waiting on returns"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Your initial plans are in motion and looking outward toward growth.",
-            "reversed": "Expansion is facing delays or isn't reaching as far as expected yet."
+            "upright": "Early efforts are moving outward and your view of the horizon is widening. Momentum is building across work, growth plans, or long-range goals.",
+            "reversed": "Expected returns or outward movement are taking longer than planned. You may be overlooking broader possibilities or watching a slow horizon."
           },
           "action": {
-            "upright": "Keep looking ahead, build partnerships, and support steady expansion.",
-            "reversed": "Adjust expectations around timing and refine your outreach or plan."
+            "upright": "Keep building momentum, stay open to wider opportunities, and follow through on plans already in motion. Prepare for the next phase of growth.",
+            "reversed": "Check for bottlenecks in communication or logistics and broaden your perspective. Adjust your timeline without abandoning the larger goal."
           },
           "outcome": {
-            "upright": "Plans gain traction and bring broader opportunities into view.",
-            "reversed": "Results take longer to arrive or arrive on a more modest scale."
+            "upright": "Plans expand into tangible progress and wider opportunity. Foresight and steady follow-through carry the effort forward.",
+            "reversed": "Progress arrives more slowly or requires extra patience before paying off. Keep adjusting rather than giving up on the horizon."
           }
         }
       }
     },
     {
-      "id": "wands-04-four",
+      "id": "wands-04-four-wands",
       "number": 4,
       "arcana": "minor",
       "suit": "wands",
       "name": "Four of Wands",
-      "icon": "🔥",
+      "icon": "🪄",
       "keywords": {
-        "upright": ["milestone", "celebration", "belonging"],
-        "reversed": ["unsettled home", "rushed celebration", "tension"]
+        "upright": [
+          "celebration",
+          "homecoming",
+          "stability"
+        ],
+        "reversed": [
+          "unsettled home",
+          "rushed milestone",
+          "tension at gathering"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "There is a solid milestone, welcoming atmosphere, or sense of shared stability.",
-            "reversed": "A celebration or home/team dynamic feels slightly unsettled or incomplete."
+            "upright": "A milestone, sense of belonging, or stabilizing foundation is present. Warmth, celebration, or a secure base supports your relationships and daily life.",
+            "reversed": "A home dynamic, team mood, or milestone feels shaky, incomplete, or tense beneath the surface. Celebration may feel premature or strained."
           },
           "action": {
-            "upright": "Mark the milestone, appreciate your support system, and enjoy the win.",
-            "reversed": "Tend to underlying friction or finish groundwork before celebrating."
+            "upright": "Celebrate wins, strengthen supportive ties, and enjoy a moment of hard-earned stability. Invest in the people and spaces that feel like home.",
+            "reversed": "Tend to underlying tension in your home or group before celebrating. Build genuine stability rather than papering over cracks."
           },
           "outcome": {
-            "upright": "A joyful gathering, stable footing, or well-earned milestone is reached.",
-            "reversed": "Harmony feels partial until unsettled details are smoothed over."
+            "upright": "A welcoming, supportive, or celebratory result takes shape. Shared warmth and solid footing anchor the outcome.",
+            "reversed": "Closure or celebration feels muted or delayed while unresolved friction remains. Grounding the base comes first."
           }
         }
       }
     },
     {
-      "id": "wands-05-five",
+      "id": "wands-05-five-wands",
       "number": 5,
       "arcana": "minor",
       "suit": "wands",
       "name": "Five of Wands",
-      "icon": "🔥",
+      "icon": "🪄",
       "keywords": {
-        "upright": ["friction", "competition", "clashing views"],
-        "reversed": ["avoiding conflict", "resolution", "exhaustion"]
+        "upright": [
+          "friction",
+          "competition",
+          "clashing views"
+        ],
+        "reversed": [
+          "avoiding conflict",
+          "resolution",
+          "exhaustion from sparring"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Competing voices, rivalry, or messy cross-purposes are stirring up friction.",
-            "reversed": "Tension is either cooling down or being swept under the rug."
+            "upright": "Competing ideas, lively debate, or friction are stirring things up. In a team, family, or creative process, different voices are pushing for attention.",
+            "reversed": "People are either burning out from constant bickering or avoiding necessary friction. A clash is either winding down or simmering unspoken."
           },
           "action": {
-            "upright": "Clarify your stance without escalating into personal attacks or chaos.",
-            "reversed": "Step out of pointless sparring or address quiet tension directly."
+            "upright": "Engage constructively, state your point clearly without escalating ego, and look for the practical idea beneath the noise. Keep friction productive.",
+            "reversed": "Step out of pointless power struggles or speak up honestly instead of swallowing resentment. Choose battles that actually matter."
           },
           "outcome": {
-            "upright": "Expect lively debate or competition that sharpens ideas if kept constructive.",
-            "reversed": "Friction quiets down, though unspoken issues may still linger."
+            "upright": "Competition or debate sharpens the result if channeled constructively. Friction clears once roles and priorities are sorted.",
+            "reversed": "Ongoing sparring or unresolved tension drains energy without moving things forward. Constant friction wears everyone down."
           }
         }
       }
     },
     {
-      "id": "wands-06-six",
+      "id": "wands-06-six-wands",
       "number": 6,
       "arcana": "minor",
       "suit": "wands",
       "name": "Six of Wands",
-      "icon": "🔥",
+      "icon": "🪄",
       "keywords": {
-        "upright": ["recognition", "progress", "confidence"],
-        "reversed": ["unmet praise", "ego dip", "delayed win"]
+        "upright": [
+          "recognition",
+          "traction",
+          "confidence"
+        ],
+        "reversed": [
+          "ego dip",
+          "unseen effort",
+          "hollow win"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Hard work is gaining visible traction, approval, or forward recognition.",
-            "reversed": "Recognition feels missing, delayed, or tied too closely to external approval."
+            "upright": "Visible progress, hard-earned traction, or public recognition is part of the picture. Effort in work or personal goals is starting to show clear results.",
+            "reversed": "Recognition feels delayed, self-doubt is creeping in, or validation matters too much right now. You may be measuring worth by applause alone."
           },
           "action": {
-            "upright": "Accept credit gracefully and build on the momentum you have earned.",
-            "reversed": "Anchor your confidence in your own standards rather than chasing applause."
+            "upright": "Own your progress with grounded confidence and share credit where it's due. Let steady results speak without needing constant approval.",
+            "reversed": "Anchor your confidence from within instead of chasing external praise. Keep doing solid work even if nobody is clapping yet."
           },
           "outcome": {
-            "upright": "A public win, validation, or clear step forward is likely.",
-            "reversed": "The win feels quieter or takes longer to be acknowledged."
+            "upright": "A well-earned win, recognition, or clear step forward comes through. Steady effort is rewarded with real momentum.",
+            "reversed": "Recognition is delayed or feels less fulfilling than expected. Stay grounded in what actually matters to you."
           }
         }
       }
     },
     {
-      "id": "wands-07-seven",
+      "id": "wands-07-seven-wands",
       "number": 7,
       "arcana": "minor",
       "suit": "wands",
       "name": "Seven of Wands",
-      "icon": "🔥",
+      "icon": "🪄",
       "keywords": {
-        "upright": ["standing ground", "defense", "resolve"],
-        "reversed": ["overwhelmed", "giving in", "defensiveness"]
+        "upright": [
+          "standing ground",
+          "defense",
+          "resolve"
+        ],
+        "reversed": [
+          "overwhelmed",
+          "defensiveness",
+          "giving up ground"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "You are defending your position or standards against pushback from others.",
-            "reversed": "Constant pushback is wearing you down or making you overly defensive."
+            "upright": "You are holding your position under pressure and defending what matters. In work, boundaries, or beliefs, firmness is required to protect your ground.",
+            "reversed": "You feel outnumbered, stretched thin, or overly defensive even when you don't need to fight. Defending everything at once is exhausting."
           },
           "action": {
-            "upright": "Hold your ground calmly with clear boundaries and steady conviction.",
-            "reversed": "Pick your battles carefully—conserve energy or concede where it makes sense."
+            "upright": "Hold firm on your core boundaries and stay composed when challenged. Defend what genuinely counts and let minor noise pass.",
+            "reversed": "Pick your battles wisely and drop unnecessary defensiveness. Ask whether you truly need to fight or can step back cleanly."
           },
           "outcome": {
-            "upright": "You keep your position intact through firmness and resolve.",
-            "reversed": "Exhaustion or compromise sets in if you fight every front at once."
+            "upright": "You hold your ground and come through pressure with your principles intact. Firmness and clarity protect your position.",
+            "reversed": "Constant defense wears you down or leaves you feeling pushed back. Overextending in every argument drains your footing."
           }
         }
       }
     },
     {
-      "id": "wands-08-eight",
+      "id": "wands-08-eight-wands",
       "number": 8,
       "arcana": "minor",
       "suit": "wands",
       "name": "Eight of Wands",
-      "icon": "🔥",
+      "icon": "🪄",
       "keywords": {
-        "upright": ["speed", "movement", "messages"],
-        "reversed": ["delays", "scattered pace", "bottleneck"]
+        "upright": [
+          "swiftness",
+          "movement",
+          "messages"
+        ],
+        "reversed": [
+          "rush",
+          "scattered speed",
+          "delays"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Events, news, or movement are accelerating quickly with little friction.",
-            "reversed": "Things are moving slower than expected, getting crossed, or hitting a bottleneck."
+            "upright": "Things are moving quickly—messages, decisions, travel, or shifting events are arriving fast. Momentum is picking up across the situation.",
+            "reversed": "Things feel rushed, chaotic, or suddenly slowed down after fast movement. Speed without direction is creating missteps or missed details."
           },
           "action": {
-            "upright": "Respond promptly, streamline communications, and move with the pace.",
-            "reversed": "Slow down, double-check details, and clear bottlenecks before pushing."
+            "upright": "Move decisively while momentum is flowing, respond promptly, and keep communication clear. Ride the wave without getting sloppy.",
+            "reversed": "Slow down before reacting and double-check details moving too fast. If things stalled, use the pause to get organized."
           },
           "outcome": {
-            "upright": "Swift developments or clear momentum resolve things quickly.",
-            "reversed": "Delays or mixed timing keep things moving in fits and starts."
+            "upright": "Rapid movement brings quick developments, news, or forward progress. Things resolve swiftly once the current flows.",
+            "reversed": "A fast pace leads to mixed wires, oversights, or sudden hold-ups. Slowing down prevents avoidable mistakes."
           }
         }
       }
     },
     {
-      "id": "wands-09-nine",
+      "id": "wands-09-nine-wands",
       "number": 9,
       "arcana": "minor",
       "suit": "wands",
       "name": "Nine of Wands",
-      "icon": "🔥",
+      "icon": "🪄",
       "keywords": {
-        "upright": ["resilience", "vigilance", "last stretch"],
-        "reversed": ["exhaustion", "guardedness", "giving up"]
+        "upright": [
+          "resilience",
+          "grit",
+          "final stretch"
+        ],
+        "reversed": [
+          "paranoia",
+          "exhaustion",
+          "guardedness"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "You have been through a lot and are guarding what you have built near the finish line.",
-            "reversed": "Fatigue or hyper-vigilance is making it hard to keep your guard up."
+            "upright": "You've been through a lot and are in the home stretch with hard-won grit. Experience has made you cautious, yet you still have stamina left.",
+            "reversed": "Fatigue, hyper-vigilance, or old wounds are making you overly guarded. Exhaustion is coloring how you read the situation."
           },
           "action": {
-            "upright": "Stay steady through the final stretch without burning your last reserves.",
-            "reversed": "Rest, drop unnecessary walls, and ask for help if you are worn out."
+            "upright": "Pace yourself for the final stretch, protect your energy, and rely on the resilience you've built. You don't have to overwork to finish.",
+            "reversed": "Lower unnecessary walls with safe people and give yourself real rest. Don't treat every new moment like an old battle."
           },
           "outcome": {
-            "upright": "You make it through the final stretch with grit and hard-won resilience.",
-            "reversed": "Burnout or over-defensiveness makes the finish line feel heavier."
+            "upright": "You make it through the final stretch with grit and hard-earned wisdom. Perseverance carries you across the line.",
+            "reversed": "Burnout or excessive guardedness makes the finish line feel heavier. Rest and perspective are needed to recover."
           }
         }
       }
     },
     {
-      "id": "wands-10-ten",
+      "id": "wands-10-ten-wands",
       "number": 10,
       "arcana": "minor",
       "suit": "wands",
       "name": "Ten of Wands",
-      "icon": "🔥",
+      "icon": "🪄",
       "keywords": {
-        "upright": ["burden", "overcommitment", "heavy load"],
-        "reversed": ["delegating", "releasing load", "burnout"]
+        "upright": [
+          "burden",
+          "overcommitment",
+          "heavy load"
+        ],
+        "reversed": [
+          "delegating",
+          "releasing weight",
+          "carrying too much"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "You are carrying a heavy load of responsibilities or commitments all at once.",
-            "reversed": "You are starting to set down excess weight—or paying the price of carrying too much."
+            "upright": "You are carrying a heavy load of responsibilities, tasks, or obligations. The situation shows real effort, possibly stretched past a comfortable limit.",
+            "reversed": "You are starting to set down excess weight, delegate, or realize what isn't yours to carry. A heavy burden is beginning to shift."
           },
           "action": {
-            "upright": "Trim non-essential tasks and stop treating every obligation as yours alone.",
-            "reversed": "Delegate, drop what isn't essential, and lighten your daily load."
+            "upright": "Audit what is actually on your plate and set down or delegate what you don't need to carry alone. Don't wear overwork as a badge of honor.",
+            "reversed": "Keep offloading non-essential tasks and stop taking on others' responsibilities. Lightening the load restores clarity and energy."
           },
           "outcome": {
-            "upright": "You finish the task, but at a steep cost to energy and ease.",
-            "reversed": "Greater breathing room and relief return as burdens are shared or dropped."
+            "upright": "Heavy obligations reach a culmination or require a deliberate reset. What you carry now shapes your energy next.",
+            "reversed": "Carrying too much for too long leads to strain or a necessary drop-off. Releasing excess weight opens the way forward."
           }
         }
       }
     },
     {
-      "id": "wands-11-page",
+      "id": "wands-11-page-wands",
       "number": 11,
       "arcana": "minor",
       "suit": "wands",
       "name": "Page of Wands",
-      "icon": "🔥",
+      "icon": "🪄",
       "keywords": {
-        "upright": ["curiosity", "enthusiasm", "exploration"],
-        "reversed": ["restlessness", "haste", "scattered interest"]
+        "upright": [
+          "curiosity",
+          "bold spark",
+          "exploration"
+        ],
+        "reversed": [
+          "restlessness",
+          "hasty talk",
+          "aimlessness"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Fresh curiosity, news, or an adventurous idea is sparking interest.",
-            "reversed": "Enthusiasm is restless, unfocused, or jumping around without follow-through."
+            "upright": "Fresh curiosity, creative ideas, or news about a new venture is energizing the situation. In work, learning, or personal interests, an experimental spirit is opening doors.",
+            "reversed": "Restlessness, scattered enthusiasm, or impulsive words are getting ahead of substance. Interest flares up quickly in the situation without staying rooted."
           },
           "action": {
-            "upright": "Explore ideas with curiosity and experiment without taking yourself too seriously.",
-            "reversed": "Pick one promising idea to test instead of chasing every novelty."
+            "upright": "Explore an idea with genuine curiosity, ask questions, and test small experiments. Let enthusiasm spark movement without locking in rigid expectations.",
+            "reversed": "Channel restless energy into one focused experiment and think before speaking. Avoid chasing novelty just to escape boredom or hesitation."
           },
           "outcome": {
-            "upright": "A spark of discovery or fresh enthusiasm opens new possibilities.",
-            "reversed": "A promising idea fizzles or stays scattered without steady follow-through."
+            "upright": "Discovery, fresh inspiration, or exciting news sparks a new interest. Curiosity leads to a lively opening across your plans.",
+            "reversed": "Enthusiasm fades quickly or fizzles without follow-through. A spark needs steady care to become something lasting."
           }
         }
       }
     },
     {
-      "id": "wands-12-knight",
+      "id": "wands-12-knight-wands",
       "number": 12,
       "arcana": "minor",
       "suit": "wands",
       "name": "Knight of Wands",
-      "icon": "🔥",
+      "icon": "🪄",
       "keywords": {
-        "upright": ["boldness", "passion", "fast action"],
-        "reversed": ["impulsiveness", "reckless rush", "flaking"]
+        "upright": [
+          "bold drive",
+          "adventure",
+          "momentum"
+        ],
+        "reversed": [
+          "impulsiveness",
+          "recklessness",
+          "abrupt shift"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "High energy, bold movement, or passionate drive is charging ahead.",
-            "reversed": "Impulsive moves, hot tempers, or sudden shifts in interest are causing whiplash."
+            "upright": "High-energy action, passion, and fast movement are driving the moment. In goals, changes, or challenges, things feel bold, adventurous, and quick to shift.",
+            "reversed": "Impulsiveness, impatience, or charging ahead without thinking is creating friction. Fast moves in this situation risk leaving loose ends behind."
           },
           "action": {
-            "upright": "Act boldly on what excites you while keeping an eye on the next turn.",
-            "reversed": "Slow down before acting and commit to finishing what you start."
+            "upright": "Act with boldness and conviction, while keeping one eye on consequences. Channel fiery drive into a clear, worthwhile target.",
+            "reversed": "Pump the brakes before making a snap leap or sharp remark. Finish what you started before chasing the next thrill."
           },
           "outcome": {
-            "upright": "Fast, energetic movement pushes things forward quickly.",
-            "reversed": "A rushed push creates turbulence or loses steam midway."
+            "upright": "Bold action brings rapid movement, breakthroughs, or a dramatic shift. High energy shapes a fast-moving result.",
+            "reversed": "Impulsive moves cause abrupt turns, friction, or unfinished business. Reckless speed can undo good progress."
           }
         }
       }
     },
     {
-      "id": "wands-13-queen",
+      "id": "wands-13-queen-wands",
       "number": 13,
       "arcana": "minor",
       "suit": "wands",
       "name": "Queen of Wands",
-      "icon": "🔥",
+      "icon": "🪄",
       "keywords": {
-        "upright": ["warmth", "charisma", "self-belief"],
-        "reversed": ["insecurity", "jealousy", "overwhelm"]
+        "upright": [
+          "warmth",
+          "charisma",
+          "self-assurance"
+        ],
+        "reversed": [
+          "insecurity",
+          "comparison",
+          "over-performing"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Confidence, warmth, and creative magnetism are energizing this space.",
-            "reversed": "Insecurity, comparison, or emotional strain is dimming natural confidence."
+            "upright": "Confident warmth, self-belief, and magnetic presence define this space. In leadership, relationships, or creative work, authentic vitality sets the tone.",
+            "reversed": "Confidence feels shaky, comparison or jealousy is stirring, or warmth is being forced. Self-doubt may be hiding behind a bold front."
           },
           "action": {
-            "upright": "Lead with warmth, trust your instincts, and own your creative voice.",
-            "reversed": "Reconnect with what genuinely inspires you and stop comparing your pace."
+            "upright": "Lead with warmth, honesty, and quiet self-assurance. Back your vision with natural charisma rather than trying to impress everyone.",
+            "reversed": "Reconnect with genuine self-worth and step out of comparison or drama. Let your real voice speak without over-performing."
           },
           "outcome": {
-            "upright": "Confident presence attracts support and brings creative vitality.",
-            "reversed": "Momentum dips until self-belief and emotional steadiness return."
+            "upright": "Confident, spirited energy brings warmth, visibility, and strong traction. Owning your voice leads to a vibrant outcome.",
+            "reversed": "Insecurity or drama clouds the result until self-assurance returns. Grounded authenticity changes the tone."
           }
         }
       }
     },
     {
-      "id": "wands-14-king",
+      "id": "wands-14-king-wands",
       "number": 14,
       "arcana": "minor",
       "suit": "wands",
       "name": "King of Wands",
-      "icon": "🔥",
+      "icon": "🪄",
       "keywords": {
-        "upright": ["vision", "leadership", "decisive action"],
-        "reversed": ["domineering", "impatience", "overreach"]
+        "upright": [
+          "vision",
+          "leadership",
+          "enterprise"
+        ],
+        "reversed": [
+          "domineering",
+          "impatience",
+          "visionary drift"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Big-picture vision, bold leadership, and decisive drive are steering things.",
-            "reversed": "Top-down impatience or forceful control is creating friction or overreach."
+            "upright": "Big-picture vision, decisive leadership, and entrepreneurial drive are at work. In career, projects, or group decisions, setting a clear direction is key.",
+            "reversed": "Authority feels heavy-handed, impatient, or all talk without follow-through. Vision is high in the situation, but listening or execution is slipping."
           },
           "action": {
-            "upright": "Set a clear vision, take decisive ownership, and rally momentum.",
-            "reversed": "Listen to input and temper bold ambition with patience and realism."
+            "upright": "Step into clear, visionary leadership and align action with a strong long-term goal. Inspire others while staying accountable.",
+            "reversed": "Listen before commanding and turn big ideas into practical steps. Temper strong willpower with patience and fairness."
           },
           "outcome": {
-            "upright": "Strong leadership and clear direction bring ambitious goals within reach.",
-            "reversed": "A forceful push meets resistance or runs ahead of practical support."
+            "upright": "Strong leadership and clear vision steer the situation toward a decisive result. Big-picture drive pays off over time.",
+            "reversed": "Overbearing control or impatience creates resistance and delays. Vision works best when paired with steady judgment."
           }
         }
       }
     },
     {
-      "id": "cups-01-ace",
+      "id": "cups-01-ace-cups",
       "number": 1,
       "arcana": "minor",
       "suit": "cups",
       "name": "Ace of Cups",
-      "icon": "💧",
+      "icon": "⛾",
       "keywords": {
-        "upright": ["open heart", "emotional renewal", "affection"],
-        "reversed": ["guarded heart", "emotional drain", "held feelings"]
+        "upright": [
+          "open heart",
+          "emotional renewal",
+          "connection"
+        ],
+        "reversed": [
+          "guardedness",
+          "emotional block",
+          "emptiness"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "An opening for warmth, emotional renewal, compassion, or creative connection is present.",
-            "reversed": "Feelings feel guarded, drained, or held back from flowing freely."
+            "upright": "An opening for genuine feeling, emotional renewal, compassion, or a heartfelt connection is present. Something meaningful is ready to be felt or offered.",
+            "reversed": "Your heart or emotional openness feels guarded, drained, or blocked. Past hurt or caution may be keeping feelings behind a wall."
           },
           "action": {
-            "upright": "Open yourself to genuine connection and let yourself feel what is present.",
-            "reversed": "Tend to emotional fatigue and give yourself permission to heal or soften."
+            "upright": "Open yourself to genuine connection, self-compassion, or a creative/emotional offering. Let real feeling surface without rushing it.",
+            "reversed": "Gently examine what is keeping your heart guarded and allow safe, honest feeling. Don't force openness before you feel ready."
           },
           "outcome": {
-            "upright": "Heartfelt connection, emotional warmth, or creative flow grows.",
-            "reversed": "Emotional closeness stays muted until guardedness or exhaustion eases."
+            "upright": "A warm emotional opening, deepened bond, or sense of renewal emerges. Heartfelt sincerity shapes a tender, meaningful outcome.",
+            "reversed": "Emotional fulfillment feels muted or delayed while defenses stay up. Letting feeling flow gradually helps things soften."
           }
         }
       }
     },
     {
-      "id": "cups-02-two",
+      "id": "cups-02-two-cups",
       "number": 2,
       "arcana": "minor",
       "suit": "cups",
       "name": "Two of Cups",
-      "icon": "💧",
+      "icon": "⛾",
       "keywords": {
-        "upright": ["partnership", "mutual respect", "harmony"],
-        "reversed": ["disconnect", "imbalance", "misunderstanding"]
+        "upright": [
+          "partnership",
+          "reciprocity",
+          "mutual respect"
+        ],
+        "reversed": [
+          "imbalance",
+          "misunderstanding",
+          "distance"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A close bond, mutual agreement, or two-way rapport is central here.",
-            "reversed": "There is distance, unequal effort, or a disconnect between two people."
+            "upright": "Mutual understanding, partnership, or a real two-way exchange is central here. Harmony comes from shared respect and meeting halfway in relationships or alliances.",
+            "reversed": "Reciprocity feels uneven, a bond feels strained, or two people are missing each other emotionally. Partnership needs honest tuning."
           },
           "action": {
-            "upright": "Meet halfway, communicate openly, and nurture mutual respect.",
-            "reversed": "Talk through misunderstandings honestly or reset expectations around give-and-take."
+            "upright": "Meet halfway, listen closely, and build mutual respect through clear, two-way communication. Honor both your needs and the other person's.",
+            "reversed": "Address one-sided effort or unspoken distance directly and kindly. Clarify expectations before resentment builds."
           },
           "outcome": {
-            "upright": "Stronger connection, trust, or harmonious partnership develops.",
-            "reversed": "Distance or friction remains unless both sides meet with honesty."
+            "upright": "A strong bond, cooperative agreement, or genuine meeting of minds takes shape. Mutual effort creates real harmony.",
+            "reversed": "Uneven give-and-take or miscommunication leaves connection strained. Balance requires both sides to show up honestly."
           }
         }
       }
     },
     {
-      "id": "cups-03-three",
+      "id": "cups-03-three-cups",
       "number": 3,
       "arcana": "minor",
       "suit": "cups",
       "name": "Three of Cups",
-      "icon": "💧",
+      "icon": "⛾",
       "keywords": {
-        "upright": ["friendship", "community", "celebration"],
-        "reversed": ["overindulgence", "cliquishness", "feeling left out"]
+        "upright": [
+          "community",
+          "celebration",
+          "friendship"
+        ],
+        "reversed": [
+          "cliquishness",
+          "overindulgence",
+          "feeling left out"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Friendship, supportive community, or shared joy is lifting this situation.",
-            "reversed": "Social dynamics feel stretched thin, cliquish, or overextended."
+            "upright": "Friendship, shared joy, celebration, or supportive community is part of the moment. Connection with others lifts spirits and brings collective warmth.",
+            "reversed": "Social dynamics feel exclusive, overdone, or isolating. Celebrations or group energy may feel superficial or out of sync."
           },
           "action": {
-            "upright": "Lean on supportive friends and celebrate wins together.",
-            "reversed": "Step back from drama or social overcommitment and check in with real friends."
+            "upright": "Lean into supportive friendships, shared joy, and healthy community. Let good company lift your spirits and offer perspective.",
+            "reversed": "Check whether social habits are over-extending you or leaving someone out. Seek genuine connection over noise or excess."
           },
           "outcome": {
-            "upright": "Warm camaraderie and shared good spirits carry things forward.",
-            "reversed": "Social noise or spread-thin energy leaves things feeling less fulfilling."
+            "upright": "Joyful connection, celebration, or supportive community brings a warm result. Shared goodwill carries the moment forward.",
+            "reversed": "Social distraction, overindulgence, or feeling on the outside dampens the mood. Real connection takes depth, not just crowd energy."
           }
         }
       }
     },
     {
-      "id": "cups-04-four",
+      "id": "cups-04-four-cups",
       "number": 4,
       "arcana": "minor",
       "suit": "cups",
       "name": "Four of Cups",
-      "icon": "💧",
+      "icon": "⛾",
       "keywords": {
-        "upright": ["apathy", "contemplation", "overlooking"],
-        "reversed": ["fresh interest", "awakening", "shifting mood"]
+        "upright": [
+          "contemplation",
+          "apathy",
+          "re-evaluation"
+        ],
+        "reversed": [
+          "fresh awareness",
+          "restlessness",
+          "missing an offer"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Disinterest, inward withdrawal, or missing an offer right in front of you is present.",
-            "reversed": "A spell of apathy is lifting and new interest is starting to return."
+            "upright": "You may be turning inward, feeling uninspired, or overlooking an option right in front of you. Discontent or boredom is prompting a closer look at what you want.",
+            "reversed": "Apathy is lifting and a fresh perspective or opportunity is coming back into view. You're noticing what you had tuned out."
           },
           "action": {
-            "upright": "Check whether you are turning away from a real opening out of mood or habit.",
-            "reversed": "Stay open to a fresh angle and re-engage with what feels meaningful."
+            "upright": "Pause and ask what is genuinely feeding you versus what feels stale. Look around before dismissing a new possibility out of habit.",
+            "reversed": "Shake off numbness or routine dissatisfaction and look again at what's available. Stay open to a fresh angle you previously missed."
           },
           "outcome": {
-            "upright": "Stagnation or detachment continues unless you look up and re-engage.",
-            "reversed": "Renewed interest and receptivity help move past a flat patch."
+            "upright": "Clarity on what truly fulfills you shifts your direction—or an overlooked opening clicks. Inner readiness changes what you see.",
+            "reversed": "Lingering indifference keeps things flat unless you re-engage. Staying checked out leaves real options untouched."
           }
         }
       }
     },
     {
-      "id": "cups-05-five",
+      "id": "cups-05-five-cups",
       "number": 5,
       "arcana": "minor",
       "suit": "cups",
       "name": "Five of Cups",
-      "icon": "💧",
+      "icon": "⛾",
       "keywords": {
-        "upright": ["grief", "disappointment", "regret"],
-        "reversed": ["acceptance", "moving on", "silver lining"]
+        "upright": [
+          "grief",
+          "disappointment",
+          "regret"
+        ],
+        "reversed": [
+          "acceptance",
+          "moving on",
+          "fixing focus"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Disappointment or loss is drawing focus onto what went wrong.",
-            "reversed": "You are starting to accept a letdown and notice what still remains."
+            "upright": "Disappointment, regret, or grief over what didn't go as hoped is coloring the moment. Focus is drawn toward what was lost rather than what remains.",
+            "reversed": "You are beginning to accept a loss, turn away from regret, and notice what is still standing. Healing starts as grief softens."
           },
           "action": {
-            "upright": "Grieve what was lost honestly, then turn toward what can still be saved.",
-            "reversed": "Stop replaying what cannot be undone and focus on remaining options."
+            "upright": "Allow yourself to grieve or feel disappointment honestly without getting stuck in blame. Then look at what still remains intact.",
+            "reversed": "Shift your gaze from what can't be undone to what you can still build or heal. Self-forgiveness helps move past regret."
           },
           "outcome": {
-            "upright": "Lingering regret weighs on things until attention shifts to what is left.",
-            "reversed": "Gradual healing and a steadier outlook take shape."
+            "upright": "Healing takes place as grief or disappointment is processed rather than denied. What remains becomes the foundation for moving forward.",
+            "reversed": "Lingering regret keeps the mood heavy if you stay fixed on what's lost. Accepting reality opens space for recovery."
           }
         }
       }
     },
     {
-      "id": "cups-06-six",
+      "id": "cups-06-six-cups",
       "number": 6,
       "arcana": "minor",
       "suit": "cups",
       "name": "Six of Cups",
-      "icon": "💧",
+      "icon": "⛾",
       "keywords": {
-        "upright": ["nostalgia", "kindness", "familiarity"],
-        "reversed": ["living in past", "idealizing", "outgrowing"]
+        "upright": [
+          "nostalgia",
+          "innocence",
+          "familiarity"
+        ],
+        "reversed": [
+          "living in the past",
+          "idealizing",
+          "outgrowing the past"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Fond memories, nostalgia, or simple kindness from the past is shaping this.",
-            "reversed": "Looking backward is either romanticizing the past or holding you back from now."
+            "upright": "Memories, nostalgia, simplicity, or a familiar bond is shaping the present. Past experiences or simple comforts are influencing how you feel now.",
+            "reversed": "Looking back is idealizing the past or holding onto something you've outgrown. Nostalgia feels sweet on the surface but limiting now."
           },
           "action": {
-            "upright": "Draw comfort from warm memories and bring simple generosity into today.",
-            "reversed": "Keep the good memories without expecting the past to repeat as-is."
+            "upright": "Honor warm memories and simple joys while keeping your feet planted in the present. Let past lessons comfort without trapping you.",
+            "reversed": "Separate rosy memory from current reality and check if you're clinging to the past. Use what worked before without repeating old limits."
           },
           "outcome": {
-            "upright": "Comfort, goodwill, or a meaningful reconnection brings warmth.",
-            "reversed": "Nostalgia lingers, but moving forward requires meeting present reality."
+            "upright": "A comforting, familiar, or heartfelt resolution brings sweet closure or continuity. Genuine warmth shapes the result.",
+            "reversed": "Staying stuck in yesterday holds back fresh growth today. Nostalgia is a companion, not a place to live permanently."
           }
         }
       }
     },
     {
-      "id": "cups-07-seven",
+      "id": "cups-07-seven-cups",
       "number": 7,
       "arcana": "minor",
       "suit": "cups",
       "name": "Seven of Cups",
-      "icon": "💧",
+      "icon": "⛾",
       "keywords": {
-        "upright": ["options", "fantasy", "wishful thinking"],
-        "reversed": ["grounding", "clear choice", "reality check"]
+        "upright": [
+          "options",
+          "imagination",
+          "illusion"
+        ],
+        "reversed": [
+          "clarity",
+          "deciding",
+          "overwhelm"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Many possibilities, fantasies, or alluring options are competing for attention.",
-            "reversed": "Illusions are fading and a clearer, more realistic choice is coming into focus."
+            "upright": "Many choices, fantasies, or possibilities are swirling at once. Imagination is high, though not every option is realistic or grounded.",
+            "reversed": "Illusions are fading and real choices are narrowing down to what is practical. Mental fog is giving way to clearer priorities."
           },
           "action": {
-            "upright": "Separate real possibilities from wishful thinking before committing.",
-            "reversed": "Pick one grounded option and let go of distracting daydreams."
+            "upright": "Sort fantasy from reality and narrow down your options to a few grounded choices. Don't get lost in every 'what if' at once.",
+            "reversed": "Cut through wishful thinking or overwhelm by picking one clear, practical path. Clarity comes from choosing rather than browsing."
           },
           "outcome": {
-            "upright": "Too many unvetted options keep things fuzzy until you narrow down.",
-            "reversed": "Practical clarity helps you make a sensible, grounded choice."
+            "upright": "Choices become clearer once daydreams are tested against reality. Picking a grounded path leads to a real result.",
+            "reversed": "Too many options or unrealistic expectations keep things blurry and unsettled. Sorting real choices from illusion is essential."
           }
         }
       }
     },
     {
-      "id": "cups-08-eight",
+      "id": "cups-08-eight-cups",
       "number": 8,
       "arcana": "minor",
       "suit": "cups",
       "name": "Eight of Cups",
-      "icon": "💧",
+      "icon": "⛾",
       "keywords": {
-        "upright": ["walking away", "seeking meaning", "letting go"],
-        "reversed": ["staying put", "fear of leaving", "drifting"]
+        "upright": [
+          "walking away",
+          "deeper meaning",
+          "transition"
+        ],
+        "reversed": [
+          "drifting",
+          "fear of leaving",
+          "second thoughts"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Something no longer feels fulfilling enough, prompting a move toward deeper meaning.",
-            "reversed": "You feel torn about leaving something familiar even though the spark is fading."
+            "upright": "You feel called to step away from something that no longer fulfills you emotionally or meaningfully. Leaving behind what's hollow makes room for something truer.",
+            "reversed": "You're hesitating to walk away or second-guessing a departure. Stepping back feels harder when fear of the unknown kicks in."
           },
           "action": {
-            "upright": "Step away from what no longer feeds you and seek something more genuine.",
-            "reversed": "Ask honestly whether you are staying out of comfort or genuine fulfillment."
+            "upright": "Listen to the quiet pull toward deeper meaning and take a deliberate step forward. Walking away can be a healthy act of self-respect.",
+            "reversed": "Check whether you are leaving out of clarity or running out of discomfort—and don't stall if it's time to move on. Own your choice."
           },
           "outcome": {
-            "upright": "Moving on opens space for a truer, more meaningful direction.",
-            "reversed": "You remain in place for now, with mixed feelings about the choice."
+            "upright": "Stepping away from what no longer fits opens space for a truer path. Leaving behind hollow ground leads to renewal.",
+            "reversed": "Hesitation or second-guessing keeps you tied to an unfulfilling dynamic. Delayed departure prolongs restlessness."
           }
         }
       }
     },
     {
-      "id": "cups-09-nine",
+      "id": "cups-09-nine-cups",
       "number": 9,
       "arcana": "minor",
       "suit": "cups",
       "name": "Nine of Cups",
-      "icon": "💧",
+      "icon": "⛾",
       "keywords": {
-        "upright": ["contentment", "satisfaction", "gratitude"],
-        "reversed": ["complacency", "unmet wish", "indulgence"]
+        "upright": [
+          "contentment",
+          "satisfaction",
+          "wish fulfilled"
+        ],
+        "reversed": [
+          "complacency",
+          "gratitude",
+          "short of satisfaction"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Emotional satisfaction, comfort, or a personal wish coming close is present.",
-            "reversed": "Satisfaction feels incomplete, overly comfortable, or short of a wish."
+            "upright": "A sense of satisfaction, personal fulfillment, or a wished-for comfort is present. Things feel good, enjoyable, and personally rewarding.",
+            "reversed": "Satisfaction feels incomplete, self-indulgence is creeping in, or gratitude is slipping. Something looks good on paper yet feels slightly off."
           },
           "action": {
-            "upright": "Enjoy what has gone right and practice genuine gratitude.",
-            "reversed": "Check if you are coasting or chasing surface comfort instead of real fulfillment."
+            "upright": "Savor what is genuinely going well and appreciate the comfort you've built. Keep gratitude grounded and generous.",
+            "reversed": "Check whether comfort has turned into complacency or if a deeper need is still unmet. Stay honest about what real fulfillment looks like."
           },
           "outcome": {
-            "upright": "A rewarding, satisfying outcome or personal wish fulfillment is favored.",
-            "reversed": "Things feel decent on the surface but leave a quiet gap to address."
+            "upright": "A rewarding, satisfying result or wished-for milestone arrives. Contentment and gratitude anchor a positive outcome.",
+            "reversed": "Satisfaction feels partial or delayed if expectations aren't aligned. Real contentment settles in once gaps are faced honestly."
           }
         }
       }
     },
     {
-      "id": "cups-10-ten",
+      "id": "cups-10-ten-cups",
       "number": 10,
       "arcana": "minor",
       "suit": "cups",
       "name": "Ten of Cups",
-      "icon": "💧",
+      "icon": "⛾",
       "keywords": {
-        "upright": ["emotional harmony", "belonging", "lasting joy"],
-        "reversed": ["strained harmony", "idealized peace", "family friction"]
+        "upright": [
+          "emotional harmony",
+          "belonging",
+          "lasting joy"
+        ],
+        "reversed": [
+          "family strain",
+          "idealized harmony",
+          "disconnection"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Deep emotional alignment, family/home warmth, or lasting peace is at hand.",
-            "reversed": "Surface peace or high expectations are masking emotional strain or tension."
+            "upright": "Deep emotional alignment, belonging, or long-term harmony is at the center. In family, close relationships, or home life, a sense of togetherness matters most.",
+            "reversed": "Harmony feels strained, idealized, or out of reach right now. Underlying tensions in a close circle or home need honest care."
           },
           "action": {
-            "upright": "Nurture shared harmony and invest in the relationships that feel like home.",
-            "reversed": "Tend to quiet friction directly instead of forcing a picture-perfect mood."
+            "upright": "Nurture trust, kindness, and real emotional presence with the people closest to you. Focus on lasting harmony over surface appearances.",
+            "reversed": "Address quiet strain in a close relationship or family dynamic instead of pretending everything is fine. Real closeness takes honesty."
           },
           "outcome": {
-            "upright": "Lasting emotional fulfillment and a warm sense of belonging take shape.",
-            "reversed": "Harmony takes real repair work rather than wishful appearances."
+            "upright": "Lasting emotional warmth, belonging, or a deeply harmonious resolution takes root. Shared care brings steady fulfillment.",
+            "reversed": "Emotional harmony feels distant or tested while unspoken issues remain. Healing takes patient, honest connection."
           }
         }
       }
     },
     {
-      "id": "cups-11-page",
+      "id": "cups-11-page-cups",
       "number": 11,
       "arcana": "minor",
       "suit": "cups",
       "name": "Page of Cups",
-      "icon": "💧",
+      "icon": "⛾",
       "keywords": {
-        "upright": ["openness", "gentle message", "imagination"],
-        "reversed": ["sensitivity", "moodiness", "escapism"]
+        "upright": [
+          "sensitivity",
+          "creativity",
+          "openness"
+        ],
+        "reversed": [
+          "moodiness",
+          "escapism",
+          "defensiveness"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A tender feeling, creative nudge, or gentle message is arriving.",
-            "reversed": "Heightened sensitivity, mood swings, or daydreaming is coloring things."
+            "upright": "Gentle sensitivity, creative curiosity, or a soft emotional message is surfacing. In relationships, art, or inner reflection, openness is part of the moment.",
+            "reversed": "Emotional ups and downs, defensiveness, or retreating into fantasy is making things moody or uncertain. Feelings feel easily bruised."
           },
           "action": {
-            "upright": "Stay emotionally open, curious, and receptive to gentle insight.",
-            "reversed": "Ground your feelings and avoid taking every slight or mood too heavily."
+            "upright": "Stay open to creative ideas and gentle emotional honesty without taking every mood at face value. Let curiosity stay playful.",
+            "reversed": "Ground emotional swings with calm routine and face real feelings instead of escaping them. Speak gently without playing the victim."
           },
           "outcome": {
-            "upright": "A sweet opening, creative spark, or heartfelt exchange emerges.",
-            "reversed": "Emotional ups and downs keep things soft or uncertain for now."
+            "upright": "A sweet creative spark, heartfelt message, or gentler emotional tone emerges. Openness brings an imaginative opening.",
+            "reversed": "Moodiness or escapism keeps things soft and unsettled for now. Emotional maturity steadies the outcome."
           }
         }
       }
     },
     {
-      "id": "cups-12-knight",
+      "id": "cups-12-knight-cups",
       "number": 12,
       "arcana": "minor",
       "suit": "cups",
       "name": "Knight of Cups",
-      "icon": "💧",
+      "icon": "⛾",
       "keywords": {
-        "upright": ["idealism", "invitation", "heart-led move"],
-        "reversed": ["unrealistic", "moody", "alluring promise"]
+        "upright": [
+          "romance",
+          "idealism",
+          "invitation"
+        ],
+        "reversed": [
+          "unreliability",
+          "moodiness",
+          "grand promises"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "An offer, creative pursuit, or romantic/emotional gesture is moving toward you.",
-            "reversed": "Big feelings or romanticized promises may be outrunning practical reality."
+            "upright": "An emotionally driven offer, creative pursuit, or romantic/idealistic energy is moving forward. Feelings and imagination are taking the lead in the situation.",
+            "reversed": "Charm or big promises aren't matching follow-through, or moodiness is shifting the tide. Idealism may be outrunning reality."
           },
           "action": {
-            "upright": "Follow what moves your heart while keeping a sensible footing.",
-            "reversed": "Look past charm or moodiness and check the real substance behind an offer."
+            "upright": "Follow what moves your heart, while pairing poetic intention with steady follow-through. Keep romance or vision grounded in real actions.",
+            "reversed": "Look past smooth words or romanticized ideas to see how someone actually shows up. Keep your own promises consistent."
           },
           "outcome": {
-            "upright": "A heartfelt proposal, creative step, or meaningful connection arrives.",
-            "reversed": "An appealing idea or gesture proves moody, fleeting, or impractical."
+            "upright": "A heartfelt invitation, creative breakthrough, or emotionally resonant turn arrives. Sincere follow-through makes it stick.",
+            "reversed": "Unmet expectations or shifting moods leave things feeling uncertain or over-promised. Grounded action brings clarity."
           }
         }
       }
     },
     {
-      "id": "cups-13-queen",
+      "id": "cups-13-queen-cups",
       "number": 13,
       "arcana": "minor",
       "suit": "cups",
       "name": "Queen of Cups",
-      "icon": "💧",
+      "icon": "⛾",
       "keywords": {
-        "upright": ["empathy", "intuition", "emotional depth"],
-        "reversed": ["overwhelm", "codependency", "porous boundaries"]
+        "upright": [
+          "empathy",
+          "emotional depth",
+          "intuition"
+        ],
+        "reversed": [
+          "emotional overwhelm",
+          "absorption",
+          "blurred boundaries"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Deep empathy, emotional intuition, and calm care are guiding this situation.",
-            "reversed": "Emotional absorption, porous boundaries, or feeling flooded is weighing things down."
+            "upright": "Deep empathy, emotional intuition, and calm care are at the heart of things. In relationships or caregiving, reading undercurrents and offering compassion matter now.",
+            "reversed": "You are absorbing too much of other people's feelings or feeling emotionally flooded. Boundaries around your sensitivity need reinforcing."
           },
           "action": {
-            "upright": "Listen with compassion and trust your emotional intuition without losing yourself.",
-            "reversed": "Set gentle emotional boundaries and protect your calm from others' moods."
+            "upright": "Lead with compassion while keeping healthy emotional boundaries. Trust your emotional intuition without carrying everyone else's weight.",
+            "reversed": "Step back from emotional sponge mode and ground yourself before helping others. Protect your inner calm so empathy stays healthy."
           },
           "outcome": {
-            "upright": "Compassionate understanding brings healing and steady emotional clarity.",
-            "reversed": "Emotional overwhelm persists until boundaries and self-care are reset."
+            "upright": "Compassionate understanding and emotional wisdom guide the situation to a caring resolution. Deep care creates lasting trust.",
+            "reversed": "Emotional overwhelm or blurred boundaries cloud judgment until calm returns. Restoring inner boundaries brings relief."
           }
         }
       }
     },
     {
-      "id": "cups-14-king",
+      "id": "cups-14-king-cups",
       "number": 14,
       "arcana": "minor",
       "suit": "cups",
       "name": "King of Cups",
-      "icon": "💧",
+      "icon": "⛾",
       "keywords": {
-        "upright": ["emotional mastery", "calm support", "wisdom"],
-        "reversed": ["repression", "moodiness", "manipulation"]
+        "upright": [
+          "emotional mastery",
+          "calm diplomacy",
+          "steadiness"
+        ],
+        "reversed": [
+          "repression",
+          "moodiness",
+          "detachment"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Steady emotional maturity, calm counsel, or balanced composure anchors this.",
-            "reversed": "Bottled-up feelings, subtle mood shifts, or emotional control games are present."
+            "upright": "Calm emotional steadiness, maturity, and wise diplomacy anchor the situation. Holding strong feelings without being swept away by them is key.",
+            "reversed": "Feelings are being bottled up behind a cool front, or quiet moodiness is leaking through. Emotional distance may be masking tension."
           },
           "action": {
-            "upright": "Stay calm under pressure, lead with steady empathy, and keep your balance.",
-            "reversed": "Acknowledge buried feelings honestly rather than suppressing or masking them."
+            "upright": "Stay calm, fair, and emotionally grounded when tempers or feelings run high. Offer steady counsel without losing your own center.",
+            "reversed": "Don't bottle up real feelings just to keep the peace—name them calmly and constructively. Balance poise with honest warmth."
           },
           "outcome": {
-            "upright": "Calm, wise resolution emerges through emotional steadiness.",
-            "reversed": "Unspoken tension or moody undercurrents linger until addressed openly."
+            "upright": "Steady emotional maturity and wise handling bring a calm, well-balanced outcome. Composure helps everyone breathe easier.",
+            "reversed": "Unspoken emotions or cool detachment keep things distant until addressed. Honest, calm expression restores balance."
           }
         }
       }
     },
     {
-      "id": "swords-01-ace",
+      "id": "swords-01-ace-swords",
       "number": 1,
       "arcana": "minor",
       "suit": "swords",
       "name": "Ace of Swords",
       "icon": "⚔",
       "keywords": {
-        "upright": ["clarity", "truth", "breakthrough"],
-        "reversed": ["confusion", "harsh words", "clouded mind"]
+        "upright": [
+          "clarity",
+          "truth",
+          "breakthrough"
+        ],
+        "reversed": [
+          "confusion",
+          "harsh words",
+          "clouded judgment"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A sharp truth, clear realization, or decisive mental breakthrough is cutting through.",
-            "reversed": "Mental fog, miscommunication, or bluntness is obscuring a clear answer."
+            "upright": "A moment of sharp clarity, a hard truth, or a decisive mental breakthrough is cutting through confusion. Clear thinking and straight talk are central now.",
+            "reversed": "Thoughts feel tangled, facts are unclear, or words are cutting too sharply. Mental fog or bluntness is getting in the way of clarity."
           },
           "action": {
-            "upright": "Speak plainly, define the core issue cleanly, and act on clear facts.",
-            "reversed": "Slow down, verify facts, and soften overly sharp or hasty words."
+            "upright": "Cut straight to the facts, ask direct questions, and name what is actually true. Let clear reasoning guide your next move.",
+            "reversed": "Slow down a harsh judgment and gather missing facts before speaking or deciding. Don't mistake sharpness for wisdom."
           },
           "outcome": {
-            "upright": "Clear understanding or a decisive breakthrough resolves ambiguity.",
-            "reversed": "Confusion or sharp exchanges linger until the facts are sorted out."
+            "upright": "A clear truth, decisive insight, or clean mental breakthrough resolves the fog. Clarity sets a direct path ahead.",
+            "reversed": "Confusion, mixed facts, or sharp words keep things unsettled for now. Waiting for clear evidence prevents missteps."
           }
         }
       }
     },
     {
-      "id": "swords-02-two",
+      "id": "swords-02-two-swords",
       "number": 2,
       "arcana": "minor",
       "suit": "swords",
       "name": "Two of Swords",
       "icon": "⚔",
       "keywords": {
-        "upright": ["stalemate", "avoidance", "crossroads"],
-        "reversed": ["decision made", "truth surfacing", "overload"]
+        "upright": [
+          "stalemate",
+          "indecision",
+          "truce"
+        ],
+        "reversed": [
+          "forced choice",
+          "truth surfacing",
+          "avoidance"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "You are at a tense standoff or avoiding a tough decision between two sides.",
-            "reversed": "The deadlock is breaking—either a choice is made or hidden facts surface."
+            "upright": "A standoff, delicate truce, or tough choice between two options is holding things in suspense. You may be weighing two sides while avoiding a final call.",
+            "reversed": "The stalemate is breaking—either a hidden truth comes to light or a choice can no longer be put off. Avoiding the decision is getting harder."
           },
           "action": {
-            "upright": "Take off the blindfold: gather the missing facts and face the choice directly.",
-            "reversed": "Move forward with the decision you have been putting off."
+            "upright": "Look closely at what you're avoiding behind the standoff and weigh both options honestly. You know more than you're letting yourself admit.",
+            "reversed": "Stop holding out in a frozen stalemate when it's time to look clearly and choose. Face the trade-off directly."
           },
           "outcome": {
-            "upright": "A stalemate holds until you stop dodging the decision.",
-            "reversed": "Movement resumes as avoidance gives way to a real choice."
+            "upright": "A truce holds or a balanced decision is reached once blind spots are addressed. Clear-eyed choice ends the deadlock.",
+            "reversed": "Prolonged avoidance makes the eventual decision sharper or more urgent. Facing reality breaks the stalemate."
           }
         }
       }
     },
     {
-      "id": "swords-03-three",
+      "id": "swords-03-three-swords",
       "number": 3,
       "arcana": "minor",
       "suit": "swords",
       "name": "Three of Swords",
       "icon": "⚔",
       "keywords": {
-        "upright": ["heartbreak", "painful truth", "sorrow"],
-        "reversed": ["healing", "forgiveness", "releasing pain"]
+        "upright": [
+          "heartbreak",
+          "sorrow",
+          "hard truth"
+        ],
+        "reversed": [
+          "healing",
+          "forgiveness",
+          "releasing pain"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A painful truth, disappointment, or emotional sting is hurting right now.",
-            "reversed": "The sharpest sting is easing as healing and perspective begin to return."
+            "upright": "A painful truth, disappointment, or sting of sorrow is part of the picture. It hurts now, yet honesty is exposing something real.",
+            "reversed": "The sharpest sting is easing as healing, forgiveness, and perspective begin to return. Pain is moving through rather than staying frozen."
           },
           "action": {
-            "upright": "Let yourself feel the hurt without turning it into bitterness or self-blame.",
-            "reversed": "Take gentle steps toward recovery, closure, or forgiving what happened."
+            "upright": "Acknowledge the hurt honestly without shaming yourself for feeling it. Give sorrow room to breathe so you can see what's true.",
+            "reversed": "Lean into healing, forgiveness, and healthier boundaries around what hurt you. Don't keep reopening a wound just to examine it."
           },
           "outcome": {
-            "upright": "A raw hurt takes time to clear, even if it brings hard honesty.",
-            "reversed": "Pain begins to lift, making room for steadier emotional footing."
+            "upright": "A painful reality or emotional sting brings hard-won honesty and eventual release. Truth clears what was unspoken.",
+            "reversed": "Recovery and forgiveness take time, and the sting fades as perspective returns. Healing happens step by step."
           }
         }
       }
     },
     {
-      "id": "swords-04-four",
+      "id": "swords-04-four-swords",
       "number": 4,
       "arcana": "minor",
       "suit": "swords",
       "name": "Four of Swords",
       "icon": "⚔",
       "keywords": {
-        "upright": ["rest", "recovery", "quiet pause"],
-        "reversed": ["restlessness", "burnout", "forced return"]
+        "upright": [
+          "rest",
+          "recovery",
+          "quiet pause"
+        ],
+        "reversed": [
+          "restlessness",
+          "burnout",
+          "rushing back"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Mental recovery, quiet rest, or a needed pause from active conflict is called for.",
-            "reversed": "Restlessness or lingering mental fatigue is making it hard to truly recharge."
+            "upright": "Rest, mental recovery, and stepping back from constant effort are needed. A quiet pause restores clarity and strength.",
+            "reversed": "Restlessness is pushing against recovery, or burnout is catching up after ignoring the need to pause. Stepping back feels urgent."
           },
           "action": {
-            "upright": "Step back, rest your mind, and give yourself permission to recover.",
-            "reversed": "Carve out real quiet even if everything isn't finished yet, or ease back in gently."
+            "upright": "Take a genuine mental and physical pause—step away from noise, overthinking, and constant demands. Recovery is productive here.",
+            "reversed": "Don't rush back into the fray before you're rested or ignore signs of mental exhaustion. Protect your recovery time."
           },
           "outcome": {
-            "upright": "Rest restores your mental clarity and steadiness for what comes next.",
-            "reversed": "Running on empty keeps things strained until proper rest happens."
+            "upright": "Rest and quiet recovery restore your clarity and energy for what comes next. Pausing now sets up steadier strength later.",
+            "reversed": "Skipping rest or rushing ahead leaves you drained and prone to errors. A proper reset changes the trajectory."
           }
         }
       }
     },
     {
-      "id": "swords-05-five",
+      "id": "swords-05-five-swords",
       "number": 5,
       "arcana": "minor",
       "suit": "swords",
       "name": "Five of Swords",
       "icon": "⚔",
       "keywords": {
-        "upright": ["win-lose conflict", "discord", "hollow win"],
-        "reversed": ["repair", "stepping back", "letting go"]
+        "upright": [
+          "conflict",
+          "winning at a cost",
+          "discord"
+        ],
+        "reversed": [
+          "repair",
+          "letting go of fight",
+          "lingering resentment"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Win-at-all-costs tension, sharp arguments, or strained trust is in play.",
-            "reversed": "There is an opening to step back from conflict or repair damaged ground."
+            "upright": "Sharp conflict, ego clashes, or a 'win' that leaves bad feeling is at play. Winning the argument isn't the same as solving the problem.",
+            "reversed": "Tension is cooling down, resentment is being examined, or you're choosing to walk away from a losing battle. Repair takes humility."
           },
           "action": {
-            "upright": "Ask whether winning the argument is worth the damage it creates.",
-            "reversed": "De-escalate, drop prideful scorekeeping, and choose peace where possible."
+            "upright": "Ask whether being right is worth the cost to trust or peace. Choose integrity and clear boundaries over petty score-settling.",
+            "reversed": "Drop the need to prove a point and mend or step away from toxic friction. Don't keep fighting a war that costs your peace."
           },
           "outcome": {
-            "upright": "A sharp clash leaves lingering tension or a hollow sense of victory.",
-            "reversed": "Conflict subsides as you step out of the power struggle."
+            "upright": "Conflict leaves lingering friction or a hollow victory unless handled with care. How you handle disagreement shapes the aftermath.",
+            "reversed": "Resentment lingers if pride stays in charge, while stepping back brings quiet relief. Letting go of friction frees your energy."
           }
         }
       }
     },
     {
-      "id": "swords-06-six",
+      "id": "swords-06-six-swords",
       "number": 6,
       "arcana": "minor",
       "suit": "swords",
       "name": "Six of Swords",
       "icon": "⚔",
       "keywords": {
-        "upright": ["transition", "moving on", "calmer waters"],
-        "reversed": ["stuck baggage", "reluctant move", "rough transit"]
+        "upright": [
+          "transition",
+          "moving on",
+          "calmer waters"
+        ],
+        "reversed": [
+          "stuck in wake",
+          "reluctant move",
+          "rocky crossing"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "You are moving away from rougher waters toward calmer, steadier ground.",
-            "reversed": "The transition feels bumpy or slowed down by unresolved baggage."
+            "upright": "You are moving away from choppy waters toward calmer ground. Transition may feel bittersweet or gradual, yet the direction is toward relief.",
+            "reversed": "Leaving rough waters feels slow, reluctant, or tied to old baggage. You may be halfway through a transition with lingering waves."
           },
           "action": {
-            "upright": "Focus on steady forward movement and leave unnecessary drama behind.",
-            "reversed": "Set down old mental baggage so you can actually complete the shift."
+            "upright": "Take steady steps toward calmer ground and leave unnecessary baggage behind. Focus on where you're going rather than the storm you're exiting.",
+            "reversed": "Check what old weight is slowing your transition and commit to moving forward cleanly. Give the shift time to settle."
           },
           "outcome": {
-            "upright": "A gradual move into calmer conditions and clearer perspective.",
-            "reversed": "Progress feels slower or heavier until lingering ties to the past loosen."
+            "upright": "A calmer, steadier phase is ahead as rough waters are left behind. Movement toward peace and clarity is favored.",
+            "reversed": "The transition takes longer or feels choppier before smoothing out. Staying patient through the crossing brings calmer footing."
           }
         }
       }
     },
     {
-      "id": "swords-07-seven",
+      "id": "swords-07-seven-swords",
       "number": 7,
       "arcana": "minor",
       "suit": "swords",
       "name": "Seven of Swords",
       "icon": "⚔",
       "keywords": {
-        "upright": ["stealth", "strategy", "holding back"],
-        "reversed": ["coming clean", "exposed", "rethinking tactic"]
+        "upright": [
+          "strategy",
+          "secrecy",
+          "going solo"
+        ],
+        "reversed": [
+          "coming clean",
+          "consequence",
+          "changing tactics"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Secrecy, clever maneuvering, or someone not laying all cards on the table is present.",
-            "reversed": "Hidden intentions are surfacing or a sly shortcut is being reconsidered."
+            "upright": "Secrecy, clever strategy, or handling something quietly on your own is part of the situation. Watch for shortcuts, half-truths, or hidden motives.",
+            "reversed": "Secrets are surfacing, a shortcut isn't working, or you're rethinking a sneaky or solo approach. Honesty is becoming the better move."
           },
           "action": {
-            "upright": "Protect what matters, watch for shortcuts, and check motives carefully.",
-            "reversed": "Be straightforward, own up to any half-truths, and choose honest footing."
+            "upright": "Check your motives and make sure shortcuts or secrecy aren't creating bigger trouble later. Choose transparency where trust matters.",
+            "reversed": "Come clean, drop risky workarounds, and rethink a strategy that relies on hiding things. Straightforwardness protects you long term."
           },
           "outcome": {
-            "upright": "Secrecy or workarounds create distrust or loose ends down the line.",
-            "reversed": "Truth comes out or a cleaner, more transparent approach takes over."
+            "upright": "Hidden angles or clever tactics shape the outcome—for better or worse. What's kept in the dark eventually comes to light.",
+            "reversed": "Shortcuts or secrecy catch up or backfire, while honesty clears the air. Straight dealing leads to a cleaner result."
           }
         }
       }
     },
     {
-      "id": "swords-08-eight",
+      "id": "swords-08-eight-swords",
       "number": 8,
       "arcana": "minor",
       "suit": "swords",
       "name": "Eight of Swords",
       "icon": "⚔",
       "keywords": {
-        "upright": ["feeling trapped", "self-limitation", "fear"],
-        "reversed": ["freedom", "new options", "loosening fear"]
+        "upright": [
+          "feeling trapped",
+          "self-limitation",
+          "mental bind"
+        ],
+        "reversed": [
+          "breaking free",
+          "new perspective",
+          "releasing fear"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "You feel boxed in or restricted, largely by fear, worry, or limiting beliefs.",
-            "reversed": "You are starting to see openings and loosen constraints that felt fixed."
+            "upright": "You feel boxed in, restricted, or out of options—often more by fear and assumptions than locked doors. The situation can feel tighter than it truly is.",
+            "reversed": "You are starting to see the exits, question limiting beliefs, and loosen a mental trap. Freedom begins as fear loses its grip."
           },
           "action": {
-            "upright": "Test which limits are real facts and which ones are fear talking.",
-            "reversed": "Take one small step outside your comfort zone to prove you have room to move."
+            "upright": "List what is genuinely locked versus what fear or self-doubt is making look impossible. Take one small step to test your room to move.",
+            "reversed": "Challenge fearful 'I can't' stories and look for options you haven't tried yet. Stepping out of your own way unlocks movement."
           },
           "outcome": {
-            "upright": "Feeling stuck continues until you challenge restrictive assumptions.",
-            "reversed": "More freedom and room to maneuver open up as fear loses grip."
+            "upright": "Feeling stuck continues if fear keeps you from testing real options. Seeing your choices clearly changes the outcome.",
+            "reversed": "A mental bind loosens as fear fades and practical options come into view. You have more agency than the moment suggests."
           }
         }
       }
     },
     {
-      "id": "swords-09-nine",
+      "id": "swords-09-nine-swords",
       "number": 9,
       "arcana": "minor",
       "suit": "swords",
       "name": "Nine of Swords",
       "icon": "⚔",
       "keywords": {
-        "upright": ["worry", "rumination", "loss of sleep"],
-        "reversed": ["easing worry", "reaching out", "perspective"]
+        "upright": [
+          "worry",
+          "anxiety",
+          "overthinking"
+        ],
+        "reversed": [
+          "relief",
+          "facing fear",
+          "easing worry"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Late-night worry, anxious looping, or heavy stress is magnifying fears.",
-            "reversed": "Anxiety is starting to ease as you gain perspective or share the weight."
+            "upright": "Worry, anxious thoughts, or losing sleep over worst-case scenarios is weighing heavily. The mind is magnifying fears louder than present facts.",
+            "reversed": "Anxiety is beginning to ease as fears are faced in the light of day. Worry feels less overwhelming when put into perspective."
           },
           "action": {
-            "upright": "Step out of worst-case mental spirals and talk to someone grounded.",
-            "reversed": "Keep grounding yourself in present reality rather than rehearsing old fears."
+            "upright": "Separate anxious 'what-ifs' from real facts right in front of you, and talk through heavy worries with someone trusted. Don't carry dread alone.",
+            "reversed": "Ground yourself out of spiraling thoughts with simple reality checks and rest. Most nighttime dread shrinks in daylight."
           },
           "outcome": {
-            "upright": "Mental distress stays high if left alone in overthinking loops.",
-            "reversed": "Relief and clearer perspective arrive as worry loses its hold."
+            "upright": "Heavy worry or sleepless stress persists unless you step out of mental spirals. Grounding yourself shifts the tone.",
+            "reversed": "Relief and calmer perspective arrive as anxious thoughts lose their grip. Facing worry directly helps it dissolve."
           }
         }
       }
     },
     {
-      "id": "swords-10-ten",
+      "id": "swords-10-ten-swords",
       "number": 10,
       "arcana": "minor",
       "suit": "swords",
       "name": "Ten of Swords",
       "icon": "⚔",
       "keywords": {
-        "upright": ["hard ending", "rock bottom", "finality"],
-        "reversed": ["recovery", "worst past", "rising up"]
+        "upright": [
+          "hard ending",
+          "rock bottom",
+          "finality"
+        ],
+        "reversed": [
+          "recovery",
+          "dawn after dark",
+          "rising up"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A painful cycle, role, or illusion has reached a decisive, unmistakable end.",
-            "reversed": "The hardest part has passed and early signs of recovery are beginning."
+            "upright": "A difficult phase, cycle, or illusion is hitting a decisive, unmistakable end. Painful as it feels, the worst of that specific chapter is finishing.",
+            "reversed": "Recovery is starting after a hard ending—the lowest point is behind you and a new start is possible. Healing begins from rock bottom."
           },
           "action": {
-            "upright": "Accept that this phase is over so you don't keep re-injuring yourself.",
-            "reversed": "Focus on rebuilding slowly and treat this ending as a clean slate."
+            "upright": "Accept that a chapter is truly over rather than trying to resuscitate what's finished. Let the ending mark a clean floor to rise from.",
+            "reversed": "Focus on recovery, self-care, and rebuilding one small piece at a time. There's nowhere to go from the bottom but up."
           },
           "outcome": {
-            "upright": "A difficult chapter closes completely, leaving nowhere to go but up.",
-            "reversed": "Gradual recovery and fresh perspective begin after a tough ending."
+            "upright": "A decisive ending closes a tough chapter and clears the way for a fresh start. Finality makes real change possible.",
+            "reversed": "Recovery and rebuilding follow the ending, bringing gradual relief. What ends now no longer controls your next chapter."
           }
         }
       }
     },
     {
-      "id": "swords-11-page",
+      "id": "swords-11-page-of-swords",
       "number": 11,
       "arcana": "minor",
       "suit": "swords",
       "name": "Page of Swords",
       "icon": "⚔",
       "keywords": {
-        "upright": ["curiosity", "observation", "straight talk"],
-        "reversed": ["gossip", "hasty words", "defensiveness"]
+        "upright": [
+          "curiosity",
+          "sharp observation",
+          "candor"
+        ],
+        "reversed": [
+          "bluntness",
+          "gossip",
+          "overthinking"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Sharp curiosity, new information, or candid questions are in the air.",
-            "reversed": "Snappy remarks, rumors, or jumping to conclusions are stirring trouble."
+            "upright": "Sharp observation, honest questions, or new information is shaping the situation. In conversations, studies, or decisions, curiosity is uncovering details.",
+            "reversed": "Blunt words, second-guessing, or rushing to conclusions is creating friction. Mental sharpness may be outrunning tact or patience."
           },
           "action": {
-            "upright": "Ask good questions, observe closely, and keep your communication clear.",
-            "reversed": "Check facts before speaking and avoid stirring up gossip or sharp banter."
+            "upright": "Ask clear questions, gather facts objectively, and speak honestly without being unnecessarily sharp. Stay curious rather than combative.",
+            "reversed": "Pause before firing off a blunt comment or over-analyzing small details. Check your tone and verify facts first."
           },
           "outcome": {
-            "upright": "Useful information or fresh insight comes to light.",
-            "reversed": "Misunderstandings or prickly exchanges crop up from hasty words."
+            "upright": "Useful information, a clear observation, or candid exchange brings clarity. Honest inquiry helps sort out what matters.",
+            "reversed": "Blunt remarks, rumors, or overthinking complicate things unnecessarily. Thoughtful communication steadies the outcome."
           }
         }
       }
     },
     {
-      "id": "swords-12-knight",
+      "id": "swords-12-knight-of-swords",
       "number": 12,
       "arcana": "minor",
       "suit": "swords",
       "name": "Knight of Swords",
       "icon": "⚔",
       "keywords": {
-        "upright": ["decisive speed", "directness", "charge ahead"],
-        "reversed": ["reckless rush", "abrasive", "tunnel vision"]
+        "upright": [
+          "decisiveness",
+          "directness",
+          "rapid push"
+        ],
+        "reversed": [
+          "haste",
+          "abrasiveness",
+          "tunnel vision"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Fast, direct, high-speed energy is driving straight toward an objective.",
-            "reversed": "Tunnel vision, bluntness, or racing ahead without checking impact is causing friction."
+            "upright": "Direct, fast-moving mental or verbal energy is driving things forward. In debates, deadlines, or tough choices, speed and decisiveness stand out.",
+            "reversed": "Charging ahead without listening, speaking too bluntly, or tunnel vision is causing friction. Fast moves risk leaving nuance behind."
           },
           "action": {
-            "upright": "Act decisively and speak plainly while staying accurate and focused.",
-            "reversed": "Slow down, check blind spots, and mind how your tone lands on others."
+            "upright": "State your point clearly, make the needed call decisively, and stay focused on the core issue. Keep your directness fair and grounded.",
+            "reversed": "Slow down before reacting sharply or forcing an immediate verdict. Make sure speed isn't costing you perspective or trust."
           },
           "outcome": {
-            "upright": "Rapid progress or a swift decisive move breaks through.",
-            "reversed": "A headlong rush collides with avoidable mistakes or pushback."
+            "upright": "A decisive push or direct conversation clears a bottleneck quickly. Clear action moves things forward at pace.",
+            "reversed": "Haste or an overly sharp approach creates pushback or friction. Balancing directness with care improves the result."
           }
         }
       }
     },
     {
-      "id": "swords-13-queen",
+      "id": "swords-13-queen-of-swords",
       "number": 13,
       "arcana": "minor",
       "suit": "swords",
       "name": "Queen of Swords",
       "icon": "⚔",
       "keywords": {
-        "upright": ["clear boundaries", "candor", "discernment"],
-        "reversed": ["coldness", "harsh judgment", "bitterness"]
+        "upright": [
+          "clear boundaries",
+          "discernment",
+          "honesty"
+        ],
+        "reversed": [
+          "coldness",
+          "harshness",
+          "over-criticism"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Clear boundaries, candid honesty, and sharp discernment are shaping things.",
-            "reversed": "Detachment has turned cold, overly critical, or guarded by past hurt."
+            "upright": "Clear boundaries, sharp discernment, and honest perspective guide this space. In decisions, work, or relationships, seeing things plainly is essential.",
+            "reversed": "Boundaries feel icy, criticism is cutting too hard, or detachment is keeping connection distant. Clarity needs a touch of warmth."
           },
           "action": {
-            "upright": "Tell the truth kindly, hold firm boundaries, and judge by clear facts.",
-            "reversed": "Keep your standards clear without letting cynicism or harshness harden you."
+            "upright": "Set clean boundaries, speak the truth plainly, and judge by facts and integrity. Keep your standards clear without turning cold.",
+            "reversed": "Check whether firm boundaries have drifted into harshness or emotional distance. Pair honest truth with fairness and humanity."
           },
           "outcome": {
-            "upright": "Clear-eyed boundaries and honest communication bring order and respect.",
-            "reversed": "Distance or sharp judgment creates coldness unless warmth is balanced in."
+            "upright": "Clear-eyed discernment and firm boundaries lead to a clean, honest resolution. Truth brings lasting clarity.",
+            "reversed": "Harshness or emotional distance strains the outcome until balance returns. Honesty works best when paired with fairness."
           }
         }
       }
     },
     {
-      "id": "swords-14-king",
+      "id": "swords-14-king-of-swords",
       "number": 14,
       "arcana": "minor",
       "suit": "swords",
       "name": "King of Swords",
       "icon": "⚔",
       "keywords": {
-        "upright": ["logic", "fair judgment", "principled order"],
-        "reversed": ["tyranny", "detached coldness", "harsh rule"]
+        "upright": [
+          "strategic clarity",
+          "fair judgment",
+          "principled rule"
+        ],
+        "reversed": [
+          "rigidity",
+          "stubbornness",
+          "cold authority"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Objective reasoning, clear standards, or principled authority is at the helm.",
-            "reversed": "Rigid logic, cold detachment, or heavy-handed rules are creating strain."
+            "upright": "Strategic thinking, clear standards, and objective judgment are at the center. In leadership, plans, or disputes, calm authority and logic matter most.",
+            "reversed": "Rigid rules, stubbornness, or overly cold logic is creating friction. Standing firm on principle without flexibility can stall progress."
           },
           "action": {
-            "upright": "Approach the issue with calm logic, fairness, and clear principles.",
-            "reversed": "Check where pure intellect or strict rules are missing the human picture."
+            "upright": "Lead with clear logic, consistent standards, and fair judgment. Organize your strategy calmly before acting.",
+            "reversed": "Loosen rigid 'my way or the highway' thinking where flexibility helps. Make sure fairness and practical context guide your authority."
           },
           "outcome": {
-            "upright": "Sound judgment and clear structure bring a fair, reasoned resolution.",
-            "reversed": "Overly rigid or detached handling leaves human needs unmet."
+            "upright": "Sound strategy, clear standards, and objective judgment anchor a reliable outcome. Calm authority brings order.",
+            "reversed": "Excessive rigidity or coldness keeps tension high and slows resolution. A fairer, more adaptable approach helps things settle."
           }
         }
       }
     },
     {
-      "id": "pentacles-01-ace",
+      "id": "pentacles-01-ace-pentacles",
       "number": 1,
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Ace of Pentacles",
-      "icon": "🌑",
+      "icon": "❖",
       "keywords": {
-        "upright": ["tangible start", "opportunity", "grounded gain"],
-        "reversed": ["missed chance", "slow start", "scarcity mindset"]
+        "upright": [
+          "tangible start",
+          "prosperity",
+          "practical seed"
+        ],
+        "reversed": [
+          "missed chance",
+          "hesitation",
+          "delayed reward"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A practical, grounded opportunity for work, money, health, or stability is opening.",
-            "reversed": "A practical opening is delayed, missed, or viewed through scarcity."
+            "upright": "A concrete, practical opportunity—in work, money, health, or daily stability—is being offered. Something real and buildable is at hand.",
+            "reversed": "A practical opening feels delayed, hesitant, or missed. A promising seed needs firmer follow-through to take root."
           },
           "action": {
-            "upright": "Take a concrete, realistic step to plant this opportunity on solid ground.",
-            "reversed": "Look for practical value you may have overlooked and fix basic logistics first."
+            "upright": "Grasp the practical opportunity in front of you and ground it in a clear, realistic first step. Treat it as a seed to build steadily.",
+            "reversed": "Don't let hesitation or distraction pass by a solid, practical offer. Take concrete action while the opening is there."
           },
           "outcome": {
-            "upright": "A solid, dependable foundation or material gain begins to take root.",
-            "reversed": "Tangible results take longer or require steadier groundwork."
+            "upright": "A grounded, tangible, or prosperous result takes shape. Practical effort and real-world value carry the outcome.",
+            "reversed": "Material or practical rewards take longer to materialize or require extra care. Steady follow-through still matters."
           }
         }
       }
     },
     {
-      "id": "pentacles-02-two",
+      "id": "pentacles-02-two-pentacles",
       "number": 2,
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Two of Pentacles",
-      "icon": "🌑",
+      "icon": "❖",
       "keywords": {
-        "upright": ["juggling", "adaptability", "balance"],
-        "reversed": ["overloaded", "disorganized", "imbalance"]
+        "upright": [
+          "juggling",
+          "adaptability",
+          "balance"
+        ],
+        "reversed": [
+          "overwhelmed",
+          "dropping balls",
+          "finding rhythm"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "You are balancing competing demands, schedules, or resources with flexible footwork.",
-            "reversed": "Juggling too much at once is throwing off your budget, time, or focus."
+            "upright": "You are juggling competing priorities, schedules, or resources with flexible adaptability. Keeping balance in motion is the main theme right now.",
+            "reversed": "Too many balls in the air are causing wobble, stress, or missed details. You're realizing you can't juggle everything forever."
           },
           "action": {
-            "upright": "Stay flexible, prioritize what matters most today, and keep moving smoothly.",
-            "reversed": "Drop or pause one demand so you aren't dropping everything at once."
+            "upright": "Prioritize what matters most and stay flexible as priorities shift. Keep your balance light without overcommitting.",
+            "reversed": "Trim non-essential commitments and stop trying to balance everything at once. Simplify your schedule to protect your footing."
           },
           "outcome": {
-            "upright": "You stay balanced through adaptable timing and practical adjustments.",
-            "reversed": "Overload or sloppy pacing catches up unless priorities are simplified."
+            "upright": "Adaptability helps you navigate shifting demands and keep things moving. Flexible balance gets you through the cycle.",
+            "reversed": "Over-juggling creates wobble, stress, or dropped details until you simplify. Setting clear priorities steadies the result."
           }
         }
       }
     },
     {
-      "id": "pentacles-03-three",
+      "id": "pentacles-03-three-pentacles",
       "number": 3,
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Three of Pentacles",
-      "icon": "🌑",
+      "icon": "❖",
       "keywords": {
-        "upright": ["craftsmanship", "teamwork", "skill-building"],
-        "reversed": ["misalignment", "sloppy work", "solo friction"]
+        "upright": [
+          "craft",
+          "collaboration",
+          "skill-building"
+        ],
+        "reversed": [
+          "poor teamwork",
+          "cutting corners",
+          "misalignment"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Skilled effort, collaboration, or building something piece by piece is central.",
-            "reversed": "Teamwork feels out of sync, standards differ, or quality is slipping."
+            "upright": "Craftsmanship, teamwork, learning, or skilled collaboration is central here. Quality improves when people share expertise and respect the work.",
+            "reversed": "Teamwork feels disconnected, standards clash, or shortcuts are hurting quality. Collaboration needs clearer roles or shared pride."
           },
           "action": {
-            "upright": "Focus on solid craft, share clear expectations, and collaborate constructively.",
-            "reversed": "Align on roles and quality standards before pushing further ahead."
+            "upright": "Focus on doing quality work, collaborating openly, and learning from others' strengths. Respect the craft and the people building it.",
+            "reversed": "Align expectations with teammates or refine your own skills before pushing ahead. Don't cut corners on foundational craft."
           },
           "outcome": {
-            "upright": "Well-crafted progress and strong collaborative results take shape.",
-            "reversed": "Rework or friction occurs if roles and standards stay unclear."
+            "upright": "Solid craftsmanship, good teamwork, or skilled effort produces a strong, dependable result. Quality work earns respect.",
+            "reversed": "Misaligned teamwork or rushed work holds back the best result. Clearer cooperation improves what you build."
           }
         }
       }
     },
     {
-      "id": "pentacles-04-four",
+      "id": "pentacles-04-four-pentacles",
       "number": 4,
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Four of Pentacles",
-      "icon": "🌑",
+      "icon": "❖",
       "keywords": {
-        "upright": ["holding on", "security", "control"],
-        "reversed": ["loosening grip", "generosity", "scarcity fear"]
+        "upright": [
+          "holding tight",
+          "security",
+          "control"
+        ],
+        "reversed": [
+          "loosening grip",
+          "generosity",
+          "scarcity mindset"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Protecting resources, holding tight to security, or resisting change is prominent.",
-            "reversed": "You are loosening a tight grip—or realizing fear of loss is holding you back."
+            "upright": "Holding onto money, control, or security—out of caution or fear of loss—is shaping the moment. Stability is valued, though grip may be tight.",
+            "reversed": "You're loosening a tight grip, letting go of fear around security, or opening up more generously. Holding on feels less necessary."
           },
           "action": {
-            "upright": "Keep sensible security without gripping so tightly that things turn rigid.",
-            "reversed": "Let go of needless hoarding or fear-driven control where it helps you grow."
+            "upright": "Check whether holding tight is protecting real security or feeding fear of loss. Keep healthy boundaries without locking everything down.",
+            "reversed": "Practice letting go of unnecessary control, hoarding, or scarcity fear. Generosity or trust opens space where tightness blocked it."
           },
           "outcome": {
-            "upright": "Stability holds, though things may feel tight or overly guarded.",
-            "reversed": "Greater ease and healthy flow return as a tight grip relaxes."
+            "upright": "Security and preservation stay central, though overly tight control can limit growth. Balance protection with healthy openness.",
+            "reversed": "Loosening up brings relief, better flow, or healthier balance around resources. Letting go of fear changes the dynamic."
           }
         }
       }
     },
     {
-      "id": "pentacles-05-five",
+      "id": "pentacles-05-five-pentacles",
       "number": 5,
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Five of Pentacles",
-      "icon": "🌑",
+      "icon": "❖",
       "keywords": {
-        "upright": ["strain", "scarcity", "feeling left out"],
-        "reversed": ["recovery", "help available", "turning corner"]
+        "upright": [
+          "hardship",
+          "scarcity",
+          "feeling left out"
+        ],
+        "reversed": [
+          "recovery",
+          "finding support",
+          "turning corner"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Financial pinch, low energy, or feeling out in the cold is weighing on things.",
-            "reversed": "A hard stretch is easing and support or practical relief is closer than it looks."
+            "upright": "Financial strain, energy depletion, or feeling left out in the cold is weighing on the situation. Help or warmth may be closer than it feels.",
+            "reversed": "You're turning a corner out of scarcity, hardship, or isolation—and finding support that was there all along. Recovery is beginning."
           },
           "action": {
-            "upright": "Look for available help and community rather than isolating in tough spots.",
-            "reversed": "Accept practical support and take steady steps to rebuild footing."
+            "upright": "Reach out for practical help, community, or support instead of isolating in hardship. You don't have to weather strain completely alone.",
+            "reversed": "Accept help where it's offered and take small, steady steps toward stability. Notice where support is available even in a tight spot."
           },
           "outcome": {
-            "upright": "Strain feels heavy unless you reach out and find practical support.",
-            "reversed": "Conditions begin to improve as support and recovery take hold."
+            "upright": "A lean or strained phase asks for practical care and support before things warm up. Resilience grows as you seek real help.",
+            "reversed": "Support, relief, or steadier footing begins to return as strain eases. Moving out of isolation helps recovery take hold."
           }
         }
       }
     },
     {
-      "id": "pentacles-06-six",
+      "id": "pentacles-06-six-pentacles",
       "number": 6,
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Six of Pentacles",
-      "icon": "🌑",
+      "icon": "❖",
       "keywords": {
-        "upright": ["generosity", "reciprocity", "fair exchange"],
-        "reversed": ["strings attached", "lopsided giving", "debt"]
+        "upright": [
+          "generosity",
+          "exchange",
+          "fair support"
+        ],
+        "reversed": [
+          "strings attached",
+          "lopsided giving",
+          "debt or favor"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Giving, receiving, support, or balanced exchange is central to the situation.",
-            "reversed": "Help feels lopsided, comes with strings, or leaves someone indebted."
+            "upright": "Give-and-take, generosity, mentorship, or fair support is at the center. Healthy sharing or balanced exchange shapes the moment.",
+            "reversed": "Giving and receiving feel lopsided, strings feel attached to help, or generosity is uneven. Check the balance of power or fairness."
           },
           "action": {
-            "upright": "Give what you can sustainably and accept fair support with grace.",
-            "reversed": "Clarify terms and keep generosity healthy rather than resentful or conditional."
+            "upright": "Give and receive with genuine generosity and clear, fair terms. Support others without draining yourself or keeping score.",
+            "reversed": "Look honestly at who is giving, who is taking, and whether strings are attached. Rebalance generosity so it stays healthy."
           },
           "outcome": {
-            "upright": "Balanced support and fair exchange create practical relief and goodwill.",
-            "reversed": "Uneven terms or hidden strings create tension until balance is restored."
+            "upright": "Fair exchange, timely support, or generous collaboration brings a balanced outcome. Healthy give-and-take pays off.",
+            "reversed": "Uneven give-and-take or hidden expectations create friction if unaddressed. Honest balance makes support work."
           }
         }
       }
     },
     {
-      "id": "pentacles-07-seven",
+      "id": "pentacles-07-seven-pentacles",
       "number": 7,
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Seven of Pentacles",
-      "icon": "🌑",
+      "icon": "❖",
       "keywords": {
-        "upright": ["patience", "assessment", "long view"],
-        "reversed": ["impatience", "poor return", "second-guessing"]
+        "upright": [
+          "patience",
+          "assessment",
+          "long view"
+        ],
+        "reversed": [
+          "impatience",
+          "wasted effort",
+          "reassessing"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "You are pausing to assess slow-growing effort and decide if the return fits.",
-            "reversed": "Impatience with slow progress or doubt about whether effort is paying off is rising."
+            "upright": "You are pausing to evaluate long-term progress and wait for slower growth to mature. Patience and honest assessment matter more than rushing.",
+            "reversed": "Impatience is high, or you're reassessing whether an effort is truly worth more time. Stepping back helps you judge return on investment."
           },
           "action": {
-            "upright": "Evaluate your progress honestly and give long-term work time to mature.",
-            "reversed": "Prune what isn't working instead of either quitting early or over-investing blindly."
+            "upright": "Assess what's growing and what isn't before putting in more effort. Give worthwhile seeds time while pruning what isn't paying off.",
+            "reversed": "Don't throw good energy after a bad bet—or abandon a sound slow burn out of impatience. Re-evaluate your return with honesty."
           },
           "outcome": {
-            "upright": "Patient tending yields steady, measured growth over time.",
-            "reversed": "Frustration or wasted effort lingers unless you adjust your investment."
+            "upright": "Steady, patient cultivation brings a solid return over time. Long-term growth rewards consistent care.",
+            "reversed": "A clearer assessment of what's working—or a needed pivot—shapes the result. Patience helps only when the seed is sound."
           }
         }
       }
     },
     {
-      "id": "pentacles-08-eight",
+      "id": "pentacles-08-eight-pentacles",
       "number": 8,
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Eight of Pentacles",
-      "icon": "🌑",
+      "icon": "❖",
       "keywords": {
-        "upright": ["practice", "diligence", "mastery"],
-        "reversed": ["rote work", "perfectionism", "cutting corners"]
+        "upright": [
+          "diligence",
+          "practice",
+          "mastery"
+        ],
+        "reversed": [
+          "drudgery",
+          "perfectionism",
+          "sloppiness"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Steady practice, skill-building, and focused attention to detail are key here.",
-            "reversed": "Work feels repetitive, perfectionistic, or tempted to cut corners."
+            "upright": "Steady practice, skill-building, and focused attention to detail are key here. Mastery comes from showing up and honing your craft.",
+            "reversed": "Repetition feels like pure drudgery, perfectionism is slowing you down, or carelessness is slipping in. Craft needs fresh care."
           },
           "action": {
-            "upright": "Put in consistent, focused reps and refine your craft one detail at a time.",
-            "reversed": "Reconnect with why the skill matters or stop over-polishing minor details."
+            "upright": "Put in focused, honest practice and refine your skills step by step. Consistent effort builds real capability.",
+            "reversed": "Break out of perfectionism or mindless routine by reconnecting with why the skill matters. Keep standards high without burning out."
           },
           "outcome": {
-            "upright": "Competence, reliability, and tangible skill growth come from steady effort.",
-            "reversed": "Progress feels mechanical or uneven without mindful focus."
+            "upright": "Dedicated practice and careful attention to detail lead to strong skill and reliable results. Mastery grows through repetition.",
+            "reversed": "Burnout from sheer grind or sloppy habits holds back quality. Balancing effort with clarity improves the outcome."
           }
         }
       }
     },
     {
-      "id": "pentacles-09-nine",
+      "id": "pentacles-09-nine-pentacles",
       "number": 9,
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Nine of Pentacles",
-      "icon": "🌑",
+      "icon": "❖",
       "keywords": {
-        "upright": ["self-reliance", "comfort", "earned reward"],
-        "reversed": ["overdependence", "hustle strain", "unsettled comfort"]
+        "upright": [
+          "self-reliance",
+          "abundance",
+          "independence"
+        ],
+        "reversed": [
+          "overdependence",
+          "solitude strain",
+          "living beyond means"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Self-sufficiency, earned comfort, and enjoying the fruits of steady work define this.",
-            "reversed": "Comfort feels shaky, over-reliant on others, or hard to enjoy due to stress."
+            "upright": "Self-reliance, independence, earned comfort, and enjoying what you've built are front and center. Standing on your own two feet feels empowering.",
+            "reversed": "Independence feels lonely, finances or boundaries feel stretched, or comfort is tied to overwork. Check how sustainable your independence is."
           },
           "action": {
-            "upright": "Enjoy what your discipline has built and protect your independence.",
-            "reversed": "Strengthen your own footing or give yourself permission to enjoy progress."
+            "upright": "Enjoy the fruits of your independence and care for your personal standards and peace. Own what you've built for yourself.",
+            "reversed": "Balance self-reliance with healthy connection and realistic boundaries. Make sure independence isn't a wall against closeness."
           },
           "outcome": {
-            "upright": "Comfortable independence and well-earned stability are likely.",
-            "reversed": "Financial or personal ease feels partial until independence or rest improves."
+            "upright": "Self-sufficiency, comfort, and a rewarding sense of personal accomplishment emerge. Independent footing supports a strong outcome.",
+            "reversed": "Adjustments around boundaries, spending, or connection are needed to keep comfort sustainable. True independence feels peaceful."
           }
         }
       }
     },
     {
-      "id": "pentacles-10-ten",
+      "id": "pentacles-10-ten-pentacles",
       "number": 10,
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Ten of Pentacles",
-      "icon": "🌑",
+      "icon": "❖",
       "keywords": {
-        "upright": ["legacy", "long-term stability", "foundation"],
-        "reversed": ["family money strain", "short-term view", "fragile legacy"]
+        "upright": [
+          "legacy",
+          "long-term stability",
+          "family foundation"
+        ],
+        "reversed": [
+          "family friction",
+          "legacy tension",
+          "short-term focus"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Long-term security, family/shared foundations, or lasting practical value is in focus.",
-            "reversed": "Long-term plans, shared assets, or family dynamics face friction or short-term focus."
+            "upright": "Long-term stability, family dynamics, shared resources, or lasting legacy are central. Bigger-picture security and generational patterns matter here.",
+            "reversed": "Family tension, differing views on money/legacy, or short-term thinking is straining long-term stability. Underlying roots need care."
           },
           "action": {
-            "upright": "Build for the long haul and strengthen durable, practical foundations.",
-            "reversed": "Address long-term agreements or money/family friction openly rather than ignoring it."
+            "upright": "Build with the long run in mind and honor meaningful family, team, or foundational ties. Look at what lasts beyond the immediate moment.",
+            "reversed": "Address lingering family or financial tension openly so it doesn't weigh on long-term plans. Think beyond quick fixes."
           },
           "outcome": {
-            "upright": "Lasting stability, shared security, or a strong ongoing foundation takes hold.",
-            "reversed": "Long-term security takes extra care to protect amid practical or family strain."
+            "upright": "Lasting stability, shared security, or a strong foundation takes shape. Long-term care builds enduring value.",
+            "reversed": "Long-term security or family harmony takes work and honest alignment to settle. Unresolved roots affect the bigger picture."
           }
         }
       }
     },
     {
-      "id": "pentacles-11-page",
+      "id": "pentacles-11-page-of-pentacles",
       "number": 11,
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Page of Pentacles",
-      "icon": "🌑",
+      "icon": "❖",
       "keywords": {
-        "upright": ["study", "practical start", "steady promise"],
-        "reversed": ["procrastination", "distraction", "unfocused start"]
+        "upright": [
+          "practical curiosity",
+          "steady learning",
+          "craft"
+        ],
+        "reversed": [
+          "distraction",
+          "procrastination",
+          "slow start"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A practical learning opportunity, study goal, or modest new venture is starting.",
-            "reversed": "Procrastination or scattered attention is slowing down a practical goal."
+            "upright": "Practical curiosity, skill-building, or a grounded new habit is taking shape. In work, study, or daily routines, steady attention to basics matters.",
+            "reversed": "Procrastination, distraction, or uneven effort is slowing down practical progress. A good idea needs consistent follow-through."
           },
           "action": {
-            "upright": "Take small, consistent steps to learn the ropes and build a solid habit.",
-            "reversed": "Set one simple, concrete milestone and start before waiting for ideal conditions."
+            "upright": "Take small, consistent steps to build a skill, habit, or practical plan. Keep learning as you go and stay grounded in reality.",
+            "reversed": "Cut distractions and pick one small, concrete habit to practice daily. Don't wait for a grand plan to start building."
           },
           "outcome": {
-            "upright": "Steady early progress and useful practical skills begin to grow.",
-            "reversed": "A practical goal stalls unless small daily habits get started."
+            "upright": "Steady learning and practical effort build real capability over time. Small, consistent steps lead to a reliable result.",
+            "reversed": "Procrastination or scattered effort keeps practical progress slow. Consistent routine helps the outcome take root."
           }
         }
       }
     },
     {
-      "id": "pentacles-12-knight",
+      "id": "pentacles-12-knight-of-pentacles",
       "number": 12,
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Knight of Pentacles",
-      "icon": "🌑",
+      "icon": "❖",
       "keywords": {
-        "upright": ["reliability", "persistence", "methodical pace"],
-        "reversed": ["stubbornness", "stagnation", "rut"]
+        "upright": [
+          "steady persistence",
+          "reliability",
+          "long haul"
+        ],
+        "reversed": [
+          "stubbornness",
+          "stagnation",
+          "slow grind"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Slow, steady, dependable progress and follow-through are driving things.",
-            "reversed": "Routine has turned into a rut, stubbornness, or sluggish movement."
+            "upright": "Steady, methodical persistence and reliability are driving the situation. In work, finances, or long-term goals, endurance matters more than flash.",
+            "reversed": "Progress feels slow, repetitive, or stubbornly stuck in a rut. Endurance is strong, but flexibility or fresh momentum may be missing."
           },
           "action": {
-            "upright": "Stick to a reliable routine and finish what you start step by step.",
-            "reversed": "Shake up a stale routine where needed without losing your dependability."
+            "upright": "Keep putting in reliable, methodical effort day after day. Trust slow, steady progress even when changes look gradual.",
+            "reversed": "Check if steady persistence has turned into a rigid rut or slow grind. Adjust your method if the same effort isn't moving the needle."
           },
           "outcome": {
-            "upright": "Dependable, lasting results arrive through consistent follow-through.",
-            "reversed": "Progress stays slow or stuck in routine until a small adjustment is made."
+            "upright": "Dependable effort and steady persistence produce a solid, lasting result. What you build methodically holds up.",
+            "reversed": "A slow grind or resistance to adjusting methods delays results. Pairing grit with smart adjustments helps things move."
           }
         }
       }
     },
     {
-      "id": "pentacles-13-queen",
+      "id": "pentacles-13-queen-of-pentacles",
       "number": 13,
       "arcana": "minor",
       "suit": "pentacles",
       "name": "Queen of Pentacles",
-      "icon": "🌑",
+      "icon": "❖",
       "keywords": {
-        "upright": ["practical care", "grounded warmth", "resourcefulness"],
-        "reversed": ["self-neglect", "overwork", "smothering care"]
+        "upright": [
+          "grounded abundance",
+          "practical care",
+          "self-support"
+        ],
+        "reversed": [
+          "self-neglect",
+          "stress over security",
+          "over-giving"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Practical nurture, sensible resource management, and grounded comfort are central.",
-            "reversed": "Neglecting your own needs while managing everything else is creating strain."
+            "upright": "Grounded care, practical comfort, and taking care of real-world needs define this space. Balancing work, home, and personal well-being is central.",
+            "reversed": "Focusing so much on practical duties or others' needs that you neglect your own rest and comfort. Security stress may be weighing on you."
           },
           "action": {
-            "upright": "Care for everyday needs warmly and make practical, sustainable choices.",
-            "reversed": "Include yourself in the care you give and ease up on over-managing."
+            "upright": "Tend to practical needs with warmth, good sense, and sustainable care. Make room for comfort and real-world stability without guilt.",
+            "reversed": "Stop running on empty to keep everything afloat—tend to your own rest and boundaries. Practical care starts with you, too."
           },
           "outcome": {
-            "upright": "Warm, practical stability and well-tended growth take shape.",
-            "reversed": "Practical things run, but personal exhaustion builds until balance returns."
+            "upright": "A warm, practical, and well-supported result takes shape. Grounded care creates lasting comfort and stability.",
+            "reversed": "Neglecting your own needs or carrying too much practical weight strains the result. Restoring balance brings steadier ground."
           }
         }
       }
     },
     {
-      "id": "pentacles-14-king",
+      "id": "pentacles-14-king-of-pentacles",
       "number": 14,
       "arcana": "minor",
       "suit": "pentacles",
       "name": "King of Pentacles",
-      "icon": "🌑",
+      "icon": "❖",
       "keywords": {
-        "upright": ["abundance", "stewardship", "reliability"],
-        "reversed": ["materialism", "stubborn control", "risk aversion"]
+        "upright": [
+          "lasting stability",
+          "stewardship",
+          "abundance"
+        ],
+        "reversed": [
+          "materialism",
+          "obstinacy",
+          "control"
+        ]
       },
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Strong practical stewardship, reliability, and established material footing are present.",
-            "reversed": "Over-focus on money/status, stubborn control, or fear of risk is limiting things."
+            "upright": "Long-term stewardship, financial or practical stability, and seasoned judgment are at work. Building something durable and trustworthy is front and center.",
+            "reversed": "Over-focus on control, status, or possessions—or stubborn resistance to change—is creating friction. True security needs balance."
           },
           "action": {
-            "upright": "Manage resources wisely, act as a steady anchor, and build lasting value.",
-            "reversed": "Keep values grounded beyond metrics and stay open to sensible adaptation."
+            "upright": "Act as a thoughtful steward of your time, money, and commitments. Build for the long term with discipline and fairness.",
+            "reversed": "Examine where control or material worry is driving decisions instead of wisdom. Keep leadership generous, fair, and grounded."
           },
           "outcome": {
-            "upright": "Solid prosperity, reliability, and long-term security are favored.",
-            "reversed": "Material caution or rigidity keeps things safe but narrow."
+            "upright": "Strong, lasting stability and well-earned results emerge from patient stewardship. Solid foundations support what comes next.",
+            "reversed": "Over-control or stubbornness limits growth and creates friction. Stepping back from rigid control opens healthier options."
           }
         }
       }

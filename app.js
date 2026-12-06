@@ -7,12 +7,12 @@ const DECK_STORAGE_KEY = "tarot_selected_pack";
 const DECK_PACKS = {
   standard: {
     id: "standard",
-    label: "Classic Arcana",
+    label: "Classic",
     folder: "./images/tarot",
   },
   cats: {
     id: "cats",
-    label: "Feline Arcana",
+    label: "Feline",
     folder: "./images/cats",
   },
 };
@@ -56,6 +56,9 @@ const els = {
   smokeCanvas: document.getElementById("smoke-canvas"),
   spreadTitle: document.getElementById("spread-title"),
   spreadDescription: document.getElementById("spread-description"),
+  spreadInfoBtn: document.getElementById("spread-info-btn"),
+  spreadInfoBackdrop: document.getElementById("spread-info-backdrop"),
+  closeInfoBtn: document.getElementById("close-info-btn"),
   questionForm: document.getElementById("void-question-form"),
   questionInput: document.getElementById("question-input"),
   resetBtn: document.getElementById("reset-btn"),
@@ -66,16 +69,43 @@ const els = {
 let smokeSurgeTimeout = null;
 let questionHideTimeout = null;
 
+function openSpreadInfoModal() {
+  if (!els.spreadInfoBackdrop) return;
+  els.spreadInfoBackdrop.hidden = false;
+  els.closeInfoBtn?.focus();
+}
+
+function closeSpreadInfoModal() {
+  if (!els.spreadInfoBackdrop) return;
+  els.spreadInfoBackdrop.hidden = true;
+  els.spreadInfoBtn?.focus();
+}
+
+function getDisplayPositionLabel(position) {
+  const rawLabel = String(position?.label || "").trim();
+  if (/^outcome$/i.test(rawLabel) || /^outcome$/i.test(String(position?.key || ""))) {
+    return "Fate";
+  }
+  return rawLabel || "Fate";
+}
+
 function formatOccultTitle(rawTitle) {
-  return String(rawTitle || "Situation / Action / Outcome")
-    .split(/\s*\/\s*/)
-    .filter(Boolean);
+  const normalized = String(rawTitle || "").trim();
+  if (
+    !normalized ||
+    /^(situation\s*\/\s*action\s*\/\s*outcome|omens\s*\/\s*offering\s*\/\s*reckoning|shroud\s*\/\s*impulse\s*\/\s*fate)$/i.test(
+      normalized
+    )
+  ) {
+    return ["Situation", "Action", "Fate"];
+  }
+  return normalized.split(/\s*\/\s*/).filter(Boolean);
 }
 
 function setSpreadHeading(rawTitle) {
   if (!els.spreadTitle) return;
   const parts = formatOccultTitle(rawTitle);
-  const glyphs = ["✦", "☽", "◈", "☾"];
+  const glyphs = ["☀", "☽"];
   els.spreadTitle.innerHTML = parts
     .map((part, idx) => {
       if (idx === 0) return escapeHtml(part);
@@ -83,6 +113,14 @@ function setSpreadHeading(rawTitle) {
       return ` <span class="title-glyph" aria-hidden="true">${glyph}</span> ${escapeHtml(part)}`;
     })
     .join("");
+}
+
+function getSubtleCardIcon(card) {
+  const rawIcon = String(card.icon || "").trim();
+  if (rawIcon === "💧" || String(card.suit || "").toLowerCase() === "cups") {
+    return "⛾";
+  }
+  return rawIcon || "✦";
 }
 
 function triggerSmokeSurge() {
@@ -98,7 +136,7 @@ function triggerSmokeSurge() {
   }
   smokeSurgeTimeout = setTimeout(() => {
     document.body.classList.remove("smoke-surging");
-  }, 1180);
+  }, 1260);
 }
 
 function handleQuestionSubmit(event) {
@@ -146,16 +184,16 @@ function startSmokeCanvas() {
   let puffs = [];
 
   function createPuff(initialRandomY = false) {
-    const isEmber = Math.random() < 0.16;
+    const isEmber = Math.random() < 0.14;
     return {
       x: Math.random() * width,
-      y: initialRandomY ? Math.random() * height : height + Math.random() * 170,
-      radius: 135 + Math.random() * 230,
-      vx: (Math.random() - 0.5) * 0.72,
-      vy: -(0.38 + Math.random() * 0.62),
-      alpha: 0.16 + Math.random() * 0.18,
+      y: initialRandomY ? Math.random() * height : height + Math.random() * 190,
+      radius: 165 + Math.random() * 270,
+      vx: (Math.random() - 0.5) * 0.85,
+      vy: -(0.46 + Math.random() * 0.72),
+      alpha: 0.24 + Math.random() * 0.22,
       driftPhase: Math.random() * Math.PI * 2,
-      driftSpeed: 0.007 + Math.random() * 0.009,
+      driftSpeed: 0.009 + Math.random() * 0.011,
       isEmber,
     };
   }
@@ -168,7 +206,7 @@ function startSmokeCanvas() {
     canvas.height = Math.floor(height * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-    const targetCount = Math.min(38, Math.max(20, Math.floor(width / 42)));
+    const targetCount = Math.min(54, Math.max(28, Math.floor(width / 32)));
     puffs = Array.from({ length: targetCount }, () => createPuff(true));
   }
 
@@ -181,15 +219,15 @@ function startSmokeCanvas() {
     for (let i = 0; i < puffs.length; i += 1) {
       const p = puffs[i];
       p.driftPhase += p.driftSpeed;
-      p.x += p.vx + Math.sin(p.driftPhase) * 0.62;
+      p.x += p.vx + Math.sin(p.driftPhase) * 0.78;
       p.y += p.vy;
-      p.radius += 0.2;
+      p.radius += 0.26;
 
-      const lifeProgress = Math.max(0, Math.min(1, 1 - p.y / (height + 170)));
+      const lifeProgress = Math.max(0, Math.min(1, 1 - p.y / (height + 190)));
       const fadeEnvelope =
-        lifeProgress < 0.16
-          ? lifeProgress / 0.16
-          : Math.max(0, 1 - (lifeProgress - 0.52) / 0.48);
+        lifeProgress < 0.14
+          ? lifeProgress / 0.14
+          : Math.max(0, 1 - (lifeProgress - 0.58) / 0.42);
       const currentAlpha = p.alpha * fadeEnvelope;
 
       if (currentAlpha > 0.005) {
@@ -206,8 +244,8 @@ function startSmokeCanvas() {
           grad.addColorStop(0.55, `rgba(74, 14, 22, ${currentAlpha * 0.42})`);
           grad.addColorStop(1, "rgba(0, 0, 0, 0)");
         } else {
-          grad.addColorStop(0, `rgba(218, 204, 212, ${currentAlpha})`);
-          grad.addColorStop(0.55, `rgba(116, 102, 112, ${currentAlpha * 0.52})`);
+          grad.addColorStop(0, `rgba(232, 220, 228, ${currentAlpha})`);
+          grad.addColorStop(0.55, `rgba(132, 118, 128, ${currentAlpha * 0.58})`);
           grad.addColorStop(1, "rgba(0, 0, 0, 0)");
         }
 
@@ -419,7 +457,7 @@ function getCandidateImagePaths(card) {
 }
 
 function buildDarkOccultArtworkSvg(card) {
-  const icon = escapeHtml(card.icon || "✦");
+  const icon = escapeHtml(getSubtleCardIcon(card));
   const suit = card.suit || "major";
 
   const motifBySuit = {
@@ -473,7 +511,7 @@ function buildDarkOccultArtworkSvg(card) {
   `;
 }
 
-function renderCardArtworkHtml(card, isReversed) {
+function renderCardArtworkHtml(card) {
   const topIndex = getCardTopIndex(card);
   const suitLabel =
     card.arcana === "major" ? "ARCANA" : (card.suit || "").toUpperCase();
@@ -483,7 +521,7 @@ function renderCardArtworkHtml(card, isReversed) {
 
   return `
     <div class="tarot-visual-frame">
-      <div class="tarot-card-artwork ${isReversed ? "is-reversed-card" : ""}">
+      <div class="tarot-card-artwork">
         <div class="tarot-art-border">
           <div class="tarot-art-header">
             <span>${escapeHtml(topIndex)}</span>
@@ -508,7 +546,7 @@ function renderCardArtworkHtml(card, isReversed) {
 }
 
 function renderInfoIconsHtml(card) {
-  const icon = card.icon || "✦";
+  const icon = getSubtleCardIcon(card);
 
   if (card.arcana === "major") {
     const numeral = ROMAN_NUMERALS[card.number] ?? card.number;
@@ -551,18 +589,19 @@ function renderInfoIconsHtml(card) {
 }
 
 function buildSlotInnerHtml(slot, index) {
+  const displayLabel = getDisplayPositionLabel(slot.position);
   const sigilCycle = ["☽", "✦", "◈"];
   const cardSigil = sigilCycle[index % sigilCycle.length];
 
   if (!slot.drawn) {
     return `
       <div class="position-header">
-        <span class="position-label">${escapeHtml(slot.position.label)}</span>
+        <span class="position-label">${escapeHtml(displayLabel)}</span>
         <span class="position-step">0${index + 1}</span>
       </div>
       <p class="position-prompt">${escapeHtml(slot.position.prompt)}</p>
       <div class="tarot-visual-frame">
-        <div class="tarot-back" role="region" aria-label="${escapeHtml(slot.position.label)} card slot">
+        <div class="tarot-back" data-draw-index="${index}" role="region" aria-label="${escapeHtml(displayLabel)} card slot">
           <div class="tarot-back-inner">
             <span class="tarot-back-star" aria-hidden="true">${cardSigil}</span>
             <button
@@ -570,7 +609,7 @@ function buildSlotInnerHtml(slot, index) {
               class="btn-secondary draw-slot-btn"
               data-index="${index}"
             >
-              Draw ${escapeHtml(slot.position.label)}
+              Draw ${escapeHtml(displayLabel)}
             </button>
           </div>
         </div>
@@ -579,7 +618,7 @@ function buildSlotInnerHtml(slot, index) {
   }
 
   const { card, isReversed, meaning, keywords } = slot.drawn;
-  const artworkHtml = renderCardArtworkHtml(card, isReversed);
+  const artworkHtml = renderCardArtworkHtml(card);
   const iconsHtml = renderInfoIconsHtml(card);
   const keywordsHtml = keywords
     .map((kw) => `<span class="keyword-tag">${escapeHtml(kw)}</span>`)
@@ -587,7 +626,7 @@ function buildSlotInnerHtml(slot, index) {
 
   return `
     <div class="position-header">
-      <span class="position-label">${escapeHtml(slot.position.label)}</span>
+      <span class="position-label">${escapeHtml(displayLabel)}</span>
       <span class="position-step">0${index + 1}</span>
     </div>
     <p class="position-prompt">${escapeHtml(slot.position.prompt)}</p>
@@ -648,10 +687,20 @@ function escapeHtml(str) {
 
 function handleGridClick(event) {
   const btn = event.target.closest(".draw-slot-btn");
-  if (!btn) return;
-  const index = Number(btn.dataset.index);
-  if (!Number.isInteger(index)) return;
-  drawSlotAt(index);
+  if (btn) {
+    const index = Number(btn.dataset.index);
+    if (!Number.isInteger(index)) return;
+    drawSlotAt(index);
+    return;
+  }
+
+  if (window.matchMedia("(max-width: 699px)").matches) {
+    const cardBack = event.target.closest(".tarot-back[data-draw-index]");
+    if (!cardBack) return;
+    const index = Number(cardBack.dataset.drawIndex);
+    if (!Number.isInteger(index)) return;
+    drawSlotAt(index);
+  }
 }
 
 async function init() {
@@ -680,6 +729,23 @@ async function init() {
 
     setSpreadHeading(state.spread.name);
     els.spreadDescription.textContent = state.spread.description;
+
+    els.spreadInfoBtn?.addEventListener("click", openSpreadInfoModal);
+    els.closeInfoBtn?.addEventListener("click", closeSpreadInfoModal);
+    els.spreadInfoBackdrop?.addEventListener("click", (event) => {
+      if (event.target === els.spreadInfoBackdrop) {
+        closeSpreadInfoModal();
+      }
+    });
+    document.addEventListener("keydown", (event) => {
+      if (
+        event.key === "Escape" &&
+        els.spreadInfoBackdrop &&
+        !els.spreadInfoBackdrop.hidden
+      ) {
+        closeSpreadInfoModal();
+      }
+    });
 
     els.questionForm?.addEventListener("submit", handleQuestionSubmit);
     els.resetBtn.addEventListener("click", resetSpread);

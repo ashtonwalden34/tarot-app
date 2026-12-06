@@ -3,12 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Daily Tarot — Situation ☽ Action ✦ Outcome</title>
+  <title>Daily Tarot — Situation ☀ Action ☽ Fate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Horror display font (commented out for easy restore):
+  <link
+    href="https://fonts.googleapis.com/css2?family=Eater&display=swap"
+    rel="stylesheet"
+  />
+  -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet"
+  />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <div class="occult-atmosphere" aria-hidden="true">
     <div class="smoke-bank smoke-bank-void"></div>
+    <div class="smoke-bank smoke-bank-mid"></div>
     <div class="smoke-bank smoke-bank-left"></div>
     <div class="smoke-bank smoke-bank-right"></div>
     <div class="smoke-bank smoke-bank-under"></div>
@@ -21,15 +34,28 @@
   <main class="container">
     <header class="header">
       <div class="title-row">
-        <span class="crest-glyph" aria-hidden="true">☽ ✦</span>
+        <span class="crest-glyph" aria-hidden="true">⚸</span>
         <h1 id="spread-title">
-          Situation <span class="title-glyph" aria-hidden="true">✦</span> Action <span class="title-glyph" aria-hidden="true">☽</span> Outcome
+          Situation <span class="title-glyph" aria-hidden="true">☀</span> Action <span class="title-glyph" aria-hidden="true">☽</span> Fate
         </h1>
-        <span class="crest-glyph" aria-hidden="true">✦ ☾</span>
+        <span class="crest-glyph" aria-hidden="true">☀</span>
       </div>
-      <p id="spread-description" class="subtitle">
-        Peer through the veil at what lingers beneath, what compels your hand, and what waits in the dark.
-      </p>
+      <div class="subtitle-row">
+        <p id="spread-description" class="subtitle">
+          Peer through the veil at what lingers beneath, what compels your hand, and what waits in the dark.
+        </p>
+        <button
+          id="spread-info-btn"
+          type="button"
+          class="info-trigger-btn"
+          aria-label="How this spread works"
+          aria-haspopup="dialog"
+          aria-controls="spread-info-modal"
+          title="How this spread works"
+        >
+          i
+        </button>
+      </div>
     </header>
 
     <section class="top-bar" aria-label="Reading focus and draw controls">
@@ -48,10 +74,10 @@
         <button id="reset-btn" type="button" class="btn-secondary">Cleanse</button>
 
         <label class="deck-select-group" for="deck-pack-select">
-          <span class="deck-select-label">Arcana</span>
+          <span class="deck-select-label">Major Arcana</span>
           <select id="deck-pack-select" aria-label="Select arcana artwork style">
-            <option value="standard">Classic Arcana</option>
-            <option value="cats">Feline Arcana</option>
+            <option value="standard">Classic</option>
+            <option value="cats">Feline</option>
           </select>
         </label>
       </div>
@@ -60,6 +86,58 @@
     <!-- All 3 cards sit side-by-side on iPad & desktop, stacking on mobile -->
     <section id="spread-grid" class="spread-grid" aria-label="Three-card spread"></section>
   </main>
+
+  <!-- Beginner's Guide Pop-up Modal -->
+  <div
+    id="spread-info-backdrop"
+    class="info-modal-backdrop"
+    hidden
+  >
+    <div
+      id="spread-info-modal"
+      class="info-modal-card"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="spread-info-title"
+    >
+      <div class="info-modal-header">
+        <h2 id="spread-info-title" class="info-modal-title">How Situation ☀ Action ☽ Fate Works</h2>
+        <button
+          id="close-info-btn"
+          type="button"
+          class="info-modal-close"
+          aria-label="Close guide"
+        >
+          ✕
+        </button>
+      </div>
+
+      <p class="info-modal-intro">
+        This 3-card spread breaks a reading down into three straightforward stages so you can see where things stand now and where momentum is carrying you.
+      </p>
+
+      <div class="info-modal-list">
+        <div class="info-modal-item">
+          <span class="info-modal-badge">Situation</span>
+          <p>What is happening right now or shaping the background of your question—the core reality or dynamic in play.</p>
+        </div>
+
+        <div class="info-modal-item">
+          <span class="info-modal-badge">Action</span>
+          <p>What approach, mindset, or step is most helpful or active right now—how you can respond or move forward.</p>
+        </div>
+
+        <div class="info-modal-item">
+          <span class="info-modal-badge">Fate</span>
+          <p>Where things are likely heading if you stay on your current path—a glimpse of the probable trajectory rather than a fixed sentence.</p>
+        </div>
+      </div>
+
+      <p class="info-modal-tip">
+        <strong>Tip for beginners:</strong> Draw each card one at a time and sit with what it means for that spot. Click <strong>Cleanse</strong> whenever you want to clear the table and reshuffle.
+      </p>
+    </div>
+  </div>
 
   <script src="app.js" defer></script>
 </body>

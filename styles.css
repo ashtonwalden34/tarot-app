@@ -1,9 +1,9 @@
 :root {
   --bg: #000000;
   --bg-abyss: rgba(58, 12, 18, 0.14);
-  --surface: rgba(2, 1, 2, 0.88);
-  --surface-elevated: rgba(8, 5, 8, 0.9);
-  --surface-hover: rgba(16, 10, 15, 0.95);
+  --surface: rgba(2, 1, 2, 0.86);
+  --surface-elevated: rgba(8, 5, 8, 0.88);
+  --surface-hover: rgba(16, 10, 15, 0.94);
   --card-face: #020102;
   --text: #ece4e7;
   --muted: #8c7b83;
@@ -20,6 +20,13 @@
   --radius-card: 13px;
   --radius-inner: 9px;
   --radius-md: 8px;
+
+  /* Horror font stack (commented out for easy restore):
+  --font-occult-display: "Eater", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --font-occult-body: "Eater", Georgia, "Times New Roman", serif;
+  */
+  --font-occult-display: "Cinzel Decorative", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --font-occult-body: "Cormorant Garamond", Georgia, "Times New Roman", serif;
 }
 
 *,
@@ -35,10 +42,11 @@ html {
 body {
   margin: 0;
   min-height: 100dvh;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: var(--font-occult-body);
+  font-size: 1.04rem;
   background:
     radial-gradient(ellipse 90% 42% at 50% -6%, var(--bg-abyss) 0%, transparent 72%),
-    radial-gradient(circle at 50% 65%, rgba(22, 18, 22, 0.22) 0%, transparent 65%),
+    radial-gradient(circle at 50% 65%, rgba(36, 30, 36, 0.32) 0%, transparent 68%),
     var(--bg);
   color: var(--text);
   line-height: 1.45;
@@ -46,7 +54,7 @@ body {
   padding-bottom: env(safe-area-inset-bottom, 0.75rem);
 }
 
-/* Void Smoke & Momentary Surge */
+/* Dramatic Void Smoke & Momentary Surge */
 .occult-atmosphere {
   position: fixed;
   inset: 0;
@@ -67,53 +75,66 @@ body {
 .smoke-bank {
   position: absolute;
   border-radius: 50%;
-  filter: blur(38px);
+  filter: blur(34px);
   will-change: transform, opacity;
 }
 
 .smoke-bank-left {
-  left: -18%;
-  bottom: -14%;
-  width: 76vw;
-  height: 64vh;
+  left: -20%;
+  bottom: -16%;
+  width: 86vw;
+  height: 74vh;
   background:
-    radial-gradient(circle at 45% 55%, rgba(196, 184, 192, 0.28) 0%, rgba(92, 84, 92, 0.12) 50%, transparent 75%);
-  animation: bankDriftLeft 14s ease-in-out infinite alternate;
+    radial-gradient(circle at 45% 55%, rgba(216, 204, 212, 0.44) 0%, rgba(118, 106, 116, 0.22) 52%, transparent 76%);
+  animation: bankDriftLeft 13s ease-in-out infinite alternate;
 }
 
 .smoke-bank-right {
-  right: -18%;
-  bottom: -14%;
-  width: 78vw;
-  height: 66vh;
+  right: -20%;
+  bottom: -16%;
+  width: 88vw;
+  height: 76vh;
   background:
-    radial-gradient(circle at 55% 55%, rgba(188, 176, 184, 0.26) 0%, rgba(86, 78, 86, 0.11) 52%, transparent 75%);
-  animation: bankDriftRight 17s ease-in-out infinite alternate-reverse;
+    radial-gradient(circle at 55% 55%, rgba(210, 198, 206, 0.42) 0%, rgba(112, 100, 110, 0.2) 54%, transparent 76%);
+  animation: bankDriftRight 16s ease-in-out infinite alternate-reverse;
+}
+
+.smoke-bank-mid {
+  left: -10%;
+  right: -10%;
+  top: 22%;
+  height: 54vh;
+  border-radius: 46%;
+  filter: blur(36px);
+  background:
+    radial-gradient(ellipse 48% 80% at 28% 50%, rgba(196, 184, 192, 0.26) 0%, transparent 72%),
+    radial-gradient(ellipse 52% 85% at 72% 55%, rgba(196, 184, 192, 0.25) 0%, transparent 74%);
+  animation: midVeilDrift 14s ease-in-out infinite alternate;
 }
 
 /* Heavy billowing mist rolling below the cards */
 .smoke-bank-under {
-  left: -12%;
-  right: -12%;
+  left: -14%;
+  right: -14%;
   bottom: -18%;
-  height: 44vh;
+  height: 52vh;
   border-radius: 45%;
-  filter: blur(30px);
+  filter: blur(28px);
   background:
-    radial-gradient(ellipse 46% 85% at 24% 72%, rgba(206, 194, 202, 0.3) 0%, transparent 72%),
-    radial-gradient(ellipse 52% 90% at 52% 82%, rgba(125, 112, 120, 0.24) 0%, transparent 74%),
-    radial-gradient(ellipse 46% 85% at 78% 72%, rgba(206, 194, 202, 0.28) 0%, transparent 72%);
-  animation: underCardsPlume 12s ease-in-out infinite alternate;
+    radial-gradient(ellipse 48% 85% at 22% 72%, rgba(224, 212, 220, 0.46) 0%, transparent 72%),
+    radial-gradient(ellipse 54% 92% at 50% 80%, rgba(146, 132, 142, 0.36) 0%, transparent 74%),
+    radial-gradient(ellipse 48% 85% at 78% 72%, rgba(224, 212, 220, 0.44) 0%, transparent 72%);
+  animation: underCardsPlume 11s ease-in-out infinite alternate;
 }
 
 .smoke-bank-void {
-  left: 8%;
+  left: 6%;
   top: -20%;
-  width: 84vw;
-  height: 46vh;
+  width: 88vw;
+  height: 52vh;
   background:
-    radial-gradient(ellipse at 50% 40%, rgba(138, 124, 134, 0.16) 0%, rgba(42, 34, 40, 0.08) 54%, transparent 75%);
-  animation: bankDriftTop 15s ease-in-out infinite alternate;
+    radial-gradient(ellipse at 50% 42%, rgba(168, 154, 164, 0.26) 0%, rgba(62, 52, 60, 0.12) 56%, transparent 76%);
+  animation: bankDriftTop 14s ease-in-out infinite alternate;
 }
 
 /* Momentary full-screen smoke surge on draw/cast */
@@ -124,15 +145,15 @@ body {
   opacity: 0;
   pointer-events: none;
   background:
-    radial-gradient(circle at 25% 35%, rgba(216, 202, 210, 0.32) 0%, transparent 52%),
-    radial-gradient(circle at 75% 40%, rgba(204, 190, 198, 0.3) 0%, transparent 54%),
-    radial-gradient(circle at 50% 65%, rgba(140, 124, 134, 0.32) 0%, transparent 58%),
-    radial-gradient(circle at 50% 30%, rgba(186, 172, 180, 0.24) 0%, transparent 62%);
-  filter: blur(26px);
+    radial-gradient(circle at 25% 35%, rgba(226, 214, 222, 0.44) 0%, transparent 54%),
+    radial-gradient(circle at 75% 40%, rgba(216, 204, 212, 0.42) 0%, transparent 56%),
+    radial-gradient(circle at 50% 65%, rgba(162, 148, 158, 0.42) 0%, transparent 60%),
+    radial-gradient(circle at 50% 30%, rgba(204, 192, 200, 0.34) 0%, transparent 64%);
+  filter: blur(24px);
 }
 
 body.smoke-surging .smoke-surge-veil {
-  animation: fullScreenSmokeSurge 1.15s cubic-bezier(0.18, 0.85, 0.32, 1) forwards;
+  animation: fullScreenSmokeSurge 1.25s cubic-bezier(0.18, 0.85, 0.32, 1) forwards;
 }
 
 .ritual-sigil-ring {
@@ -143,11 +164,11 @@ body.smoke-surging .smoke-surge-veil {
   aspect-ratio: 1 / 1;
   transform: translate(-50%, -50%);
   border-radius: 50%;
-  border: 1px dashed rgba(204, 188, 196, 0.14);
+  border: 1px dashed rgba(204, 188, 196, 0.16);
   box-shadow:
-    inset 0 0 70px rgba(255, 255, 255, 0.03),
-    0 0 0 28px rgba(236, 228, 231, 0.02);
-  opacity: 0.72;
+    inset 0 0 70px rgba(255, 255, 255, 0.04),
+    0 0 0 28px rgba(236, 228, 231, 0.025);
+  opacity: 0.76;
   animation: slowRitualTurn 90s linear infinite;
 }
 
@@ -163,7 +184,7 @@ body.smoke-surging .smoke-surge-veil {
   content: "";
   position: absolute;
   inset: 18%;
-  border: 1px solid rgba(204, 188, 196, 0.1);
+  border: 1px solid rgba(204, 188, 196, 0.11);
   transform: rotate(45deg);
 }
 
@@ -171,8 +192,8 @@ body.smoke-surging .smoke-surge-veil {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 50% 45%, transparent 34%, #000000 100%),
-    linear-gradient(180deg, #000000 0%, transparent 14%, transparent 84%, #000000 100%);
+    radial-gradient(circle at 50% 45%, transparent 38%, #000000 100%),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.78) 0%, transparent 14%, transparent 86%, rgba(0, 0, 0, 0.82) 100%);
 }
 
 @keyframes fullScreenSmokeSurge {
@@ -181,55 +202,66 @@ body.smoke-surging .smoke-surge-veil {
     transform: scale(0.92) translateY(18px);
   }
   32% {
-    opacity: 0.92;
-    transform: scale(1.04) translateY(-6px);
+    opacity: 0.96;
+    transform: scale(1.05) translateY(-6px);
   }
   100% {
     opacity: 0;
-    transform: scale(1.14) translateY(-28px);
+    transform: scale(1.16) translateY(-28px);
+  }
+}
+
+@keyframes midVeilDrift {
+  0% {
+    transform: translate3d(-6%, -10px, 0) scale(0.96);
+    opacity: 0.65;
+  }
+  100% {
+    transform: translate3d(6%, 12px, 0) scale(1.08);
+    opacity: 1;
   }
 }
 
 @keyframes underCardsPlume {
   0% {
-    transform: translate3d(-4%, 6px, 0) scale(0.97);
-    opacity: 0.72;
+    transform: translate3d(-5%, 8px, 0) scale(0.96);
+    opacity: 0.78;
   }
   100% {
-    transform: translate3d(4%, -8px, 0) scale(1.06);
+    transform: translate3d(5%, -10px, 0) scale(1.08);
     opacity: 1;
   }
 }
 
 @keyframes bankDriftLeft {
   0% {
-    transform: translate3d(-5%, 4%, 0) scale(0.95);
-    opacity: 0.75;
+    transform: translate3d(-6%, 5%, 0) scale(0.95);
+    opacity: 0.78;
   }
   100% {
-    transform: translate3d(7%, -5%, 0) scale(1.12);
+    transform: translate3d(8%, -6%, 0) scale(1.14);
     opacity: 1;
   }
 }
 
 @keyframes bankDriftRight {
   0% {
-    transform: translate3d(5%, 4%, 0) scale(1.06);
-    opacity: 0.72;
+    transform: translate3d(6%, 5%, 0) scale(1.08);
+    opacity: 0.75;
   }
   100% {
-    transform: translate3d(-7%, -5%, 0) scale(0.95);
+    transform: translate3d(-8%, -6%, 0) scale(0.95);
     opacity: 1;
   }
 }
 
 @keyframes bankDriftTop {
   0% {
-    transform: translate3d(-5%, -2%, 0) scaleX(0.96);
-    opacity: 0.76;
+    transform: translate3d(-6%, -2%, 0) scaleX(0.96);
+    opacity: 0.8;
   }
   100% {
-    transform: translate3d(5%, 3%, 0) scaleX(1.08);
+    transform: translate3d(6%, 4%, 0) scaleX(1.1);
     opacity: 1;
   }
 }
@@ -320,6 +352,17 @@ body.smoke-surging .smoke-surge-veil {
   }
 }
 
+@keyframes modalPopIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -341,10 +384,10 @@ body.smoke-surging .smoke-surge-veil {
   padding: clamp(0.6rem, 1.8vw, 1.05rem) clamp(0.75rem, 2vw, 1.5rem) 2.25rem;
 }
 
-/* Minimal Gothic Header */
+/* Gothic Occult Header */
 .header {
   text-align: center;
-  margin-bottom: 0.55rem;
+  margin-bottom: 0.65rem;
 }
 
 .title-row {
@@ -361,8 +404,7 @@ body.smoke-surging .smoke-surge-veil {
 }
 
 .crest-glyph {
-  font-size: 0.92rem;
-  letter-spacing: 0.2em;
+  font-size: 0.98rem;
 }
 
 .title-glyph {
@@ -373,38 +415,75 @@ body.smoke-surging .smoke-surge-veil {
 
 .header h1 {
   margin: 0;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(1.3rem, 3vw, 1.85rem);
-  font-weight: 600;
-  letter-spacing: 0.04em;
+  font-family: var(--font-occult-display);
+  font-size: clamp(1.22rem, 2.85vw, 1.72rem);
+  font-weight: 700;
+  letter-spacing: 0.05em;
   color: var(--text);
   animation: horrorFlicker 8.5s ease-in-out infinite;
 }
 
+.subtitle-row {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  margin-top: 0.22rem;
+  max-width: 68ch;
+}
+
 .subtitle {
-  margin: 0.18rem auto 0;
-  max-width: 64ch;
-  font-size: clamp(0.8rem, 1.45vw, 0.88rem);
+  margin: 0;
+  font-family: var(--font-occult-body);
+  font-style: italic;
+  font-size: clamp(0.92rem, 1.55vw, 1.02rem);
   color: var(--muted);
 }
 
-/* Compact Question + Controls Bar */
-.top-bar {
-  display: flex;
-  flex-wrap: wrap;
+.info-trigger-btn {
+  flex-shrink: 0;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.45rem 0.7rem;
-  max-width: 1020px;
-  margin: 0 auto 0.75rem;
+  width: 21px;
+  height: 21px;
+  min-height: 21px;
+  padding: 0;
+  border-radius: 999px;
+  font-family: var(--font-occult-display);
+  font-size: 0.74rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--text);
+  background: rgba(8, 4, 8, 0.92);
+  border: 1px solid rgba(168, 28, 46, 0.45);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.85);
+}
+
+.info-trigger-btn:hover {
+  color: #ffffff;
+  border-color: var(--crimson-bright);
+  background: rgba(34, 8, 14, 0.95);
+  box-shadow: 0 0 14px var(--crimson-glow);
+}
+
+/* Stacked Question Altar Above Controls Row */
+.top-bar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  max-width: 680px;
+  margin: 0 auto 0.85rem;
 }
 
 .void-question-form {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  gap: 0.4rem;
-  flex: 1 1 250px;
-  max-width: 360px;
+  gap: 0.45rem;
+  width: 100%;
+  max-width: 480px;
 }
 
 .void-question-form.is-vanishing {
@@ -419,39 +498,51 @@ body.smoke-surging .smoke-surge-veil {
 .void-question-form input {
   flex: 1;
   min-width: 0;
-  min-height: 36px;
-  padding: 0.4rem 0.78rem;
-  font-size: 0.86rem;
+  min-height: 40px;
+  padding: 0.48rem 0.9rem;
+  font-family: var(--font-occult-body);
+  font-size: 1.02rem;
   color: var(--text);
-  background: #000000;
-  border: 1px solid var(--border);
+  background: rgba(6, 3, 6, 0.95);
+  border: 1px solid var(--crimson-border);
   border-radius: var(--radius-md);
   outline: none;
-  box-shadow: inset 0 2px 10px #000000;
+  box-shadow:
+    inset 0 2px 12px #000000,
+    0 0 18px rgba(122, 19, 32, 0.2);
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .void-question-form input::placeholder {
-  color: rgba(140, 123, 131, 0.58);
+  color: rgba(168, 148, 158, 0.68);
+  font-style: italic;
 }
 
 .void-question-form input:focus {
-  border-color: var(--crimson-border);
+  border-color: var(--crimson-bright);
   box-shadow:
-    inset 0 2px 10px #000000,
-    0 0 0 3px var(--crimson-soft);
+    inset 0 2px 12px #000000,
+    0 0 0 3px var(--crimson-soft),
+    0 0 22px var(--crimson-glow);
 }
 
 .btn-void {
-  background: linear-gradient(180deg, #5e0d18 0%, #0d0002 100%);
+  min-height: 40px;
+  padding: 0.48rem 1.05rem;
+  font-family: var(--font-occult-display);
+  font-size: 0.84rem;
+  letter-spacing: 0.08em;
+  background: linear-gradient(180deg, #75111e 0%, #170103 100%);
   color: var(--text);
-  border: 1px solid var(--crimson-border);
-  box-shadow: 0 0 14px rgba(0, 0, 0, 0.85);
+  border: 1px solid var(--crimson-bright);
+  box-shadow:
+    0 4px 16px #000000,
+    0 0 16px var(--crimson-glow);
 }
 
 .btn-void:hover {
-  background: linear-gradient(180deg, #7a1320 0%, #1c0104 100%);
-  border-color: var(--crimson-bright);
+  background: linear-gradient(180deg, #911626 0%, #260105 100%);
+  border-color: #df2d42;
 }
 
 .controls {
@@ -463,13 +554,14 @@ body.smoke-surging .smoke-surge-veil {
 }
 
 button {
-  font-family: inherit;
-  font-size: 0.84rem;
+  font-family: var(--font-occult-body);
+  font-size: 0.96rem;
   font-weight: 600;
   min-height: 36px;
   padding: 0.38rem 0.9rem;
   border-radius: var(--radius-md);
   cursor: pointer;
+  touch-action: manipulation;
   transition:
     transform 0.16s ease,
     background-color 0.2s ease,
@@ -483,37 +575,53 @@ button:active {
 }
 
 .btn-secondary {
-  background: #000000;
-  color: var(--muted);
-  border: 1px solid var(--border);
+  font-family: var(--font-occult-display);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  background: rgba(10, 5, 10, 0.94);
+  color: var(--text);
+  border: 1px solid rgba(236, 228, 231, 0.24);
+  box-shadow:
+    0 4px 14px #000000,
+    0 0 12px rgba(122, 19, 32, 0.22);
 }
 
 .btn-secondary:hover {
-  color: var(--text);
-  background: var(--surface-hover);
-  border-color: var(--crimson-border);
+  color: #ffffff;
+  background: rgba(28, 9, 17, 0.96);
+  border-color: var(--crimson-bright);
+  box-shadow:
+    0 4px 16px #000000,
+    0 0 16px var(--crimson-glow);
 }
 
 /* Arcana Pack Selector */
 .deck-select-group {
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
+  gap: 0.45rem;
   min-height: 36px;
-  padding: 0 0.58rem;
-  background: #000000;
-  border: 1px solid var(--border);
+  padding: 0 0.62rem;
+  background: rgba(10, 5, 10, 0.94);
+  border: 1px solid rgba(236, 228, 231, 0.24);
   border-radius: var(--radius-md);
-  transition: border-color 0.2s ease;
+  box-shadow:
+    0 4px 14px #000000,
+    0 0 12px rgba(122, 19, 32, 0.22);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .deck-select-group:hover,
 .deck-select-group:focus-within {
-  border-color: var(--crimson-border);
+  border-color: var(--crimson-bright);
+  box-shadow:
+    0 4px 16px #000000,
+    0 0 16px var(--crimson-glow);
 }
 
 .deck-select-label {
-  font-size: 0.68rem;
+  font-family: var(--font-occult-display);
+  font-size: 0.66rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -521,8 +629,8 @@ button:active {
 }
 
 .deck-select-group select {
-  font-family: inherit;
-  font-size: 0.83rem;
+  font-family: var(--font-occult-body);
+  font-size: 0.96rem;
   font-weight: 600;
   color: var(--text);
   background: transparent;
@@ -587,16 +695,17 @@ button:active {
 }
 
 .position-label {
+  font-family: var(--font-occult-display);
   font-size: 0.7rem;
   text-transform: uppercase;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.15em;
   color: var(--crimson-bright);
   font-weight: 700;
 }
 
 .position-step {
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 0.76rem;
+  font-family: var(--font-occult-display);
+  font-size: 0.74rem;
   color: rgba(196, 37, 56, 0.58);
 }
 
@@ -604,7 +713,8 @@ button:active {
   margin: 0;
   max-height: 4.5rem;
   overflow: hidden;
-  font-size: 0.8rem;
+  font-family: var(--font-occult-body);
+  font-size: 0.94rem;
   line-height: 1.35;
   color: var(--muted);
 }
@@ -690,7 +800,9 @@ button:active {
   max-width: 152px;
   min-height: 34px;
   padding: 0.38rem 0.65rem;
-  font-size: 0.78rem;
+  font-family: var(--font-occult-display);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
   border-color: rgba(168, 28, 46, 0.42);
   color: var(--text);
   background: #000000;
@@ -702,7 +814,7 @@ button:active {
   color: #fff;
 }
 
-/* Illustrated Tarot Card Front (Rotates 180deg Upside-Down When Reversed) */
+/* Illustrated Tarot Card Front */
 .tarot-card-artwork {
   width: 100%;
   height: 100%;
@@ -720,38 +832,19 @@ button:active {
   transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.tarot-card-artwork.is-reversed-card {
-  transform: rotate(180deg);
-}
-
 .card-slot.is-flipping .tarot-card-artwork {
   backface-visibility: hidden;
-  animation: cardRevealUpright 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: cardReveal 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-.card-slot.is-flipping .tarot-card-artwork.is-reversed-card {
-  animation: cardRevealReversed 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-@keyframes cardRevealUpright {
+@keyframes cardReveal {
   0% {
     opacity: 0;
-    transform: rotateY(-65deg) rotate(0deg);
+    transform: rotateY(-65deg);
   }
   100% {
     opacity: 1;
-    transform: rotateY(0deg) rotate(0deg);
-  }
-}
-
-@keyframes cardRevealReversed {
-  0% {
-    opacity: 0;
-    transform: rotateY(-65deg) rotate(180deg);
-  }
-  100% {
-    opacity: 1;
-    transform: rotateY(0deg) rotate(180deg);
+    transform: rotateY(0deg);
   }
 }
 
@@ -772,8 +865,8 @@ button:active {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 0.68rem;
+  font-family: var(--font-occult-display);
+  font-size: 0.65rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   color: var(--crimson-bright);
@@ -809,10 +902,10 @@ body[data-deck="cats"] .tarot-art-canvas img {
 
 .tarot-art-banner {
   text-align: center;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 0.68rem;
+  font-family: var(--font-occult-display);
+  font-size: 0.64rem;
   font-weight: 700;
-  letter-spacing: 0.07em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--text);
   padding: 0.2rem 0.28rem;
@@ -858,18 +951,19 @@ body[data-deck="cats"] .tarot-art-canvas img {
 
 .card-name {
   margin: 0;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 1.02rem;
-  font-weight: 600;
-  line-height: 1.2;
+  font-family: var(--font-occult-display);
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.24;
   color: var(--text);
 }
 
 .orientation-badge {
   flex-shrink: 0;
-  font-size: 0.65rem;
+  font-family: var(--font-occult-display);
+  font-size: 0.62rem;
   font-weight: 700;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   padding: 0.16rem 0.48rem;
   border-radius: 999px;
@@ -884,43 +978,42 @@ body[data-deck="cats"] .tarot-art-canvas img {
   border-color: rgba(214, 106, 72, 0.45);
 }
 
-/* Icons Row Inside Info Box */
+/* Subtle, Unboxed Pip Strip Inside Info Box */
 .info-icons-row {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 0.24rem 0.32rem;
-  padding: 0.34rem 0.45rem;
-  border-radius: var(--radius-md);
-  background: #000000;
-  border: 1px solid rgba(236, 228, 231, 0.06);
+  gap: 0.2rem 0.28rem;
+  padding: 0.12rem 0.25rem;
+  color: var(--muted);
+  opacity: 0.62;
 }
 
 .pip-item {
-  font-size: 0.85rem;
+  font-size: 0.78rem;
   line-height: 1;
 }
 
 .info-icons-row.count-9 .pip-item,
 .info-icons-row.count-10 .pip-item {
-  font-size: 0.78rem;
+  font-size: 0.72rem;
 }
 
 .ace-pip {
-  font-size: 1.25rem;
+  font-size: 1.05rem;
   line-height: 1;
 }
 
 .info-icons-emblem {
   display: inline-flex;
   align-items: center;
-  gap: 0.35rem;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 0.7rem;
+  gap: 0.3rem;
+  font-family: var(--font-occult-display);
+  font-size: 0.62rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--crimson-bright);
+  color: var(--muted);
   font-weight: 700;
 }
 
@@ -932,8 +1025,10 @@ body[data-deck="cats"] .tarot-art-canvas img {
 }
 
 .keyword-tag {
-  font-size: 0.68rem;
-  padding: 0.12rem 0.44rem;
+  font-family: var(--font-occult-body);
+  font-style: italic;
+  font-size: 0.86rem;
+  padding: 0.06rem 0.48rem;
   border-radius: 999px;
   background: rgba(122, 19, 32, 0.12);
   border: 1px solid rgba(122, 19, 32, 0.24);
@@ -945,23 +1040,205 @@ body[data-deck="cats"] .tarot-art-canvas img {
   padding-top: 0.34rem;
   border-top: 1px solid rgba(236, 228, 231, 0.06);
   color: var(--text);
-  font-size: 0.85rem;
+  font-family: var(--font-occult-body);
+  font-size: 0.98rem;
+  line-height: 1.44;
+}
+
+/* Beginner Guide Pop-up Modal */
+.info-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.82);
+  backdrop-filter: blur(4px);
+}
+
+.info-modal-backdrop[hidden] {
+  display: none;
+}
+
+.info-modal-card {
+  width: 100%;
+  max-width: 520px;
+  max-height: 88dvh;
+  overflow-y: auto;
+  background:
+    radial-gradient(ellipse 90% 35% at 50% 0%, rgba(122, 19, 32, 0.18) 0%, transparent 72%),
+    linear-gradient(180deg, #10080e 0%, #040204 100%);
+  border: 1px solid var(--crimson-border);
+  border-radius: var(--radius-card);
+  padding: 1.1rem 1.2rem;
+  box-shadow: 0 30px 75px #000000;
+  animation: modalPopIn 0.22s ease-out both;
+}
+
+.info-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.info-modal-title {
+  margin: 0;
+  font-family: var(--font-occult-display);
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.info-modal-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  min-height: 30px;
+  padding: 0;
+  border-radius: var(--radius-md);
+  background: #000000;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.info-modal-close:hover {
+  color: #ffffff;
+  border-color: var(--crimson-border);
+}
+
+.info-modal-intro {
+  margin: 0.75rem 0 0.85rem;
+  font-size: 0.98rem;
+  color: var(--text);
   line-height: 1.48;
 }
 
-/* Mobile Refinements (< 700px stacks vertically) */
+.info-modal-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.info-modal-item {
+  background: rgba(0, 0, 0, 0.68);
+  border: 1px solid rgba(122, 19, 32, 0.25);
+  border-radius: var(--radius-inner);
+  padding: 0.65rem 0.78rem;
+}
+
+.info-modal-badge {
+  display: inline-block;
+  font-family: var(--font-occult-display);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--crimson-bright);
+  margin-bottom: 0.25rem;
+}
+
+.info-modal-item p {
+  margin: 0;
+  font-size: 0.96rem;
+  color: var(--muted);
+  line-height: 1.42;
+}
+
+.info-modal-tip {
+  margin: 0.85rem 0 0;
+  padding-top: 0.65rem;
+  border-top: 1px solid rgba(236, 228, 231, 0.08);
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+.info-modal-tip strong {
+  color: var(--text);
+}
+
+/* Mobile Refinements (< 700px stacks vertically & enlarges touch areas) */
 @media (max-width: 699px) {
   .void-question-form {
     max-width: 100%;
-    flex-basis: 100%;
+    gap: 0.55rem;
+  }
+
+  .void-question-form input {
+    min-height: 46px;
+    padding: 0.6rem 0.95rem;
+    font-size: 1rem;
+  }
+
+  .btn-void {
+    min-height: 46px;
+    padding: 0.6rem 1.15rem;
+  }
+
+  .controls {
+    width: 100%;
+    gap: 0.55rem 0.7rem;
+  }
+
+  .btn-secondary {
+    min-height: 44px;
+    padding: 0.55rem 1.05rem;
+    font-size: 0.82rem;
+  }
+
+  .deck-select-group {
+    min-height: 44px;
+    padding: 0 0.75rem;
+  }
+
+  .deck-select-group select {
+    min-height: 44px;
+    font-size: 1rem;
+  }
+
+  .info-trigger-btn {
+    width: 32px;
+    height: 32px;
+    min-height: 32px;
+    font-size: 0.82rem;
+  }
+
+  .info-modal-close {
+    width: 40px;
+    height: 40px;
+    min-height: 40px;
   }
 
   .card-slot {
-    padding: 0.8rem;
+    padding: 0.9rem;
+    gap: 0.65rem;
   }
 
   .tarot-visual-frame {
-    max-width: 185px;
+    max-width: 230px;
+  }
+
+  .card-slot.is-empty .tarot-back {
+    cursor: pointer;
+  }
+
+  .card-slot.is-empty .tarot-back-inner {
+    padding: 0.9rem;
+    gap: 0.9rem;
+  }
+
+  .draw-slot-btn {
+    width: 100%;
+    max-width: none;
+    min-height: 46px;
+    padding: 0.62rem 0.85rem;
+    font-size: 0.78rem;
   }
 }
 
