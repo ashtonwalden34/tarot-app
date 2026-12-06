@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Tarot — Situation / Action / Outcome</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1 id="spread-title">Situation / Action / Outcome</h1>
+      <p id="spread-description" class="subtitle">
+        Draw three cards for clarity on where things stand, what to do next, and where the path leads.
+      </p>
+    </header>
+
+    <section class="intention-box" aria-label="Reading focus">
+      <label for="question-input" class="sr-only">Focus or question (optional)</label>
+      <input
+        id="question-input"
+        type="text"
+        placeholder="Optional: Enter a question or focus before drawing..."
+        autocomplete="off"
+      />
+    </section>
+
+    <section class="controls" aria-label="Draw controls">
+      <button id="draw-all-btn" type="button" class="btn-primary">Draw All 3 Cards</button>
+      <button id="reset-btn" type="button" class="btn-secondary">Reset Spread</button>
+      <label class="toggle">
+        <input id="reversals-toggle" type="checkbox" checked />
+        <span>Allow reversed cards</span>
+      </label>
+    </section>
+
+    <section id="status-message" class="status" role="status" aria-live="polite"></section>
+
+    <!-- Each position slot (Situation, Action, Outcome) renders here with its own "Draw Card" button -->
+    <section id="spread-grid" class="spread-grid" aria-label="Three-card spread"></section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

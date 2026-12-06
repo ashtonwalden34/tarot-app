@@ -4,7 +4,7 @@
     "name": "Standard 78-Card Tarot",
     "tradition": "rider-waite-smith",
     "cardCount": 78,
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "cards": [
     {
@@ -20,16 +20,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "You are standing at the start of a fresh chapter with open space and few rigid rules yet.",
-            "reversed": "You may be holding back out of fear or jumping in before checking obvious risks."
+            "upright": "You are standing at the start of a fresh chapter with wide-open space and few rigid rules yet. Whether in a relationship, creative project, or daily routine, novelty and curiosity are setting the tone.",
+            "reversed": "You may be holding back out of fear of the unknown or jumping in before checking obvious risks. A choice or transition feels either overly hesitant or rushed without groundwork."
           },
           "action": {
-            "upright": "Take a curious, low-ego first step and stay open to learning as you go.",
-            "reversed": "Pause to look before leaping, or stop overthinking a harmless first step."
+            "upright": "Take a curious, low-ego first step and stay open to learning as you go. Treat uncertainty as room to explore rather than a reason to stall.",
+            "reversed": "Pause to look before leaping, or stop overthinking a harmless first step. Ground your enthusiasm with basic practical checks while still letting yourself move."
           },
           "outcome": {
-            "upright": "Things point toward a new beginning, discovery, or unexpected opportunity.",
-            "reversed": "Expect a rocky start, missed details, or a detour that forces a reset."
+            "upright": "Things point toward a new beginning, discovery, or unexpected opportunity. A lighter, more adaptable approach opens doors you couldn't have planned in advance.",
+            "reversed": "Expect a rocky start, missed details, or a detour that forces a reset. What starts off-balance can still teach you something valuable if you adjust early."
           }
         }
       }
@@ -47,16 +47,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "You already have the core tools, skills, and agency needed to shape this situation.",
-            "reversed": "Your energy is scattered across too many threads, or someone is bending the truth."
+            "upright": "You already have the core tools, skills, and agency needed to shape this situation. What happens next depends heavily on how clearly you direct your attention and effort.",
+            "reversed": "Your energy is scattered across too many threads, self-doubt is undermining your skill, or someone is bending the truth. Potential is there, but focus or honesty is off."
           },
           "action": {
-            "upright": "Choose one clear intention and put your practical skills to work deliberately.",
-            "reversed": "Drop gimmicks and distractions; align your actions with honest, concrete priorities."
+            "upright": "Choose one clear intention and put your practical skills to work deliberately. Speak plainly, use what is already in your hands, and back ideas with concrete action.",
+            "reversed": "Drop gimmicks, distractions, and people-pleasing; align your actions with honest, concrete priorities. Re-center on what you can genuinely control today."
           },
           "outcome": {
-            "upright": "Focused execution turns potential into tangible results.",
-            "reversed": "Results stall due to mixed signals, hesitation, or misapplied effort."
+            "upright": "Focused execution turns raw potential into tangible results. Clear intent and steady follow-through give you real traction.",
+            "reversed": "Results stall due to mixed signals, hesitation, or misapplied effort. Progress waits until your focus and motives are squared away."
           }
         }
       }
@@ -74,16 +74,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Key information is quiet, beneath the surface, or best understood through intuition.",
-            "reversed": "Noise, secrecy, or self-doubt is drowning out what you already sense inside."
+            "upright": "Key information is quiet, beneath the surface, or best understood through intuition. Not everything needs to be analyzed or announced right now for you to sense what is true.",
+            "reversed": "Outside noise, secrecy, or self-doubt is drowning out what you already sense inside. You may be ignoring a quiet hunch or missing unspoken context."
           },
           "action": {
-            "upright": "Step back, listen to your gut, and wait for clarity rather than forcing answers.",
-            "reversed": "Quiet outside distractions and check whether you are hiding from an obvious truth."
+            "upright": "Step back, listen to your gut, and wait for clarity rather than forcing answers. Give yourself quiet space to observe patterns before making a move.",
+            "reversed": "Quiet outside distractions and check whether you are hiding from an obvious truth. Separate anxious guessing from calm inner knowing."
           },
           "outcome": {
-            "upright": "Quiet discernment leads to clear insight and well-timed alignment.",
-            "reversed": "Hidden factors or rushed judgment keep the picture incomplete for now."
+            "upright": "Quiet discernment leads to clear insight and well-timed alignment. The right answer surfaces naturally when you stop forcing it.",
+            "reversed": "Hidden factors or rushed judgment keep the picture incomplete for now. Rushing ahead before clarity arrives risks misreading the room."
           }
         }
       }
@@ -101,16 +101,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "The environment supports growth, creativity, comfort, and steady care.",
-            "reversed": "Care feels depleted, lopsided, or stuck because needs are being ignored."
+            "upright": "The environment supports growth, creativity, comfort, and steady care. Whether in work, relationships, or self-care, conditions favor organic development.",
+            "reversed": "Care feels depleted, lopsided, or stuck because basic needs are being ignored. You or someone else may be over-functioning or letting a good thing go untended."
           },
           "action": {
-            "upright": "Tend to what you want to grow with patience, warmth, and sensory care.",
-            "reversed": "Replenish your own energy and stop over-functioning for things that need space."
+            "upright": "Tend to what you want to grow with patience, warmth, and sensory care. Nourish your energy, your creative ideas, and the people or habits that matter.",
+            "reversed": "Replenish your own energy and stop over-functioning for things that need space. Return to basics—rest, boundaries, and simple care."
           },
           "outcome": {
-            "upright": "Things ripen into warmth, creative output, or lasting abundance.",
-            "reversed": "Growth slows down until balance and self-care are restored."
+            "upright": "Things ripen into warmth, creative output, or lasting abundance. Steady nurturing pays off in tangible comfort and growth.",
+            "reversed": "Growth slows down until balance and self-care are restored. Neglect or burnout holds back the full return."
           }
         }
       }
@@ -128,16 +128,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Rules, boundaries, leadership, or clear structure define how things operate here.",
-            "reversed": "Either there is too little structure or someone is enforcing rigid control."
+            "upright": "Rules, boundaries, leadership, or clear structure define how things operate here. Stability and accountability are front and center.",
+            "reversed": "Either there is too little structure causing drift or someone is enforcing rigid control. Power dynamics or disorganized routines are creating friction."
           },
           "action": {
-            "upright": "Set clear boundaries, build a practical plan, and own your responsibilities.",
-            "reversed": "Loosen brittle control or stop winging it—build sustainable order without force."
+            "upright": "Set clear boundaries, build a practical plan, and own your responsibilities. Bring calm order to messy commitments and stand firm on non-negotiables.",
+            "reversed": "Loosen brittle control or stop winging it—build sustainable order without force. Aim for firm structure that still leaves room to breathe."
           },
           "outcome": {
-            "upright": "Stability, order, and reliable footing emerge from disciplined follow-through.",
-            "reversed": "Friction or disorder persists until rules become fair and workable."
+            "upright": "Stability, order, and reliable footing emerge from disciplined follow-through. A clear framework helps the situation hold steady.",
+            "reversed": "Friction or disorder persists until rules become fair and workable. Too much rigidity or too little structure keeps things strained."
           }
         }
       }
@@ -155,16 +155,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Established norms, institutions, mentorship, or shared principles shape this space.",
-            "reversed": "Outdated rules or social expectations feel constraining or misaligned with reality."
+            "upright": "Established norms, institutions, mentorship, or shared principles shape this space. Proven methods and clear expectations play a central role.",
+            "reversed": "Outdated rules or social expectations feel constraining or misaligned with reality. You may feel pressured to conform or ready to question standard advice."
           },
           "action": {
-            "upright": "Learn the fundamentals, seek seasoned guidance, or honor commitments that matter.",
-            "reversed": "Question inherited assumptions and find a method that fits your actual values."
+            "upright": "Learn the fundamentals, seek seasoned guidance, or honor commitments that matter. Rely on tested wisdom and clear agreements rather than reinventing everything.",
+            "reversed": "Question inherited assumptions and find a method that fits your actual values. Don't follow a rule blindly if it no longer serves the situation."
           },
           "outcome": {
-            "upright": "You gain grounding through proven methods, community, or sound advice.",
-            "reversed": "You break away from convention—for better or worse—to forge your own standard."
+            "upright": "You gain grounding through proven methods, community, or sound advice. Respecting core principles brings steady alignment.",
+            "reversed": "You break away from convention—for better or worse—to forge your own standard. Moving off-script brings freedom if grounded in real values."
           }
         }
       }
@@ -182,16 +182,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Mutual connection, harmony, or a meaningful values-based choice is at the center.",
-            "reversed": "There is a rift, mixed commitment, or inner conflict over what you truly want."
+            "upright": "Mutual connection, harmony, or a meaningful values-based choice is at the center. This can apply to a close relationship or to choosing what truly fits who you are.",
+            "reversed": "There is a rift, mixed commitment, or inner conflict over what you truly want. Actions and core values may be pulling in different directions."
           },
           "action": {
-            "upright": "Choose what aligns with your deepest values and communicate openly.",
-            "reversed": "Address unspoken friction and stop straddling two conflicting choices."
+            "upright": "Choose what aligns with your deepest values and communicate openly. Make a wholehearted choice rather than a half-hearted compromise.",
+            "reversed": "Address unspoken friction and stop straddling two conflicting choices. Get honest with yourself about what you actually value before committing."
           },
           "outcome": {
-            "upright": "Stronger alignment, genuine partnership, or a wholehearted decision takes root.",
-            "reversed": "Continued hesitation or misalignment creates strain until a real choice is made."
+            "upright": "Stronger alignment, genuine partnership, or a wholehearted decision takes root. Choices made from authenticity create lasting harmony.",
+            "reversed": "Continued hesitation or misalignment creates strain until a real choice is made. Avoiding the decision keeps tension alive."
           }
         }
       }
@@ -209,16 +209,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Strong forward drive is available once competing pulls are steered in one direction.",
-            "reversed": "Pulling forces or emotional reactivity are throwing momentum off course."
+            "upright": "Strong forward drive is available once competing pulls are steered in one direction. Ambition, determination, or a decisive push is moving things.",
+            "reversed": "Pulling forces or emotional reactivity are throwing momentum off course. You may feel pulled in opposite directions or trying to steer too aggressively."
           },
           "action": {
-            "upright": "Stay focused on your goal, steer steady through distractions, and keep moving.",
-            "reversed": "Ease up on white-knuckle control and realign your direction before pushing harder."
+            "upright": "Stay focused on your goal, steer steady through distractions, and keep moving. Channel mixed feelings into disciplined forward motion.",
+            "reversed": "Ease up on white-knuckle control and realign your direction before pushing harder. Check whether speed is replacing good judgment."
           },
           "outcome": {
-            "upright": "Decisive progress and victory come through disciplined forward motion.",
-            "reversed": "Stalls, course corrections, or burnout occur if speed outpaces direction."
+            "upright": "Decisive progress and victory come through disciplined forward motion. You gain ground when focus stays steady.",
+            "reversed": "Stalls, course corrections, or burnout occur if speed outpaces direction. Pushing without alignment wastes energy."
           }
         }
       }
@@ -236,16 +236,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Calm resilience and steady patience hold more power here than force or drama.",
-            "reversed": "Frustration, insecurity, or emotional reactivity is running hot beneath the surface."
+            "upright": "Calm resilience and steady patience hold more power here than force or drama. Gentle persistence and emotional composure are your strongest assets.",
+            "reversed": "Frustration, insecurity, or emotional reactivity is running hot beneath the surface. You may feel worn down or tempted to react impulsively."
           },
           "action": {
-            "upright": "Respond with steady composure, firm gentleness, and quiet confidence.",
-            "reversed": "Give yourself grace, regulate your pace, and avoid reacting out of fear or pride."
+            "upright": "Respond with steady composure, firm gentleness, and quiet confidence. Meet tension or fear with patience rather than harshness.",
+            "reversed": "Give yourself grace, regulate your pace, and avoid reacting out of fear or pride. Step back to steady yourself before speaking or acting."
           },
           "outcome": {
-            "upright": "Durable confidence and peaceful resolution grow through patient strength.",
-            "reversed": "Inner tension or overreaction lingers until calm self-command returns."
+            "upright": "Durable confidence and peaceful resolution grow through patient strength. Softness backed by steady resolve wins out over time.",
+            "reversed": "Inner tension or overreaction lingers until calm self-command returns. Forcing or reacting defensively keeps things unsettled."
           }
         }
       }
@@ -263,16 +263,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "This is a reflective, inward phase where quiet space helps you see clearly.",
-            "reversed": "Solitude has tipped into withdrawal, avoidance, or feeling cut off from support."
+            "upright": "This is a reflective, inward phase where quiet space helps you see clearly. Stepping back from external noise reveals what actually matters to you.",
+            "reversed": "Solitude has tipped into withdrawal, avoidance, or feeling cut off from support. Being alone may be masking avoidance or loneliness."
           },
           "action": {
-            "upright": "Carve out quiet time to reflect and follow your own pace rather than the crowd.",
-            "reversed": "Reconnect with trusted people or stop hiding behind busyness or isolation."
+            "upright": "Carve out quiet time to reflect and follow your own pace rather than the crowd. Let your inner compass guide the next step.",
+            "reversed": "Reconnect with trusted people or stop hiding behind busyness or isolation. Notice where quiet has become a hiding spot."
           },
           "outcome": {
-            "upright": "You gain self-knowledge and clear personal direction for the next step.",
-            "reversed": "A lingering sense of disconnection remains unless you re-engage thoughtfully."
+            "upright": "You gain self-knowledge and clear personal direction for the next step. Quiet reflection leaves you steadier and better informed.",
+            "reversed": "A lingering sense of disconnection remains unless you re-engage thoughtfully. Pulling back too far delays real resolution."
           }
         }
       }
@@ -290,16 +290,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A cycle is shifting, bringing changing timing, luck, or movement beyond your sole control.",
-            "reversed": "Things feel stuck in a frustrating loop or you are pushing against a turning tide."
+            "upright": "A cycle is shifting, bringing changing timing, luck, or movement beyond your sole control. What felt fixed is beginning to turn.",
+            "reversed": "Things feel stuck in a frustrating loop or you are pushing against a turning tide. Timing feels off or a recurring pattern is asking to be noticed."
           },
           "action": {
-            "upright": "Adapt to shifting timing, stay alert to openings, and ride the current wisely.",
-            "reversed": "Accept what you cannot force right now and focus on steady habits through the shift."
+            "upright": "Adapt to shifting timing, stay alert to openings, and ride the current wisely. Stay flexible as conditions change around you.",
+            "reversed": "Accept what you cannot force right now and focus on steady habits through the shift. Don't mistake a temporary turn for a permanent dead end."
           },
           "outcome": {
-            "upright": "A favorable turn or natural phase change reshapes the picture.",
-            "reversed": "Delays or repeating patterns continue until you adjust to the new cycle."
+            "upright": "A favorable turn or natural phase change reshapes the picture. Movement opens up as the cycle progresses.",
+            "reversed": "Delays or repeating patterns continue until you adjust to the new cycle. Fighting change makes the transition feel heavier."
           }
         }
       }
@@ -317,16 +317,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Cause and effect, fairness, agreements, or honest reckoning are central here.",
-            "reversed": "Imbalance, bias, or reluctance to own a choice is clouding the situation."
+            "upright": "Cause and effect, fairness, agreements, or honest reckoning are central here. Every choice carries clear consequences and calls for straight dealing.",
+            "reversed": "Imbalance, bias, or reluctance to own a choice is clouding the situation. Terms may feel unfair or someone is dodging accountability."
           },
           "action": {
-            "upright": "Weigh the facts objectively, be transparent, and honor your commitments.",
-            "reversed": "Check your blind spots, own your part plainly, and seek equitable terms."
+            "upright": "Weigh the facts objectively, be transparent, and honor your commitments. Make the fair, principled call even if it takes candor.",
+            "reversed": "Check your blind spots, own your part plainly, and seek equitable terms. Don't let bias or avoidance tilt the scale."
           },
           "outcome": {
-            "upright": "A fair, proportionate resolution or clear truth settles the matter.",
-            "reversed": "Uneven terms or unresolved consequences linger until accountability is met."
+            "upright": "A fair, proportionate resolution or clear truth settles the matter. Honesty and accountability bring things into balance.",
+            "reversed": "Uneven terms or unresolved consequences linger until accountability is met. Unaddressed imbalance keeps friction alive."
           }
         }
       }
@@ -344,16 +344,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Progress is on pause, inviting you to see the situation from a different angle.",
-            "reversed": "You are either spinning your wheels in limbo or sacrificing yourself for little gain."
+            "upright": "Progress is on pause, inviting you to see the situation from a different angle. A delay or suspension is creating room for a shift in viewpoint.",
+            "reversed": "You are either spinning your wheels in limbo or sacrificing yourself for little gain. Resisting a needed pause or over-sacrificing is draining you."
           },
           "action": {
-            "upright": "Pause the push, let go of forcing a quick answer, and reframe the problem.",
-            "reversed": "Stop playing the martyr or delaying a necessary shift out of stubbornness."
+            "upright": "Pause the push, let go of forcing a quick answer, and reframe the problem. Look at how you're defining success or stuckness right now.",
+            "reversed": "Stop playing the martyr or delaying a necessary shift out of stubbornness. Either move forward honestly or let go of a sacrifice that isn't helping."
           },
           "outcome": {
-            "upright": "A quiet shift in perspective unlocks clarity when the pause ends.",
-            "reversed": "More waiting and frustration follow if you fight a needed change of view."
+            "upright": "A quiet shift in perspective unlocks clarity when the pause ends. Seeing things differently changes what feels possible.",
+            "reversed": "More waiting and frustration follow if you fight a needed change of view. Stalling or self-sacrifice keeps the loop going."
           }
         }
       }
@@ -371,16 +371,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A distinct chapter, habit, or dynamic is coming to a natural close.",
-            "reversed": "Something has run its course, yet holding on is dragging out the ending."
+            "upright": "A distinct chapter, habit, or dynamic is coming to a natural close. Something has reached its completion point so a new phase can begin.",
+            "reversed": "Something has run its course, yet holding on is dragging out the ending. Reluctance to close a door is keeping old weight in the room."
           },
           "action": {
-            "upright": "Let what is finished end cleanly so space opens for what comes next.",
-            "reversed": "Examine what you are clinging to out of habit or fear and begin releasing it."
+            "upright": "Let what is finished end cleanly so space opens for what comes next. Focus on release and transition rather than reviving what's done.",
+            "reversed": "Examine what you are clinging to out of habit or fear and begin releasing it. Even a small step toward closure helps unstick things."
           },
           "outcome": {
-            "upright": "A clean break clears the ground for genuine renewal and a new phase.",
-            "reversed": "The transition drags on longer and feels heavier when resisted."
+            "upright": "A clean break clears the ground for genuine renewal and a new phase. Letting go makes room for healthier growth.",
+            "reversed": "The transition drags on longer and feels heavier when resisted. Delaying the ending prolongs the discomfort."
           }
         }
       }
@@ -398,16 +398,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Moderation, patience, and blending different elements are key to harmony here.",
-            "reversed": "Extremes, overindulgence, or impatience is throwing balance off."
+            "upright": "Moderation, patience, and blending different elements are key to harmony here. A steady, middle-ground rhythm works better than extremes.",
+            "reversed": "Extremes, overindulgence, or impatience is throwing balance off. Things feel swung too far in one direction or rushed before settling."
           },
           "action": {
-            "upright": "Find the middle ground, pace yourself, and blend practical and emotional needs.",
-            "reversed": "Dial back extremes and give a gradual process time to settle."
+            "upright": "Find the middle ground, pace yourself, and blend practical and emotional needs. Give gradual progress time to integrate naturally.",
+            "reversed": "Dial back extremes and give a gradual process time to settle. Trade all-or-nothing thinking for sustainable pacing."
           },
           "outcome": {
-            "upright": "Steady equilibrium, healing, and smooth integration take hold.",
-            "reversed": "Swings between extremes keep things unsettled until moderation returns."
+            "upright": "Steady equilibrium, healing, and smooth integration take hold. Patient balance produces a calm, durable result.",
+            "reversed": "Swings between extremes keep things unsettled until moderation returns. Rushing or overdoing it keeps friction high."
           }
         }
       }
@@ -425,16 +425,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A habit, craving, fear, or lopsided dynamic has tight grip on this situation.",
-            "reversed": "You are spotting an unhealthy attachment or loosening a constraint that held you back."
+            "upright": "A habit, craving, fear, or lopsided dynamic has a tight grip on this situation. You may feel bound by compulsion, obligation, or an unhealthy pattern.",
+            "reversed": "You are spotting an unhealthy attachment or loosening a constraint that held you back. Greater awareness is shifting a heavy dynamic."
           },
           "action": {
-            "upright": "Name the hook honestly and look at where you are giving away your freedom.",
-            "reversed": "Take the concrete step to break the loop, set a boundary, or step out of the trap."
+            "upright": "Name the hook honestly and look at where you are giving away your freedom. Notice what keeps you repeating a pattern even when it costs you.",
+            "reversed": "Take the concrete step to break the loop, set a boundary, or step out of the trap. Use your newfound clarity to make a clean change."
           },
           "outcome": {
-            "upright": "Entanglement or compulsion continues unless you confront the underlying pull.",
-            "reversed": "Greater freedom, clarity, and relief emerge as the grip loosens."
+            "upright": "Entanglement or compulsion continues unless you confront the underlying pull. Staying passive keeps the cycle running.",
+            "reversed": "Greater freedom, clarity, and relief emerge as the grip loosens. Breaking the pattern brings real breathing room."
           }
         }
       }
@@ -452,16 +452,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A sudden disruption or hard truth is shaking up shaky assumptions.",
-            "reversed": "A needed shake-up is either softening into a smaller shift or being resisted."
+            "upright": "A sudden disruption or hard truth is shaking up shaky assumptions. Plans, roles, or expectations built on unstable ground are being tested.",
+            "reversed": "A needed shake-up is either softening into a smaller shift or being resisted. You may sense cracks forming or feel braced for impact."
           },
           "action": {
-            "upright": "Focus on safety and reality first; do not rebuild on a cracked foundation.",
-            "reversed": "Stop patching a fragile setup—make honest adjustments before a bigger rupture."
+            "upright": "Focus on safety and reality first; do not rebuild on a cracked foundation. Let false assumptions fall so you can see what's actually solid.",
+            "reversed": "Stop patching a fragile setup—make honest adjustments before a bigger rupture. Address underlying cracks voluntarily while you have room to steer."
           },
           "outcome": {
-            "upright": "Old illusions fall away, leaving a stark but honest starting point.",
-            "reversed": "You avoid the sharpest blow, though underlying cracks still need attention."
+            "upright": "Old illusions fall away, leaving a stark but honest starting point. What survives the shake-up is real and workable.",
+            "reversed": "You avoid the sharpest blow, though underlying cracks still need attention. Resisting change only delays a necessary reset."
           }
         }
       }
@@ -479,16 +479,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Quiet hope, inspiration, and a sense of healing guide this situation.",
-            "reversed": "Fatigue or cynicism is making it hard to feel optimistic or inspired right now."
+            "upright": "Quiet hope, inspiration, and a sense of healing guide this situation. Even after effort or difficulty, there is a clear, calming sense of direction.",
+            "reversed": "Fatigue or cynicism is making it hard to feel optimistic or inspired right now. You may feel disconnected from your bigger vision or worn down."
           },
           "action": {
-            "upright": "Hold onto a clear, hopeful vision and take simple, restorative steps forward.",
-            "reversed": "Lower the pressure on yourself and look for small, realistic signs of encouragement."
+            "upright": "Hold onto a clear, hopeful vision and take simple, restorative steps forward. Keep faith in steady progress without rushing the timeline.",
+            "reversed": "Lower the pressure on yourself and look for small, realistic signs of encouragement. Nurture hope gently instead of forcing cheer."
           },
           "outcome": {
-            "upright": "Renewed confidence, clarity, and steady healing lie ahead.",
-            "reversed": "Recovery takes a bit longer while you rebuild trust and energy."
+            "upright": "Renewed confidence, clarity, and steady healing lie ahead. The path trends toward recovery and fresh inspiration.",
+            "reversed": "Recovery takes a bit longer while you rebuild trust and energy. Optimism returns gradually as strain eases."
           }
         }
       }
@@ -506,16 +506,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Ambiguity, vivid emotions, or unclear facts make the path hard to read.",
-            "reversed": "Fog is starting to clear and imagined fears are separating from actual facts."
+            "upright": "Ambiguity, vivid emotions, or unclear facts make the path hard to read. Shadows, assumptions, or unspoken feelings may be distorting how things look.",
+            "reversed": "Fog is starting to clear and imagined fears are separating from actual facts. Confusion is lifting, even if a few details still need sorting."
           },
           "action": {
-            "upright": "Verify details before acting on assumptions and move carefully in low visibility.",
-            "reversed": "Bring things into the open, check the facts, and let clarity settle."
+            "upright": "Verify details before acting on assumptions and move carefully in low visibility. Don't let anxiety or guesswork write the whole story.",
+            "reversed": "Bring things into the open, check the facts, and let clarity settle. Use what's now visible to take steadier ground."
           },
           "outcome": {
-            "upright": "Things remain uncertain or emotionally charged until more light is shed.",
-            "reversed": "Greater clarity and calmer footing replace confusion and guesswork."
+            "upright": "Things remain uncertain or emotionally charged until more light is shed. Decisions made in the dark may need revisiting later.",
+            "reversed": "Greater clarity and calmer footing replace confusion and guesswork. You gain a truer read on the situation as haze clears."
           }
         }
       }
@@ -533,16 +533,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Warmth, visibility, honesty, and straightforward good energy define this moment.",
-            "reversed": "Positivity feels dimmed or delayed, even if the core situation is workable."
+            "upright": "Warmth, visibility, honesty, and straightforward good energy define this moment. Things are relatively clear, lively, and well-supported.",
+            "reversed": "Positivity feels dimmed or delayed, even if the core situation is workable. You might be overly tired, overly self-critical, or waiting on a small cloud to pass."
           },
           "action": {
-            "upright": "Show up openly, enjoy what is working, and move forward with confidence.",
-            "reversed": "Keep expectations grounded and focus on simple wins rather than forced cheer."
+            "upright": "Show up openly, enjoy what is working, and move forward with confidence. Keep things simple, honest, and energized.",
+            "reversed": "Keep expectations grounded and focus on simple wins rather than forced cheer. Don't discount good things just because they look modest today."
           },
           "outcome": {
-            "upright": "A bright, clear, and rewarding result is strongly favored.",
-            "reversed": "A positive outcome arrives, though with milder warmth or slight delay."
+            "upright": "A bright, clear, and rewarding result is strongly favored. Clarity, warmth, and forward momentum point to a positive outcome.",
+            "reversed": "A positive outcome arrives, though with milder warmth or slight delay. Good things still come through once minor friction clears."
           }
         }
       }
@@ -560,16 +560,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A moment of wake-up clarity, evaluation, or answering an inner call is here.",
-            "reversed": "Harsh self-judgment or hesitation is keeping you from hearing what matters."
+            "upright": "A moment of wake-up clarity, evaluation, or answering an inner call is here. Past lessons are coming together to show you what needs to change next.",
+            "reversed": "Harsh self-judgment or hesitation is keeping you from hearing what matters. You may be second-guessing yourself or putting off a clear wake-up call."
           },
           "action": {
-            "upright": "Take stock honestly, learn from past experience, and answer the call.",
-            "reversed": "Drop harsh self-criticism and stop putting off a clear-eyed decision."
+            "upright": "Take stock honestly, learn from past experience, and answer the call. Make a clear-eyed decision based on who you are now.",
+            "reversed": "Drop harsh self-criticism and stop putting off a clear-eyed decision. Separate constructive reflection from guilt or avoidance."
           },
           "outcome": {
-            "upright": "An awakening or fresh sense of purpose reshapes your direction.",
-            "reversed": "The decision stays hanging until self-doubt or avoidance is set aside."
+            "upright": "An awakening or fresh sense of purpose reshapes your direction. Clarity and honest evaluation lead to a meaningful shift.",
+            "reversed": "The decision stays hanging until self-doubt or avoidance is set aside. Delaying your response keeps things in limbo."
           }
         }
       }
@@ -587,16 +587,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A major cycle is coming together with a strong sense of completion and wholeness.",
-            "reversed": "A cycle is nearly done, but a few loose ends are keeping closure out of reach."
+            "upright": "A major cycle is coming together with a strong sense of completion and wholeness. Pieces are clicking into place and a chapter is reaching maturity.",
+            "reversed": "A cycle is nearly done, but a few loose ends are keeping closure out of reach. You may feel almost finished yet held back by final details."
           },
           "action": {
-            "upright": "Bring things to a clean finish, integrate what you learned, and acknowledge progress.",
-            "reversed": "Tie up remaining loose ends instead of rushing straight into the next thing."
+            "upright": "Bring things to a clean finish, integrate what you learned, and acknowledge progress. Close the loop properly before starting something brand new.",
+            "reversed": "Tie up remaining loose ends instead of rushing straight into the next thing. Finish the last practical or emotional steps to complete the cycle."
           },
           "outcome": {
-            "upright": "Successful completion, fulfillment, and readiness for a new horizon.",
-            "reversed": "Closure comes after you finish the final details that were left undone."
+            "upright": "Successful completion, fulfillment, and readiness for a new horizon. You reach a satisfying sense of closure and wholeness.",
+            "reversed": "Closure comes after you finish the final details that were left undone. Once the last loose ends are handled, the next chapter opens."
           }
         }
       }
@@ -614,16 +614,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A fresh burst of creative energy, desire, or initiative is lighting up.",
-            "reversed": "The initial spark feels dim, blocked, or not quite ready to ignite."
+            "upright": "A fresh burst of creative energy, desire, or initiative is lighting up. There is real momentum available for starting something bold or active.",
+            "reversed": "The initial spark feels dim, blocked, or not quite ready to ignite. Energy or enthusiasm may feel scattered or held back by friction."
           },
           "action": {
-            "upright": "Strike while the interest is fresh and start building momentum.",
-            "reversed": "Wait for real energy to return or clear small roadblocks before launching."
+            "upright": "Strike while the interest is fresh and start building momentum. Take a clear first step toward what genuinely excites you.",
+            "reversed": "Wait for real energy to return or clear small roadblocks before launching. Don't force a start when the drive isn't there yet."
           },
           "outcome": {
-            "upright": "An energetic start opens doors to exciting creative or active momentum.",
-            "reversed": "Progress starts slowly or needs a better spark to catch hold."
+            "upright": "An energetic start opens doors to exciting creative or active momentum. Fresh drive helps get things moving quickly.",
+            "reversed": "Progress starts slowly or needs a better spark to catch hold. A false start or delay calls for re-igniting focus."
           }
         }
       }
@@ -641,16 +641,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "You are surveying options and planning a move beyond your current comfort zone.",
-            "reversed": "You are staying inside familiar walls or hesitating over which path to take."
+            "upright": "You are surveying options and planning a move beyond your current comfort zone. Bigger possibilities are in view, waiting on a deliberate choice.",
+            "reversed": "You are staying inside familiar walls or hesitating over which path to take. Fear of uncertainty or a narrow view may be keeping options small."
           },
           "action": {
-            "upright": "Map out your next steps and commit to a broader horizon.",
-            "reversed": "Widen your perspective and pick a direction instead of waiting on certainty."
+            "upright": "Map out your next steps and commit to a broader horizon. Balance planning with a willingness to step outside the familiar.",
+            "reversed": "Widen your perspective and pick a direction instead of waiting on certainty. Test a small move beyond your usual routine."
           },
           "outcome": {
-            "upright": "Thoughtful planning sets up expansion and deliberate forward movement.",
-            "reversed": "Things stay small or stalled while options remain unchosen."
+            "upright": "Thoughtful planning sets up expansion and deliberate forward movement. Clear direction helps you reach wider opportunities.",
+            "reversed": "Things stay small or stalled while options remain unchosen. Indecision or playing it too safe limits growth."
           }
         }
       }
@@ -668,16 +668,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Your initial plans are in motion and looking outward toward growth.",
-            "reversed": "Expansion is facing delays or isn't reaching as far as expected yet."
+            "upright": "Your initial plans are in motion and looking outward toward growth. Groundwork is starting to connect with broader opportunities or next phases.",
+            "reversed": "Expansion is facing delays or isn't reaching as far as expected yet. Timing may feel slower than hoped or outreach may need adjustment."
           },
           "action": {
-            "upright": "Keep looking ahead, build partnerships, and support steady expansion.",
-            "reversed": "Adjust expectations around timing and refine your outreach or plan."
+            "upright": "Keep looking ahead, build partnerships, and support steady expansion. Stay patient while early efforts gain broader reach.",
+            "reversed": "Adjust expectations around timing and refine your outreach or plan. Look closely at what is slowing distance or momentum."
           },
           "outcome": {
-            "upright": "Plans gain traction and bring broader opportunities into view.",
-            "reversed": "Results take longer to arrive or arrive on a more modest scale."
+            "upright": "Plans gain traction and bring broader opportunities into view. Forward-looking effort pays off in wider reach.",
+            "reversed": "Results take longer to arrive or arrive on a more modest scale. Patience and plan tweaks are needed for growth to catch."
           }
         }
       }
@@ -695,16 +695,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "There is a solid milestone, welcoming atmosphere, or sense of shared stability.",
-            "reversed": "A celebration or home/team dynamic feels slightly unsettled or incomplete."
+            "upright": "There is a solid milestone, welcoming atmosphere, or sense of shared stability. People, routines, or projects are reaching a joyful checkpoint.",
+            "reversed": "A celebration or home/team dynamic feels slightly unsettled or incomplete. Underlying tension or unfinished groundwork may be dimming the mood."
           },
           "action": {
-            "upright": "Mark the milestone, appreciate your support system, and enjoy the win.",
-            "reversed": "Tend to underlying friction or finish groundwork before celebrating."
+            "upright": "Mark the milestone, appreciate your support system, and enjoy the win. Take time to recognize real progress before rushing ahead.",
+            "reversed": "Tend to underlying friction or finish groundwork before celebrating. Build genuine ease rather than forcing a festive front."
           },
           "outcome": {
-            "upright": "A joyful gathering, stable footing, or well-earned milestone is reached.",
-            "reversed": "Harmony feels partial until unsettled details are smoothed over."
+            "upright": "A joyful gathering, stable footing, or well-earned milestone is reached. Warmth and shared stability anchor the next step.",
+            "reversed": "Harmony feels partial until unsettled details are smoothed over. Stability improves once lingering tension is addressed."
           }
         }
       }
@@ -722,16 +722,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Competing voices, rivalry, or messy cross-purposes are stirring up friction.",
-            "reversed": "Tension is either cooling down or being swept under the rug."
+            "upright": "Competing voices, rivalry, or messy cross-purposes are stirring up friction. Everyone may be pushing hard without a shared playbook yet.",
+            "reversed": "Tension is either cooling down or being swept under the rug. People may be tired of sparring or avoiding an honest disagreement."
           },
           "action": {
-            "upright": "Clarify your stance without escalating into personal attacks or chaos.",
-            "reversed": "Step out of pointless sparring or address quiet tension directly."
+            "upright": "Clarify your stance without escalating into personal attacks or chaos. Keep competition constructive and stay focused on the real goal.",
+            "reversed": "Step out of pointless sparring or address quiet tension directly. Choose clear resolution over lingering friction or avoidance."
           },
           "outcome": {
-            "upright": "Expect lively debate or competition that sharpens ideas if kept constructive.",
-            "reversed": "Friction quiets down, though unspoken issues may still linger."
+            "upright": "Expect lively debate or competition that sharpens ideas if kept constructive. Friction clears faster once goals are aligned.",
+            "reversed": "Friction quiets down, though unspoken issues may still linger. Real peace requires addressing what wasn't said."
           }
         }
       }
@@ -749,16 +749,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Hard work is gaining visible traction, approval, or forward recognition.",
-            "reversed": "Recognition feels missing, delayed, or tied too closely to external approval."
+            "upright": "Hard work is gaining visible traction, approval, or forward recognition. Momentum and confidence are rising from tangible progress.",
+            "reversed": "Recognition feels missing, delayed, or tied too closely to external approval. You may feel overlooked or unsure of your standing."
           },
           "action": {
-            "upright": "Accept credit gracefully and build on the momentum you have earned.",
-            "reversed": "Anchor your confidence in your own standards rather than chasing applause."
+            "upright": "Accept credit gracefully and build on the momentum you have earned. Let solid results speak while staying grounded.",
+            "reversed": "Anchor your confidence in your own standards rather than chasing applause. Keep doing good work without letting external praise dictate your worth."
           },
           "outcome": {
-            "upright": "A public win, validation, or clear step forward is likely.",
-            "reversed": "The win feels quieter or takes longer to be acknowledged."
+            "upright": "A public win, validation, or clear step forward is likely. Earned progress puts you in a stronger position.",
+            "reversed": "The win feels quieter or takes longer to be acknowledged. Validation comes later or matters less than your own progress."
           }
         }
       }
@@ -776,16 +776,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "You are defending your position or standards against pushback from others.",
-            "reversed": "Constant pushback is wearing you down or making you overly defensive."
+            "upright": "You are defending your position or standards against pushback from others. It takes grit and clear boundaries to hold your ground.",
+            "reversed": "Constant pushback is wearing you down or making you overly defensive. You may feel outnumbered or tempted to give in just to end the pressure."
           },
           "action": {
-            "upright": "Hold your ground calmly with clear boundaries and steady conviction.",
-            "reversed": "Pick your battles carefully—conserve energy or concede where it makes sense."
+            "upright": "Hold your ground calmly with clear boundaries and steady conviction. Don't compromise core standards out of pressure.",
+            "reversed": "Pick your battles carefully—conserve energy or concede where it makes sense. Separate real threats from reflexive defensiveness."
           },
           "outcome": {
-            "upright": "You keep your position intact through firmness and resolve.",
-            "reversed": "Exhaustion or compromise sets in if you fight every front at once."
+            "upright": "You keep your position intact through firmness and resolve. Standing your ground protects what matters.",
+            "reversed": "Exhaustion or compromise sets in if you fight every front at once. Sustainable boundaries work better than endless defense."
           }
         }
       }
@@ -803,16 +803,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Events, news, or movement are accelerating quickly with little friction.",
-            "reversed": "Things are moving slower than expected, getting crossed, or hitting a bottleneck."
+            "upright": "Events, news, or movement are accelerating quickly with little friction. Things are in mid-flight and moving faster than usual.",
+            "reversed": "Things are moving slower than expected, getting crossed, or hitting a bottleneck. Messages or plans may be tangled or delayed."
           },
           "action": {
-            "upright": "Respond promptly, streamline communications, and move with the pace.",
-            "reversed": "Slow down, double-check details, and clear bottlenecks before pushing."
+            "upright": "Respond promptly, streamline communications, and move with the pace. Keep things clear and decisive while momentum is high.",
+            "reversed": "Slow down, double-check details, and clear bottlenecks before pushing. Untangle mixed signals before rushing the next step."
           },
           "outcome": {
-            "upright": "Swift developments or clear momentum resolve things quickly.",
-            "reversed": "Delays or mixed timing keep things moving in fits and starts."
+            "upright": "Swift developments or clear momentum resolve things quickly. Fast movement brings timely answers or progress.",
+            "reversed": "Delays or mixed timing keep things moving in fits and starts. Clarity returns once the bottleneck is cleared."
           }
         }
       }
@@ -830,16 +830,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "You have been through a lot and are guarding what you have built near the finish line.",
-            "reversed": "Fatigue or hyper-vigilance is making it hard to keep your guard up."
+            "upright": "You have been through a lot and are guarding what you have built near the finish line. Experience has made you careful, even if you're tired.",
+            "reversed": "Fatigue or hyper-vigilance is making it hard to keep your guard up. Old armor may be weighing you down or tempting you to quit."
           },
           "action": {
-            "upright": "Stay steady through the final stretch without burning your last reserves.",
-            "reversed": "Rest, drop unnecessary walls, and ask for help if you are worn out."
+            "upright": "Stay steady through the final stretch without burning your last reserves. Pace yourself and protect your hard-won progress.",
+            "reversed": "Rest, drop unnecessary walls, and ask for help if you are worn out. Don't let exhaustion convince you to abandon everything."
           },
           "outcome": {
-            "upright": "You make it through the final stretch with grit and hard-won resilience.",
-            "reversed": "Burnout or over-defensiveness makes the finish line feel heavier."
+            "upright": "You make it through the final stretch with grit and hard-won resilience. Persistence carries you across the line.",
+            "reversed": "Burnout or over-defensiveness makes the finish line feel heavier. Recovery and support help finish stronger."
           }
         }
       }
@@ -857,16 +857,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "You are carrying a heavy load of responsibilities or commitments all at once.",
-            "reversed": "You are starting to set down excess weight—or paying the price of carrying too much."
+            "upright": "You are carrying a heavy load of responsibilities or commitments all at once. What started with drive may now feel like a weight.",
+            "reversed": "You are starting to set down excess weight—or paying the price of carrying too much. Relief is possible if you stop taking on everything."
           },
           "action": {
-            "upright": "Trim non-essential tasks and stop treating every obligation as yours alone.",
-            "reversed": "Delegate, drop what isn't essential, and lighten your daily load."
+            "upright": "Trim non-essential tasks and stop treating every obligation as yours alone. Set limits on how much weight you carry today.",
+            "reversed": "Delegate, drop what isn't essential, and lighten your daily load. Let go of duties that don't truly belong to you."
           },
           "outcome": {
-            "upright": "You finish the task, but at a steep cost to energy and ease.",
-            "reversed": "Greater breathing room and relief return as burdens are shared or dropped."
+            "upright": "You finish the task, but at a steep cost to energy and ease. Heavy effort gets it done, yet leaves you drained.",
+            "reversed": "Greater breathing room and relief return as burdens are shared or dropped. Lightening the load restores energy."
           }
         }
       }
@@ -884,16 +884,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Fresh curiosity, news, or an adventurous idea is sparking interest.",
-            "reversed": "Enthusiasm is restless, unfocused, or jumping around without follow-through."
+            "upright": "Fresh curiosity, news, or an adventurous idea is sparking interest. There is a playful, exploratory energy open to discovery.",
+            "reversed": "Enthusiasm is restless, unfocused, or jumping around without follow-through. Ideas feel exciting for a moment but lack staying power."
           },
           "action": {
-            "upright": "Explore ideas with curiosity and experiment without taking yourself too seriously.",
-            "reversed": "Pick one promising idea to test instead of chasing every novelty."
+            "upright": "Explore ideas with curiosity and experiment without taking yourself too seriously. Follow what sparks genuine interest.",
+            "reversed": "Pick one promising idea to test instead of chasing every novelty. Channel restless energy into a simple, concrete trial."
           },
           "outcome": {
-            "upright": "A spark of discovery or fresh enthusiasm opens new possibilities.",
-            "reversed": "A promising idea fizzles or stays scattered without steady follow-through."
+            "upright": "A spark of discovery or fresh enthusiasm opens new possibilities. Curiosity leads to an encouraging new lead.",
+            "reversed": "A promising idea fizzles or stays scattered without steady follow-through. Focus is needed to turn sparks into progress."
           }
         }
       }
@@ -911,16 +911,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "High energy, bold movement, or passionate drive is charging ahead.",
-            "reversed": "Impulsive moves, hot tempers, or sudden shifts in interest are causing whiplash."
+            "upright": "High energy, bold movement, or passionate drive is charging ahead. Action is fast, expressive, and eager to test boundaries.",
+            "reversed": "Impulsive moves, hot tempers, or sudden shifts in interest are causing whiplash. Energy is running hot without steady follow-through."
           },
           "action": {
-            "upright": "Act boldly on what excites you while keeping an eye on the next turn.",
-            "reversed": "Slow down before acting and commit to finishing what you start."
+            "upright": "Act boldly on what excites you while keeping an eye on the next turn. Pair passion with enough awareness to steer well.",
+            "reversed": "Slow down before acting and commit to finishing what you start. Pause before letting impulse or temper drive the move."
           },
           "outcome": {
-            "upright": "Fast, energetic movement pushes things forward quickly.",
-            "reversed": "A rushed push creates turbulence or loses steam midway."
+            "upright": "Fast, energetic movement pushes things forward quickly. Bold action creates rapid momentum.",
+            "reversed": "A rushed push creates turbulence or loses steam midway. Haste or inconsistency undercuts the result."
           }
         }
       }
@@ -938,16 +938,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Confidence, warmth, and creative magnetism are energizing this space.",
-            "reversed": "Insecurity, comparison, or emotional strain is dimming natural confidence."
+            "upright": "Confidence, warmth, and creative magnetism are energizing this space. Self-belief and expressive vitality set a strong tone.",
+            "reversed": "Insecurity, comparison, or emotional strain is dimming natural confidence. You or someone else may be reacting from jealousy or overwhelm."
           },
           "action": {
-            "upright": "Lead with warmth, trust your instincts, and own your creative voice.",
-            "reversed": "Reconnect with what genuinely inspires you and stop comparing your pace."
+            "upright": "Lead with warmth, trust your instincts, and own your creative voice. Bring steady self-assurance without needing to prove anything.",
+            "reversed": "Reconnect with what genuinely inspires you and stop comparing your pace. Restore confidence from the inside out."
           },
           "outcome": {
-            "upright": "Confident presence attracts support and brings creative vitality.",
-            "reversed": "Momentum dips until self-belief and emotional steadiness return."
+            "upright": "Confident presence attracts support and brings creative vitality. Warmth and self-belief draw things into alignment.",
+            "reversed": "Momentum dips until self-belief and emotional steadiness return. Comparison or overwhelm slows progress until reset."
           }
         }
       }
@@ -965,16 +965,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Big-picture vision, bold leadership, and decisive drive are steering things.",
-            "reversed": "Top-down impatience or forceful control is creating friction or overreach."
+            "upright": "Big-picture vision, bold leadership, and decisive drive are steering things. Strategic direction and confidence are guiding the effort.",
+            "reversed": "Top-down impatience or forceful control is creating friction or overreach. Ambition may be pushing past practical limits or others' input."
           },
           "action": {
-            "upright": "Set a clear vision, take decisive ownership, and rally momentum.",
-            "reversed": "Listen to input and temper bold ambition with patience and realism."
+            "upright": "Set a clear vision, take decisive ownership, and rally momentum. Lead with clarity, courage, and a long-range view.",
+            "reversed": "Listen to input and temper bold ambition with patience and realism. Scale back overreach and lead without bulldozing."
           },
           "outcome": {
-            "upright": "Strong leadership and clear direction bring ambitious goals within reach.",
-            "reversed": "A forceful push meets resistance or runs ahead of practical support."
+            "upright": "Strong leadership and clear direction bring ambitious goals within reach. Vision backed by action yields real results.",
+            "reversed": "A forceful push meets resistance or runs ahead of practical support. Overreach or impatience complicates the payoff."
           }
         }
       }
@@ -992,16 +992,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "An opening for warmth, emotional renewal, compassion, or creative connection is present.",
-            "reversed": "Feelings feel guarded, drained, or held back from flowing freely."
+            "upright": "An opening for warmth, emotional renewal, compassion, or creative connection is present. Feelings are closer to the surface and ready to flow.",
+            "reversed": "Feelings feel guarded, drained, or held back from flowing freely. Emotional reserves may be low or a wall is protecting against hurt."
           },
           "action": {
-            "upright": "Open yourself to genuine connection and let yourself feel what is present.",
-            "reversed": "Tend to emotional fatigue and give yourself permission to heal or soften."
+            "upright": "Open yourself to genuine connection and let yourself feel what is present. Welcome warmth, creativity, or honest emotional exchange.",
+            "reversed": "Tend to emotional fatigue and give yourself permission to heal or soften. Don't force openness before your heart feels safe."
           },
           "outcome": {
-            "upright": "Heartfelt connection, emotional warmth, or creative flow grows.",
-            "reversed": "Emotional closeness stays muted until guardedness or exhaustion eases."
+            "upright": "Heartfelt connection, emotional warmth, or creative flow grows. An open heart supports a tender, rewarding opening.",
+            "reversed": "Emotional closeness stays muted until guardedness or exhaustion eases. Healing or rest comes before full flow returns."
           }
         }
       }
@@ -1019,16 +1019,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A close bond, mutual agreement, or two-way rapport is central here.",
-            "reversed": "There is distance, unequal effort, or a disconnect between two people."
+            "upright": "A close bond, mutual agreement, or two-way rapport is central here. Connection feels reciprocal, attentive, and genuinely met halfway.",
+            "reversed": "There is distance, unequal effort, or a disconnect between two people. Misunderstandings or one-sidedness are creating strain."
           },
           "action": {
-            "upright": "Meet halfway, communicate openly, and nurture mutual respect.",
-            "reversed": "Talk through misunderstandings honestly or reset expectations around give-and-take."
+            "upright": "Meet halfway, communicate openly, and nurture mutual respect. Invest in genuine dialogue and shared understanding.",
+            "reversed": "Talk through misunderstandings honestly or reset expectations around give-and-take. Address distance directly rather than assuming."
           },
           "outcome": {
-            "upright": "Stronger connection, trust, or harmonious partnership develops.",
-            "reversed": "Distance or friction remains unless both sides meet with honesty."
+            "upright": "Stronger connection, trust, or harmonious partnership develops. Mutual care creates a steadier bond.",
+            "reversed": "Distance or friction remains unless both sides meet with honesty. Reconnection depends on repairing miscommunication."
           }
         }
       }
@@ -1046,16 +1046,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Friendship, supportive community, or shared joy is lifting this situation.",
-            "reversed": "Social dynamics feel stretched thin, cliquish, or overextended."
+            "upright": "Friendship, supportive community, or shared joy is lifting this situation. Belonging and mutual encouragement are helping things along.",
+            "reversed": "Social dynamics feel stretched thin, cliquish, or overextended. You may feel left out or caught in excess and noise."
           },
           "action": {
-            "upright": "Lean on supportive friends and celebrate wins together.",
-            "reversed": "Step back from drama or social overcommitment and check in with real friends."
+            "upright": "Lean on supportive friends and celebrate wins together. Share good news and stay connected to your community.",
+            "reversed": "Step back from drama or social overcommitment and check in with real friends. Prioritize genuine connection over crowd noise."
           },
           "outcome": {
-            "upright": "Warm camaraderie and shared good spirits carry things forward.",
-            "reversed": "Social noise or spread-thin energy leaves things feeling less fulfilling."
+            "upright": "Warm camaraderie and shared good spirits carry things forward. Supportive connection brings lightness and encouragement.",
+            "reversed": "Social noise or spread-thin energy leaves things feeling less fulfilling. Real satisfaction comes from dialing back excess."
           }
         }
       }
@@ -1073,16 +1073,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Disinterest, inward withdrawal, or missing an offer right in front of you is present.",
-            "reversed": "A spell of apathy is lifting and new interest is starting to return."
+            "upright": "Disinterest, inward withdrawal, or missing an offer right in front of you is present. A flat mood may be dulling what's actually available.",
+            "reversed": "A spell of apathy is lifting and new interest is starting to return. You're becoming more receptive to possibilities again."
           },
           "action": {
-            "upright": "Check whether you are turning away from a real opening out of mood or habit.",
-            "reversed": "Stay open to a fresh angle and re-engage with what feels meaningful."
+            "upright": "Check whether you are turning away from a real opening out of mood or habit. Take time to reflect without staying stuck in disinterest.",
+            "reversed": "Stay open to a fresh angle and re-engage with what feels meaningful. Notice what is waking your curiosity back up."
           },
           "outcome": {
-            "upright": "Stagnation or detachment continues unless you look up and re-engage.",
-            "reversed": "Renewed interest and receptivity help move past a flat patch."
+            "upright": "Stagnation or detachment continues unless you look up and re-engage. Remaining tuned out keeps good openings untouched.",
+            "reversed": "Renewed interest and receptivity help move past a flat patch. Fresh engagement brings things back to life."
           }
         }
       }
@@ -1100,16 +1100,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Disappointment or loss is drawing focus onto what went wrong.",
-            "reversed": "You are starting to accept a letdown and notice what still remains."
+            "upright": "Disappointment or loss is drawing focus onto what went wrong. Hurt or regret is making it harder to see what still stands.",
+            "reversed": "You are starting to accept a letdown and notice what still remains. Grief is softening enough to see next steps."
           },
           "action": {
-            "upright": "Grieve what was lost honestly, then turn toward what can still be saved.",
-            "reversed": "Stop replaying what cannot be undone and focus on remaining options."
+            "upright": "Grieve what was lost honestly, then turn toward what can still be saved. Don't let disappointment blind you to remaining options.",
+            "reversed": "Stop replaying what cannot be undone and focus on remaining options. Take a practical step forward from what's still intact."
           },
           "outcome": {
-            "upright": "Lingering regret weighs on things until attention shifts to what is left.",
-            "reversed": "Gradual healing and a steadier outlook take shape."
+            "upright": "Lingering regret weighs on things until attention shifts to what is left. Staying fixed on loss prolongs the sting.",
+            "reversed": "Gradual healing and a steadier outlook take shape. Acceptance clears space for recovery."
           }
         }
       }
@@ -1127,16 +1127,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Fond memories, nostalgia, or simple kindness from the past is shaping this.",
-            "reversed": "Looking backward is either romanticizing the past or holding you back from now."
+            "upright": "Fond memories, nostalgia, or simple kindness from the past is shaping this. Familiar warmth or an old thread is influencing today.",
+            "reversed": "Looking backward is either romanticizing the past or holding you back from now. Nostalgia may be idealizing what no longer fits."
           },
           "action": {
-            "upright": "Draw comfort from warm memories and bring simple generosity into today.",
-            "reversed": "Keep the good memories without expecting the past to repeat as-is."
+            "upright": "Draw comfort from warm memories and bring simple generosity into today. Let past kindness inspire present care.",
+            "reversed": "Keep the good memories without expecting the past to repeat as-is. Stay anchored in what works right now."
           },
           "outcome": {
-            "upright": "Comfort, goodwill, or a meaningful reconnection brings warmth.",
-            "reversed": "Nostalgia lingers, but moving forward requires meeting present reality."
+            "upright": "Comfort, goodwill, or a meaningful reconnection brings warmth. Gentle familiarity helps settle the situation.",
+            "reversed": "Nostalgia lingers, but moving forward requires meeting present reality. Outgrowing the past opens healthier present ground."
           }
         }
       }
@@ -1154,16 +1154,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Many possibilities, fantasies, or alluring options are competing for attention.",
-            "reversed": "Illusions are fading and a clearer, more realistic choice is coming into focus."
+            "upright": "Many possibilities, fantasies, or alluring options are competing for attention. Not every option on display is equally real or practical.",
+            "reversed": "Illusions are fading and a clearer, more realistic choice is coming into focus. Wishful thinking is giving way to practical discernment."
           },
           "action": {
-            "upright": "Separate real possibilities from wishful thinking before committing.",
-            "reversed": "Pick one grounded option and let go of distracting daydreams."
+            "upright": "Separate real possibilities from wishful thinking before committing. Look past surface appeal to what can actually be sustained.",
+            "reversed": "Pick one grounded option and let go of distracting daydreams. Commit to something real and testable."
           },
           "outcome": {
-            "upright": "Too many unvetted options keep things fuzzy until you narrow down.",
-            "reversed": "Practical clarity helps you make a sensible, grounded choice."
+            "upright": "Too many unvetted options keep things fuzzy until you narrow down. Chasing illusions delays real progress.",
+            "reversed": "Practical clarity helps you make a sensible, grounded choice. Narrowing focus brings steadier results."
           }
         }
       }
@@ -1181,16 +1181,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Something no longer feels fulfilling enough, prompting a move toward deeper meaning.",
-            "reversed": "You feel torn about leaving something familiar even though the spark is fading."
+            "upright": "Something no longer feels fulfilling enough, prompting a move toward deeper meaning. You're outgrowing a setup that looks fine on paper.",
+            "reversed": "You feel torn about leaving something familiar even though the spark is fading. Fear of the unknown or habit may be keeping you put."
           },
           "action": {
-            "upright": "Step away from what no longer feeds you and seek something more genuine.",
-            "reversed": "Ask honestly whether you are staying out of comfort or genuine fulfillment."
+            "upright": "Step away from what no longer feeds you and seek something more genuine. Honor your need for real depth over mere familiarity.",
+            "reversed": "Ask honestly whether you are staying out of comfort or genuine fulfillment. Don't drift by default if you're ready for a change."
           },
           "outcome": {
-            "upright": "Moving on opens space for a truer, more meaningful direction.",
-            "reversed": "You remain in place for now, with mixed feelings about the choice."
+            "upright": "Moving on opens space for a truer, more meaningful direction. Leaving what's empty makes room for what fits.",
+            "reversed": "You remain in place for now, with mixed feelings about the choice. Staying keeps things familiar but may leave a quiet ache."
           }
         }
       }
@@ -1208,16 +1208,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Emotional satisfaction, comfort, or a personal wish coming close is present.",
-            "reversed": "Satisfaction feels incomplete, overly comfortable, or short of a wish."
+            "upright": "Emotional satisfaction, comfort, or a personal wish coming close is present. There's a strong sense of personal enjoyment and contentment.",
+            "reversed": "Satisfaction feels incomplete, overly comfortable, or short of a wish. Surface comfort or complacency may be masking an unmet need."
           },
           "action": {
-            "upright": "Enjoy what has gone right and practice genuine gratitude.",
-            "reversed": "Check if you are coasting or chasing surface comfort instead of real fulfillment."
+            "upright": "Enjoy what has gone right and practice genuine gratitude. Let yourself appreciate the wins you've built.",
+            "reversed": "Check if you are coasting or chasing surface comfort instead of real fulfillment. Stay honest about what still matters."
           },
           "outcome": {
-            "upright": "A rewarding, satisfying outcome or personal wish fulfillment is favored.",
-            "reversed": "Things feel decent on the surface but leave a quiet gap to address."
+            "upright": "A rewarding, satisfying outcome or personal wish fulfillment is favored. Things trend toward comfort and personal gratification.",
+            "reversed": "Things feel decent on the surface but leave a quiet gap to address. Deeper satisfaction comes when complacency is checked."
           }
         }
       }
@@ -1235,16 +1235,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Deep emotional alignment, family/home warmth, or lasting peace is at hand.",
-            "reversed": "Surface peace or high expectations are masking emotional strain or tension."
+            "upright": "Deep emotional alignment, family/home warmth, or lasting peace is at hand. Shared care and belonging are anchoring the moment.",
+            "reversed": "Surface peace or high expectations are masking emotional strain or tension. Family, home, or relationship harmony may feel strained."
           },
           "action": {
-            "upright": "Nurture shared harmony and invest in the relationships that feel like home.",
-            "reversed": "Tend to quiet friction directly instead of forcing a picture-perfect mood."
+            "upright": "Nurture shared harmony and invest in the relationships that feel like home. Value lasting emotional connection over fleeting perks.",
+            "reversed": "Tend to quiet friction directly instead of forcing a picture-perfect mood. Let real honesty replace idealized appearances."
           },
           "outcome": {
-            "upright": "Lasting emotional fulfillment and a warm sense of belonging take shape.",
-            "reversed": "Harmony takes real repair work rather than wishful appearances."
+            "upright": "Lasting emotional fulfillment and a warm sense of belonging take shape. Harmony grows through shared care.",
+            "reversed": "Harmony takes real repair work rather than wishful appearances. Quiet strain lingers until addressed openly."
           }
         }
       }
@@ -1262,16 +1262,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A tender feeling, creative nudge, or gentle message is arriving.",
-            "reversed": "Heightened sensitivity, mood swings, or daydreaming is coloring things."
+            "upright": "A tender feeling, creative nudge, or gentle message is arriving. Imagination and emotional openness are bringing a soft new note.",
+            "reversed": "Heightened sensitivity, mood swings, or daydreaming is coloring things. Feelings may feel easily bruised or detached from reality."
           },
           "action": {
-            "upright": "Stay emotionally open, curious, and receptive to gentle insight.",
-            "reversed": "Ground your feelings and avoid taking every slight or mood too heavily."
+            "upright": "Stay emotionally open, curious, and receptive to gentle insight. Let creativity or kindness flow without overcomplicating it.",
+            "reversed": "Ground your feelings and avoid taking every slight or mood too heavily. Step back from escapism or reactive moodiness."
           },
           "outcome": {
-            "upright": "A sweet opening, creative spark, or heartfelt exchange emerges.",
-            "reversed": "Emotional ups and downs keep things soft or uncertain for now."
+            "upright": "A sweet opening, creative spark, or heartfelt exchange emerges. Gentle openness brings a tender, encouraging sign.",
+            "reversed": "Emotional ups and downs keep things soft or uncertain for now. Steadiness returns as moods settle."
           }
         }
       }
@@ -1289,16 +1289,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "An offer, creative pursuit, or romantic/emotional gesture is moving toward you.",
-            "reversed": "Big feelings or romanticized promises may be outrunning practical reality."
+            "upright": "An offer, creative pursuit, or romantic/emotional gesture is moving toward you. Heartfelt idealism and emotional appeal are leading the way.",
+            "reversed": "Big feelings or romanticized promises may be outrunning practical reality. Moodiness or charm could be masking inconsistency."
           },
           "action": {
-            "upright": "Follow what moves your heart while keeping a sensible footing.",
-            "reversed": "Look past charm or moodiness and check the real substance behind an offer."
+            "upright": "Follow what moves your heart while keeping a sensible footing. Bring sincerity and imagination to your next step.",
+            "reversed": "Look past charm or moodiness and check the real substance behind an offer. Ground romanticism in steady follow-through."
           },
           "outcome": {
-            "upright": "A heartfelt proposal, creative step, or meaningful connection arrives.",
-            "reversed": "An appealing idea or gesture proves moody, fleeting, or impractical."
+            "upright": "A heartfelt proposal, creative step, or meaningful connection arrives. Emotional sincerity opens a warm possibility.",
+            "reversed": "An appealing idea or gesture proves moody, fleeting, or impractical. What sounds romantic may lack staying power."
           }
         }
       }
@@ -1316,16 +1316,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Deep empathy, emotional intuition, and calm care are guiding this situation.",
-            "reversed": "Emotional absorption, porous boundaries, or feeling flooded is weighing things down."
+            "upright": "Deep empathy, emotional intuition, and calm care are guiding this situation. Emotional awareness and compassion help read what's unspoken.",
+            "reversed": "Emotional absorption, porous boundaries, or feeling flooded is weighing things down. Caring too much without limits is creating strain."
           },
           "action": {
-            "upright": "Listen with compassion and trust your emotional intuition without losing yourself.",
-            "reversed": "Set gentle emotional boundaries and protect your calm from others' moods."
+            "upright": "Listen with compassion and trust your emotional intuition without losing yourself. Offer steady care while staying grounded.",
+            "reversed": "Set gentle emotional boundaries and protect your calm from others' moods. Separate your feelings from everyone else's emotional weather."
           },
           "outcome": {
-            "upright": "Compassionate understanding brings healing and steady emotional clarity.",
-            "reversed": "Emotional overwhelm persists until boundaries and self-care are reset."
+            "upright": "Compassionate understanding brings healing and steady emotional clarity. Empathy and intuition guide a supportive resolution.",
+            "reversed": "Emotional overwhelm persists until boundaries and self-care are reset. Protecting your inner calm restores balance."
           }
         }
       }
@@ -1343,16 +1343,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Steady emotional maturity, calm counsel, or balanced composure anchors this.",
-            "reversed": "Bottled-up feelings, subtle mood shifts, or emotional control games are present."
+            "upright": "Steady emotional maturity, calm counsel, or balanced composure anchors this. Feelings are present without running the whole show.",
+            "reversed": "Bottled-up feelings, subtle mood shifts, or emotional control games are present. Calm on the outside may hide tension underneath."
           },
           "action": {
-            "upright": "Stay calm under pressure, lead with steady empathy, and keep your balance.",
-            "reversed": "Acknowledge buried feelings honestly rather than suppressing or masking them."
+            "upright": "Stay calm under pressure, lead with steady empathy, and keep your balance. Respond thoughtfully rather than reacting to waves.",
+            "reversed": "Acknowledge buried feelings honestly rather than suppressing or masking them. Avoid passive control or emotional withdrawal."
           },
           "outcome": {
-            "upright": "Calm, wise resolution emerges through emotional steadiness.",
-            "reversed": "Unspoken tension or moody undercurrents linger until addressed openly."
+            "upright": "Calm, wise resolution emerges through emotional steadiness. Mature composure brings balance and trust.",
+            "reversed": "Unspoken tension or moody undercurrents linger until addressed openly. Real calm requires honest emotional processing."
           }
         }
       }
@@ -1370,16 +1370,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A sharp truth, clear realization, or decisive mental breakthrough is cutting through.",
-            "reversed": "Mental fog, miscommunication, or bluntness is obscuring a clear answer."
+            "upright": "A sharp truth, clear realization, or decisive mental breakthrough is cutting through. Facts and clear thinking are bringing things into focus.",
+            "reversed": "Mental fog, miscommunication, or bluntness is obscuring a clear answer. Ideas may be tangled or words coming out too sharply."
           },
           "action": {
-            "upright": "Speak plainly, define the core issue cleanly, and act on clear facts.",
-            "reversed": "Slow down, verify facts, and soften overly sharp or hasty words."
+            "upright": "Speak plainly, define the core issue cleanly, and act on clear facts. Cut through fluff and name what is actually true.",
+            "reversed": "Slow down, verify facts, and soften overly sharp or hasty words. Clarify your thinking before speaking or deciding."
           },
           "outcome": {
-            "upright": "Clear understanding or a decisive breakthrough resolves ambiguity.",
-            "reversed": "Confusion or sharp exchanges linger until the facts are sorted out."
+            "upright": "Clear understanding or a decisive breakthrough resolves ambiguity. Honesty and sharp focus point to a clean resolution.",
+            "reversed": "Confusion or sharp exchanges linger until the facts are sorted out. Miscommunication slows things down until cleared."
           }
         }
       }
@@ -1397,16 +1397,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "You are at a tense standoff or avoiding a tough decision between two sides.",
-            "reversed": "The deadlock is breaking—either a choice is made or hidden facts surface."
+            "upright": "You are at a tense standoff or avoiding a tough decision between two sides. Holding off feels protective in the moment, though it freezes movement.",
+            "reversed": "The deadlock is breaking—either a choice is made or hidden facts surface. Pressure or new information is forcing the standoff to move."
           },
           "action": {
-            "upright": "Take off the blindfold: gather the missing facts and face the choice directly.",
-            "reversed": "Move forward with the decision you have been putting off."
+            "upright": "Take off the blindfold: gather the missing facts and face the choice directly. Stop postponing a decision you already know is coming.",
+            "reversed": "Move forward with the decision you have been putting off. Use surfacing facts to make a clear call."
           },
           "outcome": {
-            "upright": "A stalemate holds until you stop dodging the decision.",
-            "reversed": "Movement resumes as avoidance gives way to a real choice."
+            "upright": "A stalemate holds until you stop dodging the decision. Staying on the fence keeps things paused.",
+            "reversed": "Movement resumes as avoidance gives way to a real choice. Breaking the deadlock brings forward motion."
           }
         }
       }
@@ -1424,16 +1424,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A painful truth, disappointment, or emotional sting is hurting right now.",
-            "reversed": "The sharpest sting is easing as healing and perspective begin to return."
+            "upright": "A painful truth, disappointment, or emotional sting is hurting right now. Disillusionment or grief is part of what's happening.",
+            "reversed": "The sharpest sting is easing as healing and perspective begin to return. You're starting to mend after a letdown or hurt."
           },
           "action": {
-            "upright": "Let yourself feel the hurt without turning it into bitterness or self-blame.",
-            "reversed": "Take gentle steps toward recovery, closure, or forgiving what happened."
+            "upright": "Let yourself feel the hurt without turning it into bitterness or self-blame. Face the truth gently and give sorrow room.",
+            "reversed": "Take gentle steps toward recovery, closure, or forgiving what happened. Release pain that no longer needs to be re-opened."
           },
           "outcome": {
-            "upright": "A raw hurt takes time to clear, even if it brings hard honesty.",
-            "reversed": "Pain begins to lift, making room for steadier emotional footing."
+            "upright": "A raw hurt takes time to clear, even if it brings hard honesty. Pain eases gradually with honest care.",
+            "reversed": "Pain begins to lift, making room for steadier emotional footing. Healing builds as old hurt loses its grip."
           }
         }
       }
@@ -1451,16 +1451,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Mental recovery, quiet rest, or a needed pause from active conflict is called for.",
-            "reversed": "Restlessness or lingering mental fatigue is making it hard to truly recharge."
+            "upright": "Mental recovery, quiet rest, or a needed pause from active conflict is called for. Stepping back helps restore calm and perspective.",
+            "reversed": "Restlessness or lingering mental fatigue is making it hard to truly recharge. You may feel pushed back into action too soon or too wired to rest."
           },
           "action": {
-            "upright": "Step back, rest your mind, and give yourself permission to recover.",
-            "reversed": "Carve out real quiet even if everything isn't finished yet, or ease back in gently."
+            "upright": "Step back, rest your mind, and give yourself permission to recover. You don't have to solve everything in one sitting.",
+            "reversed": "Carve out real quiet even if everything isn't finished yet, or ease back in gently. Protect mental recovery from constant noise."
           },
           "outcome": {
-            "upright": "Rest restores your mental clarity and steadiness for what comes next.",
-            "reversed": "Running on empty keeps things strained until proper rest happens."
+            "upright": "Rest restores your mental clarity and steadiness for what comes next. A quiet pause sets up better decisions.",
+            "reversed": "Running on empty keeps things strained until proper rest happens. Burnout or restlessness slows things until you recharge."
           }
         }
       }
@@ -1478,16 +1478,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Win-at-all-costs tension, sharp arguments, or strained trust is in play.",
-            "reversed": "There is an opening to step back from conflict or repair damaged ground."
+            "upright": "Win-at-all-costs tension, sharp arguments, or strained trust is in play. Winning a point may be costing goodwill or peace.",
+            "reversed": "There is an opening to step back from conflict or repair damaged ground. Friction may be winding down or asking for humility."
           },
           "action": {
-            "upright": "Ask whether winning the argument is worth the damage it creates.",
-            "reversed": "De-escalate, drop prideful scorekeeping, and choose peace where possible."
+            "upright": "Ask whether winning the argument is worth the damage it creates. Avoid cheap shots or battles that leave everyone worse off.",
+            "reversed": "De-escalate, drop prideful scorekeeping, and choose peace where possible. Step away from a pointless fight or mend what you can."
           },
           "outcome": {
-            "upright": "A sharp clash leaves lingering tension or a hollow sense of victory.",
-            "reversed": "Conflict subsides as you step out of the power struggle."
+            "upright": "A sharp clash leaves lingering tension or a hollow sense of victory. Hard-won points don't feel good if trust is broken.",
+            "reversed": "Conflict subsides as you step out of the power struggle. Letting go of scoring points restores calmer ground."
           }
         }
       }
@@ -1505,16 +1505,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "You are moving away from rougher waters toward calmer, steadier ground.",
-            "reversed": "The transition feels bumpy or slowed down by unresolved baggage."
+            "upright": "You are moving away from rougher waters toward calmer, steadier ground. A transition is underway even if it feels quiet or bittersweet.",
+            "reversed": "The transition feels bumpy or slowed down by unresolved baggage. Moving forward is harder while old worries or ties stay heavy."
           },
           "action": {
-            "upright": "Focus on steady forward movement and leave unnecessary drama behind.",
-            "reversed": "Set down old mental baggage so you can actually complete the shift."
+            "upright": "Focus on steady forward movement and leave unnecessary drama behind. Give yourself room to transition into calmer conditions.",
+            "reversed": "Set down old mental baggage so you can actually complete the shift. Address what's dragging behind you so the move can stick."
           },
           "outcome": {
-            "upright": "A gradual move into calmer conditions and clearer perspective.",
-            "reversed": "Progress feels slower or heavier until lingering ties to the past loosen."
+            "upright": "A gradual move into calmer conditions and clearer perspective. Things grow steadier as you put distance on rough patches.",
+            "reversed": "Progress feels slower or heavier until lingering ties to the past loosen. Calmer waters arrive once old baggage is released."
           }
         }
       }
@@ -1532,16 +1532,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Secrecy, clever maneuvering, or someone not laying all cards on the table is present.",
-            "reversed": "Hidden intentions are surfacing or a sly shortcut is being reconsidered."
+            "upright": "Secrecy, clever maneuvering, or someone not laying all cards on the table is present. Shortcuts or unspoken motives may be shaping things.",
+            "reversed": "Hidden intentions are surfacing or a sly shortcut is being reconsidered. Concealment is harder to maintain or being replaced by candor."
           },
           "action": {
-            "upright": "Protect what matters, watch for shortcuts, and check motives carefully.",
-            "reversed": "Be straightforward, own up to any half-truths, and choose honest footing."
+            "upright": "Protect what matters, watch for shortcuts, and check motives carefully. Don't rely on clever workarounds that create risk later.",
+            "reversed": "Be straightforward, own up to any half-truths, and choose honest footing. Shift from secrecy or shortcuts to transparent action."
           },
           "outcome": {
-            "upright": "Secrecy or workarounds create distrust or loose ends down the line.",
-            "reversed": "Truth comes out or a cleaner, more transparent approach takes over."
+            "upright": "Secrecy or workarounds create distrust or loose ends down the line. Hidden angles tend to complicate matters later.",
+            "reversed": "Truth comes out or a cleaner, more transparent approach takes over. Honesty clears up tangled dynamics."
           }
         }
       }
@@ -1559,16 +1559,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "You feel boxed in or restricted, largely by fear, worry, or limiting beliefs.",
-            "reversed": "You are starting to see openings and loosen constraints that felt fixed."
+            "upright": "You feel boxed in or restricted, largely by fear, worry, or limiting beliefs. Circumstances may feel tighter than they truly are.",
+            "reversed": "You are starting to see openings and loosen constraints that felt fixed. Fear is losing some of its grip and options look wider."
           },
           "action": {
-            "upright": "Test which limits are real facts and which ones are fear talking.",
-            "reversed": "Take one small step outside your comfort zone to prove you have room to move."
+            "upright": "Test which limits are real facts and which ones are fear talking. Look for one practical way to move even within constraints.",
+            "reversed": "Take one small step outside your comfort zone to prove you have room to move. Act on the openings you now see."
           },
           "outcome": {
-            "upright": "Feeling stuck continues until you challenge restrictive assumptions.",
-            "reversed": "More freedom and room to maneuver open up as fear loses grip."
+            "upright": "Feeling stuck continues until you challenge restrictive assumptions. Fear-driven limits keep things narrow until tested.",
+            "reversed": "More freedom and room to maneuver open up as fear loses grip. Stepping forward builds confidence and choice."
           }
         }
       }
@@ -1586,16 +1586,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Late-night worry, anxious looping, or heavy stress is magnifying fears.",
-            "reversed": "Anxiety is starting to ease as you gain perspective or share the weight."
+            "upright": "Late-night worry, anxious looping, or heavy stress is magnifying fears. Mental pressure is making problems look larger than they are.",
+            "reversed": "Anxiety is starting to ease as you gain perspective or share the weight. Worry isn't quite as all-consuming as it was."
           },
           "action": {
-            "upright": "Step out of worst-case mental spirals and talk to someone grounded.",
-            "reversed": "Keep grounding yourself in present reality rather than rehearsing old fears."
+            "upright": "Step out of worst-case mental spirals and talk to someone grounded. Anchor into concrete facts rather than anxious what-ifs.",
+            "reversed": "Keep grounding yourself in present reality rather than rehearsing old fears. Lean on support and healthy routines as calm returns."
           },
           "outcome": {
-            "upright": "Mental distress stays high if left alone in overthinking loops.",
-            "reversed": "Relief and clearer perspective arrive as worry loses its hold."
+            "upright": "Mental distress stays high if left alone in overthinking loops. Rumination drains energy without solving the issue.",
+            "reversed": "Relief and clearer perspective arrive as worry loses its hold. Things feel more manageable once stress is named and shared."
           }
         }
       }
@@ -1613,16 +1613,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A painful cycle, role, or illusion has reached a decisive, unmistakable end.",
-            "reversed": "The hardest part has passed and early signs of recovery are beginning."
+            "upright": "A painful cycle, role, or illusion has reached a decisive, unmistakable end. It hurts, yet the finality means it's truly over.",
+            "reversed": "The hardest part has passed and early signs of recovery are beginning. You're moving past a low point toward rebuilding."
           },
           "action": {
-            "upright": "Accept that this phase is over so you don't keep re-injuring yourself.",
-            "reversed": "Focus on rebuilding slowly and treat this ending as a clean slate."
+            "upright": "Accept that this phase is over so you don't keep re-injuring yourself. Focus on clean closure rather than fighting the ending.",
+            "reversed": "Focus on rebuilding slowly and treat this ending as a clean slate. Take small, steady steps forward without rushing healing."
           },
           "outcome": {
-            "upright": "A difficult chapter closes completely, leaving nowhere to go but up.",
-            "reversed": "Gradual recovery and fresh perspective begin after a tough ending."
+            "upright": "A difficult chapter closes completely, leaving nowhere to go but up. Finality makes a new start possible.",
+            "reversed": "Gradual recovery and fresh perspective begin after a tough ending. A new chapter starts taking shape as strength returns."
           }
         }
       }
@@ -1640,16 +1640,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Sharp curiosity, new information, or candid questions are in the air.",
-            "reversed": "Snappy remarks, rumors, or jumping to conclusions are stirring trouble."
+            "upright": "Sharp curiosity, new information, or candid questions are in the air. Observing closely and asking direct questions is revealing new angles.",
+            "reversed": "Snappy remarks, rumors, or jumping to conclusions are stirring trouble. Hasty talk or defensiveness is muddying communication."
           },
           "action": {
-            "upright": "Ask good questions, observe closely, and keep your communication clear.",
-            "reversed": "Check facts before speaking and avoid stirring up gossip or sharp banter."
+            "upright": "Ask good questions, observe closely, and keep your communication clear. Stay curious and verify before drawing conclusions.",
+            "reversed": "Check facts before speaking and avoid stirring up gossip or sharp banter. Pause before reacting to half-baked information."
           },
           "outcome": {
-            "upright": "Useful information or fresh insight comes to light.",
-            "reversed": "Misunderstandings or prickly exchanges crop up from hasty words."
+            "upright": "Useful information or fresh insight comes to light. Candid inquiry helps clarify what's happening.",
+            "reversed": "Misunderstandings or prickly exchanges crop up from hasty words. Careless talk creates friction unless cleaned up."
           }
         }
       }
@@ -1667,16 +1667,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Fast, direct, high-speed energy is driving straight toward an objective.",
-            "reversed": "Tunnel vision, bluntness, or racing ahead without checking impact is causing friction."
+            "upright": "Fast, direct, high-speed energy is driving straight toward an objective. Decisive thinking and rapid movement are setting the pace.",
+            "reversed": "Tunnel vision, bluntness, or racing ahead without checking impact is causing friction. Speed or sharp words may be overlooking nuance."
           },
           "action": {
-            "upright": "Act decisively and speak plainly while staying accurate and focused.",
-            "reversed": "Slow down, check blind spots, and mind how your tone lands on others."
+            "upright": "Act decisively and speak plainly while staying accurate and focused. Move with purpose without getting distracted.",
+            "reversed": "Slow down, check blind spots, and mind how your tone lands on others. Temper speed with accuracy and care."
           },
           "outcome": {
-            "upright": "Rapid progress or a swift decisive move breaks through.",
-            "reversed": "A headlong rush collides with avoidable mistakes or pushback."
+            "upright": "Rapid progress or a swift decisive move breaks through. Direct action clears obstacles fast.",
+            "reversed": "A headlong rush collides with avoidable mistakes or pushback. Moving too fast without care creates friction."
           }
         }
       }
@@ -1694,16 +1694,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Clear boundaries, candid honesty, and sharp discernment are shaping things.",
-            "reversed": "Detachment has turned cold, overly critical, or guarded by past hurt."
+            "upright": "Clear boundaries, candid honesty, and sharp discernment are shaping things. Straightforward truth and clear standards are guiding choices.",
+            "reversed": "Detachment has turned cold, overly critical, or guarded by past hurt. Sharp judgment or distance may be pushing people away."
           },
           "action": {
-            "upright": "Tell the truth kindly, hold firm boundaries, and judge by clear facts.",
-            "reversed": "Keep your standards clear without letting cynicism or harshness harden you."
+            "upright": "Tell the truth kindly, hold firm boundaries, and judge by clear facts. Be direct without letting bitterness sharpen your edge.",
+            "reversed": "Keep your standards clear without letting cynicism or harshness harden you. Pair honesty with basic warmth and fairness."
           },
           "outcome": {
-            "upright": "Clear-eyed boundaries and honest communication bring order and respect.",
-            "reversed": "Distance or sharp judgment creates coldness unless warmth is balanced in."
+            "upright": "Clear-eyed boundaries and honest communication bring order and respect. Candid clarity resolves muddle.",
+            "reversed": "Distance or sharp judgment creates coldness unless warmth is balanced in. Guardedness stays chilly until softened."
           }
         }
       }
@@ -1721,16 +1721,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Objective reasoning, clear standards, or principled authority is at the helm.",
-            "reversed": "Rigid logic, cold detachment, or heavy-handed rules are creating strain."
+            "upright": "Objective reasoning, clear standards, or principled authority is at the helm. Calm logic and fair structure are shaping the decision.",
+            "reversed": "Rigid logic, cold detachment, or heavy-handed rules are creating strain. Authority or analysis may feel overly severe or disconnected."
           },
           "action": {
-            "upright": "Approach the issue with calm logic, fairness, and clear principles.",
-            "reversed": "Check where pure intellect or strict rules are missing the human picture."
+            "upright": "Approach the issue with calm logic, fairness, and clear principles. Stand by sound standards and objective facts.",
+            "reversed": "Check where pure intellect or strict rules are missing the human picture. Lead with fairness rather than cold rigidity."
           },
           "outcome": {
-            "upright": "Sound judgment and clear structure bring a fair, reasoned resolution.",
-            "reversed": "Overly rigid or detached handling leaves human needs unmet."
+            "upright": "Sound judgment and clear structure bring a fair, reasoned resolution. Principled clarity leads to a steady call.",
+            "reversed": "Overly rigid or detached handling leaves human needs unmet. Heavy-handedness creates resistance until balanced."
           }
         }
       }
@@ -1748,16 +1748,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A practical, grounded opportunity for work, money, health, or stability is opening.",
-            "reversed": "A practical opening is delayed, missed, or viewed through scarcity."
+            "upright": "A practical, grounded opportunity for work, money, health, or stability is opening. There is real material or everyday potential to build on.",
+            "reversed": "A practical opening is delayed, missed, or viewed through scarcity. Groundwork may feel slow or blocked by caution."
           },
           "action": {
-            "upright": "Take a concrete, realistic step to plant this opportunity on solid ground.",
-            "reversed": "Look for practical value you may have overlooked and fix basic logistics first."
+            "upright": "Take a concrete, realistic step to plant this opportunity on solid ground. Focus on practical follow-through rather than just ideas.",
+            "reversed": "Look for practical value you may have overlooked and fix basic logistics first. Don't let scarcity fear pass up a solid start."
           },
           "outcome": {
-            "upright": "A solid, dependable foundation or material gain begins to take root.",
-            "reversed": "Tangible results take longer or require steadier groundwork."
+            "upright": "A solid, dependable foundation or material gain begins to take root. Practical effort yields lasting footing.",
+            "reversed": "Tangible results take longer or require steadier groundwork. Material growth comes once basics are sorted."
           }
         }
       }
@@ -1775,16 +1775,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "You are balancing competing demands, schedules, or resources with flexible footwork.",
-            "reversed": "Juggling too much at once is throwing off your budget, time, or focus."
+            "upright": "You are balancing competing demands, schedules, or resources with flexible footwork. Staying nimble keeps multiple balls in the air.",
+            "reversed": "Juggling too much at once is throwing off your budget, time, or focus. Priorities feel stretched thin or disorganized."
           },
           "action": {
-            "upright": "Stay flexible, prioritize what matters most today, and keep moving smoothly.",
-            "reversed": "Drop or pause one demand so you aren't dropping everything at once."
+            "upright": "Stay flexible, prioritize what matters most today, and keep moving smoothly. Adjust your rhythm without overcomplicating things.",
+            "reversed": "Drop or pause one demand so you aren't dropping everything at once. Re-establish basic order and realistic limits."
           },
           "outcome": {
-            "upright": "You stay balanced through adaptable timing and practical adjustments.",
-            "reversed": "Overload or sloppy pacing catches up unless priorities are simplified."
+            "upright": "You stay balanced through adaptable timing and practical adjustments. Flexible pacing keeps things workable.",
+            "reversed": "Overload or sloppy pacing catches up unless priorities are simplified. Simplifying restores steadier balance."
           }
         }
       }
@@ -1802,16 +1802,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Skilled effort, collaboration, or building something piece by piece is central.",
-            "reversed": "Teamwork feels out of sync, standards differ, or quality is slipping."
+            "upright": "Skilled effort, collaboration, or building something piece by piece is central. Quality craft and shared standards support progress.",
+            "reversed": "Teamwork feels out of sync, standards differ, or quality is slipping. Misaligned expectations or rushed work are slowing things down."
           },
           "action": {
-            "upright": "Focus on solid craft, share clear expectations, and collaborate constructively.",
-            "reversed": "Align on roles and quality standards before pushing further ahead."
+            "upright": "Focus on solid craft, share clear expectations, and collaborate constructively. Put care into how the pieces fit together.",
+            "reversed": "Align on roles and quality standards before pushing further ahead. Fix gaps in coordination or workmanship early."
           },
           "outcome": {
-            "upright": "Well-crafted progress and strong collaborative results take shape.",
-            "reversed": "Rework or friction occurs if roles and standards stay unclear."
+            "upright": "Well-crafted progress and strong collaborative results take shape. Steady skill and teamwork build something durable.",
+            "reversed": "Rework or friction occurs if roles and standards stay unclear. Better alignment prevents wasted effort."
           }
         }
       }
@@ -1829,16 +1829,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Protecting resources, holding tight to security, or resisting change is prominent.",
-            "reversed": "You are loosening a tight grip—or realizing fear of loss is holding you back."
+            "upright": "Protecting resources, holding tight to security, or resisting change is prominent. Safety is a priority, though holding on can feel tight.",
+            "reversed": "You are loosening a tight grip—or realizing fear of loss is holding you back. Control or guardedness is starting to shift."
           },
           "action": {
-            "upright": "Keep sensible security without gripping so tightly that things turn rigid.",
-            "reversed": "Let go of needless hoarding or fear-driven control where it helps you grow."
+            "upright": "Keep sensible security without gripping so tightly that things turn rigid. Protect what matters while staying open to healthy flow.",
+            "reversed": "Let go of needless hoarding or fear-driven control where it helps you grow. Trade rigid protection for healthier movement."
           },
           "outcome": {
-            "upright": "Stability holds, though things may feel tight or overly guarded.",
-            "reversed": "Greater ease and healthy flow return as a tight grip relaxes."
+            "upright": "Stability holds, though things may feel tight or overly guarded. Security stays intact but with limited room to grow.",
+            "reversed": "Greater ease and healthy flow return as a tight grip relaxes. Loosening control opens healthier momentum."
           }
         }
       }
@@ -1856,16 +1856,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Financial pinch, low energy, or feeling out in the cold is weighing on things.",
-            "reversed": "A hard stretch is easing and support or practical relief is closer than it looks."
+            "upright": "Financial pinch, low energy, or feeling out in the cold is weighing on things. Practical strain or isolation is making the stretch feel hard.",
+            "reversed": "A hard stretch is easing and support or practical relief is closer than it looks. You're starting to turn a corner from strain."
           },
           "action": {
-            "upright": "Look for available help and community rather than isolating in tough spots.",
-            "reversed": "Accept practical support and take steady steps to rebuild footing."
+            "upright": "Look for available help and community rather than isolating in tough spots. Focus on practical basics and ask for support.",
+            "reversed": "Accept practical support and take steady steps to rebuild footing. Notice the resources and help within reach."
           },
           "outcome": {
-            "upright": "Strain feels heavy unless you reach out and find practical support.",
-            "reversed": "Conditions begin to improve as support and recovery take hold."
+            "upright": "Strain feels heavy unless you reach out and find practical support. Going it alone makes a tight spot harder.",
+            "reversed": "Conditions begin to improve as support and recovery take hold. Relief builds gradually as footing recovers."
           }
         }
       }
@@ -1883,16 +1883,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Giving, receiving, support, or balanced exchange is central to the situation.",
-            "reversed": "Help feels lopsided, comes with strings, or leaves someone indebted."
+            "upright": "Giving, receiving, support, or balanced exchange is central to the situation. Fair give-and-take and practical generosity are helping.",
+            "reversed": "Help feels lopsided, comes with strings, or leaves someone indebted. Balance around money, time, or support feels off."
           },
           "action": {
-            "upright": "Give what you can sustainably and accept fair support with grace.",
-            "reversed": "Clarify terms and keep generosity healthy rather than resentful or conditional."
+            "upright": "Give what you can sustainably and accept fair support with grace. Keep exchanges clear, generous, and reciprocal.",
+            "reversed": "Clarify terms and keep generosity healthy rather than resentful or conditional. Step back from lopsided give-and-take."
           },
           "outcome": {
-            "upright": "Balanced support and fair exchange create practical relief and goodwill.",
-            "reversed": "Uneven terms or hidden strings create tension until balance is restored."
+            "upright": "Balanced support and fair exchange create practical relief and goodwill. Mutual generosity strengthens the footing.",
+            "reversed": "Uneven terms or hidden strings create tension until balance is restored. Fairness and clear boundaries are needed."
           }
         }
       }
@@ -1910,16 +1910,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "You are pausing to assess slow-growing effort and decide if the return fits.",
-            "reversed": "Impatience with slow progress or doubt about whether effort is paying off is rising."
+            "upright": "You are pausing to assess slow-growing effort and decide if the return fits. Long-term work is in its quiet middle stage.",
+            "reversed": "Impatience with slow progress or doubt about whether effort is paying off is rising. You may be questioning the return on your time."
           },
           "action": {
-            "upright": "Evaluate your progress honestly and give long-term work time to mature.",
-            "reversed": "Prune what isn't working instead of either quitting early or over-investing blindly."
+            "upright": "Evaluate your progress honestly and give long-term work time to mature. Check what's growing before changing course.",
+            "reversed": "Prune what isn't working instead of either quitting early or over-investing blindly. Make a thoughtful adjustment rather than reacting to impatience."
           },
           "outcome": {
-            "upright": "Patient tending yields steady, measured growth over time.",
-            "reversed": "Frustration or wasted effort lingers unless you adjust your investment."
+            "upright": "Patient tending yields steady, measured growth over time. Consistent care pays off at a natural pace.",
+            "reversed": "Frustration or wasted effort lingers unless you adjust your investment. Honest assessment helps redirect energy better."
           }
         }
       }
@@ -1937,16 +1937,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Steady practice, skill-building, and focused attention to detail are key here.",
-            "reversed": "Work feels repetitive, perfectionistic, or tempted to cut corners."
+            "upright": "Steady practice, skill-building, and focused attention to detail are key here. Real progress comes from consistent reps and craft.",
+            "reversed": "Work feels repetitive, perfectionistic, or tempted to cut corners. Focus may be slipping into busywork or over-polishing."
           },
           "action": {
-            "upright": "Put in consistent, focused reps and refine your craft one detail at a time.",
-            "reversed": "Reconnect with why the skill matters or stop over-polishing minor details."
+            "upright": "Put in consistent, focused reps and refine your craft one detail at a time. Stay committed to steady improvement.",
+            "reversed": "Reconnect with why the skill matters or stop over-polishing minor details. Avoid shortcuts that weaken the quality."
           },
           "outcome": {
-            "upright": "Competence, reliability, and tangible skill growth come from steady effort.",
-            "reversed": "Progress feels mechanical or uneven without mindful focus."
+            "upright": "Competence, reliability, and tangible skill growth come from steady effort. Focused practice builds real capability.",
+            "reversed": "Progress feels mechanical or uneven without mindful focus. Renewed care and clear priorities improve the result."
           }
         }
       }
@@ -1964,16 +1964,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Self-sufficiency, earned comfort, and enjoying the fruits of steady work define this.",
-            "reversed": "Comfort feels shaky, over-reliant on others, or hard to enjoy due to stress."
+            "upright": "Self-sufficiency, earned comfort, and enjoying the fruits of steady work define this. Independence and tangible stability are strong.",
+            "reversed": "Comfort feels shaky, over-reliant on others, or hard to enjoy due to stress. Independence or ease may feel incomplete."
           },
           "action": {
-            "upright": "Enjoy what your discipline has built and protect your independence.",
-            "reversed": "Strengthen your own footing or give yourself permission to enjoy progress."
+            "upright": "Enjoy what your discipline has built and protect your independence. Savor the stability you've earned.",
+            "reversed": "Strengthen your own footing or give yourself permission to enjoy progress. Ease up on stress so you can actually benefit from your work."
           },
           "outcome": {
-            "upright": "Comfortable independence and well-earned stability are likely.",
-            "reversed": "Financial or personal ease feels partial until independence or rest improves."
+            "upright": "Comfortable independence and well-earned stability are likely. Self-reliance supports a rewarding outcome.",
+            "reversed": "Financial or personal ease feels partial until independence or rest improves. Steadiness grows as reliance or strain is addressed."
           }
         }
       }
@@ -1991,16 +1991,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Long-term security, family/shared foundations, or lasting practical value is in focus.",
-            "reversed": "Long-term plans, shared assets, or family dynamics face friction or short-term focus."
+            "upright": "Long-term security, family/shared foundations, or lasting practical value is in focus. Bigger-picture stability and continuity matter here.",
+            "reversed": "Long-term plans, shared assets, or family dynamics face friction or short-term focus. A foundation feels strained or overly short-sighted."
           },
           "action": {
-            "upright": "Build for the long haul and strengthen durable, practical foundations.",
-            "reversed": "Address long-term agreements or money/family friction openly rather than ignoring it."
+            "upright": "Build for the long haul and strengthen durable, practical foundations. Make choices that hold up beyond today.",
+            "reversed": "Address long-term agreements or money/family friction openly rather than ignoring it. Shift from short-term fixes to durable care."
           },
           "outcome": {
-            "upright": "Lasting stability, shared security, or a strong ongoing foundation takes hold.",
-            "reversed": "Long-term security takes extra care to protect amid practical or family strain."
+            "upright": "Lasting stability, shared security, or a strong ongoing foundation takes hold. Long-term effort builds enduring value.",
+            "reversed": "Long-term security takes extra care to protect amid practical or family strain. Clear agreements help steady the foundation."
           }
         }
       }
@@ -2018,16 +2018,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "A practical learning opportunity, study goal, or modest new venture is starting.",
-            "reversed": "Procrastination or scattered attention is slowing down a practical goal."
+            "upright": "A practical learning opportunity, study goal, or modest new venture is starting. Quiet promise and steady curiosity are grounding things.",
+            "reversed": "Procrastination or scattered attention is slowing down a practical goal. Good intentions are waiting on a first concrete step."
           },
           "action": {
-            "upright": "Take small, consistent steps to learn the ropes and build a solid habit.",
-            "reversed": "Set one simple, concrete milestone and start before waiting for ideal conditions."
+            "upright": "Take small, consistent steps to learn the ropes and build a solid habit. Treat this as a grounded starting point.",
+            "reversed": "Set one simple, concrete milestone and start before waiting for ideal conditions. Trim distractions so a habit can take hold."
           },
           "outcome": {
-            "upright": "Steady early progress and useful practical skills begin to grow.",
-            "reversed": "A practical goal stalls unless small daily habits get started."
+            "upright": "Steady early progress and useful practical skills begin to grow. Small, consistent steps build real footing.",
+            "reversed": "A practical goal stalls unless small daily habits get started. Momentum waits until procrastination gives way to action."
           }
         }
       }
@@ -2045,16 +2045,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Slow, steady, dependable progress and follow-through are driving things.",
-            "reversed": "Routine has turned into a rut, stubbornness, or sluggish movement."
+            "upright": "Slow, steady, dependable progress and follow-through are driving things. Methodical consistency is moving the needle reliably.",
+            "reversed": "Routine has turned into a rut, stubbornness, or sluggish movement. Sticking to habit without adapting may be holding things back."
           },
           "action": {
-            "upright": "Stick to a reliable routine and finish what you start step by step.",
-            "reversed": "Shake up a stale routine where needed without losing your dependability."
+            "upright": "Stick to a reliable routine and finish what you start step by step. Favor steady follow-through over flashy shortcuts.",
+            "reversed": "Shake up a stale routine where needed without losing your dependability. Check where stubbornness or stagnation is slowing progress."
           },
           "outcome": {
-            "upright": "Dependable, lasting results arrive through consistent follow-through.",
-            "reversed": "Progress stays slow or stuck in routine until a small adjustment is made."
+            "upright": "Dependable, lasting results arrive through consistent follow-through. Steady work builds something reliable.",
+            "reversed": "Progress stays slow or stuck in routine until a small adjustment is made. A small change in method helps break a rut."
           }
         }
       }
@@ -2072,16 +2072,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Practical nurture, sensible resource management, and grounded comfort are central.",
-            "reversed": "Neglecting your own needs while managing everything else is creating strain."
+            "upright": "Practical nurture, sensible resource management, and grounded comfort are central. Everyday care and realistic resourcefulness are guiding things.",
+            "reversed": "Neglecting your own needs while managing everything else is creating strain. Overwork or over-managing is wearing down balance."
           },
           "action": {
-            "upright": "Care for everyday needs warmly and make practical, sustainable choices.",
-            "reversed": "Include yourself in the care you give and ease up on over-managing."
+            "upright": "Care for everyday needs warmly and make practical, sustainable choices. Keep life comfortable, grounded, and well-tended.",
+            "reversed": "Include yourself in the care you give and ease up on over-managing. Protect your own energy while tending to daily tasks."
           },
           "outcome": {
-            "upright": "Warm, practical stability and well-tended growth take shape.",
-            "reversed": "Practical things run, but personal exhaustion builds until balance returns."
+            "upright": "Warm, practical stability and well-tended growth take shape. Grounded care supports lasting comfort.",
+            "reversed": "Practical things run, but personal exhaustion builds until balance returns. Sustainable self-care is needed to keep things healthy."
           }
         }
       }
@@ -2099,16 +2099,16 @@
       "spreadMeanings": {
         "situation_action_outcome": {
           "situation": {
-            "upright": "Strong practical stewardship, reliability, and established material footing are present.",
-            "reversed": "Over-focus on money/status, stubborn control, or fear of risk is limiting things."
+            "upright": "Strong practical stewardship, reliability, and established material footing are present. Sound management and steady security anchor the situation.",
+            "reversed": "Over-focus on money/status, stubborn control, or fear of risk is limiting things. Caution or rigidity may be keeping options too narrow."
           },
           "action": {
-            "upright": "Manage resources wisely, act as a steady anchor, and build lasting value.",
-            "reversed": "Keep values grounded beyond metrics and stay open to sensible adaptation."
+            "upright": "Manage resources wisely, act as a steady anchor, and build lasting value. Make grounded, responsible decisions for the long term.",
+            "reversed": "Keep values grounded beyond metrics and stay open to sensible adaptation. Don't let fear of risk or stubborn control block growth."
           },
           "outcome": {
-            "upright": "Solid prosperity, reliability, and long-term security are favored.",
-            "reversed": "Material caution or rigidity keeps things safe but narrow."
+            "upright": "Solid prosperity, reliability, and long-term security are favored. Responsible stewardship yields durable results.",
+            "reversed": "Material caution or rigidity keeps things safe but narrow. Balanced adaptability helps move past stagnation."
           }
         }
       }
